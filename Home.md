@@ -29,7 +29,7 @@ Manuel Rego Casasnovas `rego` | | | |
 Martin Robinson `mrobinson` | | | |
 Michael Catanzaro `mcatanzaro` | | | |
 Mihnea Ovidenie `mihnea` | | | |
-Philippe Normand `philn` | | | |
+Philippe Normand `philn` | LCG | 21:25 | |
 Sebastian Droge `slomo` | | | |
 Sergio Villar Senin `svillar` | | | |
 Tomas Popela `tpopela` | | | |
