@@ -4,9 +4,9 @@
 
 Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time
 -----|----------------------------|-------------------|--------------------------------|---------------------
-Adrian Perez de Castro `aperezdc` | | | |
+Adrian Perez de Castro `aperezdc` | Train | 6 Dec | | |
 Alberto Garcia `bertogg` | | | |
-Alejandro G. Castro `alexg__` | | | |
+Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35
 Alex Surkov `surkov` | | | |
 Andy Wingo `wingo` | | | |
 Carlos Alberto Lopez Perez `clopez` | | | |
@@ -21,15 +21,15 @@ Frederic Wang `fredw` | | | |
 George Kiagiadakis `gkiagia` | | | |
 Guillaume Emont `guijemont` | | | |
 Gustavo Noronha `kov` | | | |
-Gwang Yoon Hwang `ryumiel` | | | |
+Gwang Yoon Hwang `ryumiel` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15
 Habib Virji `habibv` | | | |
 Javier Fernandez `lajava` | | | |
-Joanmarie Diggs `joanie` | | | |
-Manuel Rego Casasnovas `rego` | | | |
+Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25
+Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10
 Martin Robinson `mrobinson` | | | |
 Michael Catanzaro `mcatanzaro` | | | |
 Mihnea Ovidenie `mihnea` | | | |
-Philippe Normand `philn` | LCG | 21:25 | |
+Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
 Sebastian Droge `slomo` | | | |
 Sergio Villar Senin `svillar` | | | |
 Tomas Popela `tpopela` | | | |
