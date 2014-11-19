@@ -12,7 +12,7 @@ Andy Wingo `wingo` | | | |
 Carlos Alberto Lopez Perez `clopez` | Local | | |
 Carlos Garcia Campos `KaL` | | | |
 Claudio Saavedra `claudio___` | | | |
-ChangSeok Oh `changseok` | LCG | Dec 6 15:35 | LCG | 12 Dec 12:15
+ChangSeok Oh `changseok` | LCG | 6 Dec 15:35 | LCG | 12 Dec 12:15
 Csaba Osztrogonac `ossy` | LCG | 6 Dec 15:35 | LCG | 10 Dec morning
 Dan Winship `danw` | LCG | 6 Dec 15:35 | LCG | 11 Dec 12:15
 Diego Pino `dpino` | | | |
