@@ -9,7 +9,7 @@ Alberto Garcia `bertogg` | | | |
 Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35
 Alex Surkov `surkov` | | | |
 Andy Wingo `wingo` | | | |
-Carlos Alberto Lopez Perez `clopez` | | | |
+Carlos Alberto Lopez Perez `clopez` | Local | | |
 Carlos Garcia Campos `KaL` | | | |
 Claudio Saavedra `claudio___` | | | |
 ChangSeok Oh `changseok` | LCG | Dec 6 15:35 | LCG | 12 Dec 12:15
@@ -23,7 +23,7 @@ Guillaume Emont `guijemont` | | | |
 Gustavo Noronha `kov` | | | |
 Gwang Yoon Hwang `ryumiel` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15
 Habib Virji `habibv` | | | |
-Javier Fernandez `lajava` | | | |
+Javier Fernandez `lajava` | Local | | |
 Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25
 Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10
 Martin Robinson `mrobinson` | | | |
@@ -33,7 +33,7 @@ Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
 Sebastian Droge `slomo` | | | |
 Sergio Villar Senin `svillar` | | | |
 Tomas Popela `tpopela` | | | |
-Xabier Rodriguez Calvar `calvaris` | | | |
+Xabier Rodriguez Calvar `calvaris` | Local | | |
 Yosef Or Boczko `yoseforb` | | | |
 Youenn Fablet `youenn` | | | |
 Zan Dobersek `zdobersek` | | | |
