@@ -26,7 +26,7 @@ Habib Virji `habibv` | | | |
 Javier Fernandez `lajava` | Local | | |
 Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25
 Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10
-Martin Robinson `mrobinson` | | | |
+Martin Robinson `mrobinson` | Traing | 6 Dec | |
 Michael Catanzaro `mcatanzaro` | | | |
 Mihnea Ovidenie `mihnea` | LCG | 5 Dec | LCG | 11 Dec
 Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
