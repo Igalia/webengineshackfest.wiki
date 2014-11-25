@@ -5,7 +5,7 @@
 Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time
 -----|----------------------------|-------------------|--------------------------------|---------------------
 Adrian Perez de Castro `aperezdc` | Train | 6 Dec | | |
-Alberto Garcia `bertogg` | | | |
+Alberto Garcia `bertogg` | Local | | |
 Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35
 Alex Surkov `surkov` | | | |
 Andy Wingo `wingo` | | | |
