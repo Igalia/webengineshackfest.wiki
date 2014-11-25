@@ -32,7 +32,7 @@ Mihnea Ovidenie `mihnea` | LCG | 5 Dec | LCG | 11 Dec
 Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
 Sebastian Droge `slomo` | | | |
 Sergio Villar Senin `svillar` | | | |
-Tomas Popela `tpopela` | | | |
+Tomas Popela `tpopela` | LCG | 6 Dec 23:10 | LCG | 11 Dec 6:45
 Xabier Rodriguez Calvar `calvaris` | Local | | |
 Yosef Or Boczko `yoseforb` | | | |
 Youenn Fablet `youenn` | | | |
