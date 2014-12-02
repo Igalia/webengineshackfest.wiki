@@ -22,7 +22,7 @@ George Kiagiadakis `gkiagia` | | | |
 Guillaume Emont `guijemont` | | | |
 Gustavo Noronha `kov` | | | |
 Gwang Yoon Hwang `ryumiel` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15
-Habib Virji `habibv` | | | |
+Habib Virji `habibv` | LCG | 6 Dec 20:40| LCG | 10 Dec 15:30
 Javier Fernandez `lajava` | Local | | |
 Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25
 Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10
