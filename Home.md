@@ -35,7 +35,7 @@ Sergio Villar Senin `svillar` | | | |
 Tomas Popela `tpopela` | LCG | 6 Dec 23:10 | LCG | 11 Dec 6:45
 Xabier Rodriguez Calvar `calvaris` | Local | | |
 Yosef Or Boczko `yoseforb` | | | |
-Youenn Fablet `youenn` | | | |
+Youenn Fablet `youenn` | LCG | 6 Dec 12:50 | LCG | 10 Dec 17:35
 Zan Dobersek `zdobersek` | | | |
 Zoltan Herczeg `zherczeg` | LCG | 6 Dec 15:35 | LCG | 10 Dec morning
 
