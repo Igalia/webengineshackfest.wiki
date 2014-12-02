@@ -8,7 +8,7 @@ Adrian Perez de Castro `aperezdc` | Train | 6 Dec | | |
 Alberto Garcia `bertogg` | Local | | |
 Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35
 Alex Surkov `surkov` | | | |
-Andy Wingo `wingo` | | | |
+Andy Wingo `wingo` | LCG | 7 Dec 12:50 | LCG | 14 Dec 17:35
 Carlos Alberto Lopez Perez `clopez` | Local | | |
 Carlos Garcia Campos `KaL` | LCG | 6 Dec 15:35 | LCG | 14 Dec 20:40
 Claudio Saavedra `claudio___` | | | |
