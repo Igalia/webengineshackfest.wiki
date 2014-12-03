@@ -1,5 +1,17 @@
 # Web Engines Hackfest 2014
 
+## Scheduling
+
+              | Sat 6th | Sun 7th | Mon 8th | Tue 9th | Wed 10th
+:------------:| :---------:|:--------:|:--------:|:---------:|:-----------:
+10:00 - 10:30 |  | **Kick-off Presentation** | **"Servo Overview"** by `mrobinson` | **"WebKit Wayland Port"** by `zdobersek` | **"JavaScript ECMAScript 6"** by `wingo`
+10:30 - 13:30 |  | **Hacking** | **Hacking** | **Hacking** | **Hacking** |
+13:30 - 15:00 |  | _Lunch_ Buffet | _Lunch_ [The Babel](http://thebabel.es/) | _Lunch_ Buffet | _Lunch_ Buffet
+15:00 - 15:30 |  | **"TyGL WebKit Port"** by `zherczegp` | **"Raspberry Pi Browser"** by `changseok` & `kov`  | **"CSS Grid Layout"** by `svillar` | _free slot_
+15:30 - 21:00 | 16:00 - 20:00 Open doors | **Hacking** | **Hacking** | **Hacking** | **Hacking**
+21:00 - 22:30 |  | _Dinner_ Kebab | _Dinner_ [Cambalache](http://www.pizzeriascambalache.es/) | _Dinner_ [Artabria](http://www.restauranteartabria.com/) | _Dinner_ Tapas
+
+
 ## Attendees
 
 Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time
