@@ -4,10 +4,10 @@
 
               | Sun 7th | Mon 8th | Tue 9th | Wed 10th
 :------------:| :--------:|:--------:|:---------:|:-----------:
-10:00 - 10:30 | **Kick-off Presentation** | **"Servo Overview"** by `mrobinson` | **"WebKit Wayland Port"** by `zdobersek` | **"Raspberry Pi Browser"** by `changseok` & `kov`
+10:00 - 10:30 | **Kick-off Presentation** by `mrobinson` | **"Servo Overview"** by `mrobinson` | **"TyGL WebKit Port"** by `zherczegp` | **"CSS Grid Layout"** by `svillar`
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking** | **Hacking** |
 13:30 - 15:00 | _Lunch_ Buffet | _Lunch_ [The Babel](http://thebabel.es/) | _Lunch_ Buffet | _Lunch_ Buffet
-15:00 - 15:30 | **"TyGL WebKit Port"** by `zherczegp` | **"JavaScript New Features"** by `wingo`  | **"CSS Grid Layout"** by `svillar` | _free slot_
+15:00 - 15:30 | **"Raspberry Pi Browser"** by `changseok` & `kov` | **"JavaScript New Features"** by `wingo`  | **"WebKit Wayland Port"** by `zdobersek` | _free slot_
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking** | **Hacking**
 21:00 - 22:30 | _Dinner_ Kebab | _Dinner_ [Cambalache](http://www.pizzeriascambalache.es/) | _Dinner_ [Artabria](http://www.restauranteartabria.com/) | _Dinner_ Tapas
 
