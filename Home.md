@@ -10,6 +10,7 @@
 15:00 - 15:30 | **"Raspberry Pi Browser"** by `changseok` & `kov` | **"JavaScript New Features"** by `wingo`  | **"WebKit Wayland Port"** by `zdobersek` | _free slot_
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking** | **Hacking**
 21:00 - 22:30 | _Dinner_ Kebab | _Dinner_ [Cambalache](http://www.pizzeriascambalache.es/) | _Dinner_ [Artabria](http://www.restauranteartabria.com/) | _Open Dinner (You decide)_
+22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
 
 
 ## Attendees
