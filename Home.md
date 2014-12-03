@@ -4,7 +4,7 @@
 
               | Sun 7th | Mon 8th | Tue 9th | Wed 10th
 :------------:| :--------:|:--------:|:---------:|:-----------:
-10:00 - 10:30 | **Kick-off Presentation** by `mrobinson` | **"CSS Grid Layout"** by `svillar` | **"TyGL WebKit Port"** by `zherczegp` | **"Servo Overview"** by `mrobinson`
+10:00 - 10:30 | **"Kick-off Presentation"** by `mrobinson` | **"CSS Grid Layout"** by `svillar` | **"TyGL WebKit Port"** by `zherczegp` | **"Servo Overview"** by `mrobinson`
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking** | **Hacking** |
 13:30 - 15:00 | _Lunch_ Buffet | _Lunch_ [The Babel](http://thebabel.es/) | _Lunch_ Buffet | _Lunch_ Buffet
 15:00 - 15:30 | **"Raspberry Pi Browser"** by `changseok` & `kov` | **"JavaScript New Features"** by `wingo`  | **"WebKit Wayland Port"** by `zdobersek` | _free slot_
