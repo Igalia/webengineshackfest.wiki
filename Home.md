@@ -30,7 +30,7 @@ Martin Robinson `mrobinson` | Bus | 6 Dec | |
 Michael Catanzaro `mcatanzaro` | LCG | 6 Dec 12:50 | LCG | 15 Dec 13:10
 Mihnea Ovidenie `mihnea` | LCG | 5 Dec | LCG | 11 Dec
 Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
-Sebastian Droge `slomo` | LCG | 6 Dec 12:50 | LCG | 11 Dec 9:25 |
+Sebastian Dröge `slomo` | LCG | 6 Dec 12:50 | LCG | 11 Dec 9:25 |
 Sergio Villar Senin `svillar` | Bus | 8 Dec | Bus | 9 Dec
 Tomas Popela `tpopela` | LCG | 6 Dec 23:10 | LCG | 11 Dec 6:45
 Xabier Rodriguez Calvar `calvaris` | Local | | |
