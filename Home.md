@@ -33,7 +33,7 @@ Emanuele Aina `em` | | | |
 Frederic Wang `fredw` | LCG | 6 Dec 15:35 | LCG | 11 Dec 16:15 |
 George Kiagiadakis `gkiagia` | | | |
 Guillaume Emont `guijemont` | LCG | 7 Dec 21:25 | |
-Gustavo Noronha `kov` | LCG | 6 Dec 11:30 | LCG 11 Dec 12:15|
+Gustavo Noronha `kov` | LCG | 6 Dec 11:30 | LCG | 11 Dec 12:15|
 Gwang Yoon Hwang `ryumiel` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15
 Habib Virji `habibv` | LCG | 6 Dec 20:40| LCG | 10 Dec 15:30
 Javier Fernandez `lajava` | Local | | |
