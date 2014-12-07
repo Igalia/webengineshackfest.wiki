@@ -15,7 +15,7 @@
 
 ## Breakout Sessions
 * **MathML** - martin, alex
-* **CSS Features** - 
+* **CSS Features** - rego
 * **JavaScript Engines** - 
 * **Networking** - 
 * **Multimedia & WebRTC** - 
