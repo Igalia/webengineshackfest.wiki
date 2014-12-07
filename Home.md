@@ -31,11 +31,11 @@
 
 ## Attendees
 
-Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time
------|----------------------------|-------------------|--------------------------------|---------------------
+Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time | Fish/Meat/Vegetarian/Vegan
+-----|----------------------------|-------------------|--------------------------------|---------------------|---------------
 Adrian Perez de Castro `aperezdc` | Train | 6 Dec | | |
 Alberto Garcia `bertogg` | Local | | |
-Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35
+Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35 |  Fish
 Alex Surkov `surkov` | | | |
 Andy Wingo `wingo` | LCG | 7 Dec 12:50 | LCG | 14 Dec 17:35
 Carlos Alberto Lopez Perez `clopez` | Local | | |
@@ -51,13 +51,13 @@ Gustavo Noronha `kov` | LCG | 6 Dec 11:30 | LCG | 11 Dec 12:15|
 Gwang Yoon Hwang `yoon` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15
 Habib Virji `habibv` | LCG | 6 Dec 20:40| LCG | 10 Dec 15:30
 Javier Fernandez `lajava` | Local | | |
-Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25
+Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25 | Vegetarian
 Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10
-Martin Robinson `mrobinson` | Bus | 6 Dec | |
+Martin Robinson `mrobinson` | Bus | 6 Dec | | | Vegetarian
 Michael Catanzaro `mcatanzaro` | LCG | 6 Dec 12:50 | LCG | 15 Dec 13:10
 Mihnea Ovidenie `mihnea` | LCG | 5 Dec | LCG | 11 Dec
 Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
-Sebastian Dröge `slomo` | LCG | 6 Dec 12:50 | LCG | 11 Dec 9:25 |
+Sebastian Dröge `slomo` | LCG | 6 Dec 12:50 | LCG | 11 Dec 9:25 | Vegan
 Sergio Villar Senin `svillar` | Bus | 8 Dec | Bus | 9 Dec
 Tomas Popela `tpopela` | LCG | 6 Dec 23:10 | LCG | 11 Dec 6:45
 Xabier Rodriguez Calvar `calvaris` | Local | | |
