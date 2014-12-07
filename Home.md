@@ -17,9 +17,9 @@
 * **MathML** - martin, alex
 * **CSS Features** - rego, alex
 * **JavaScript Engines** - aperezdc, ossy, zherczeg
-* **Networking** - kov, KaL
-* **Multimedia & WebRTC** - yoon, kov, KaL
-* **WebKitGTK+** - martin, aperezdc, alex, kov, KaL
+* **Networking** - kov, KaL, mcatanzaro
+* **Multimedia & WebRTC** - yoon, kov, KaL, mcatanzaro
+* **WebKitGTK+** - martin, aperezdc, alex, kov, KaL, mcatanzaro
 * **Tools & Tests** - ossy
 * **Graphics** - martin, yoon, aperezdc, alex, kov, zherczeg, KaL
 * **Web Platform Features** - martin, kov, KaL
