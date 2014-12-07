@@ -64,7 +64,7 @@ Xabier Rodriguez Calvar `calvaris` | Local | | |
 Yosef Or Boczko `yoseforb` | | | |
 Youenn Fablet `youenn` | LCG | 6 Dec 12:50 | LCG | 10 Dec 17:35
 Zan Dobersek `zdobersek` | LCG | 6 Dec 23:05 | |
-Zoltan Herczeg `zherczeg` | LCG | 6 Dec 15:35 | LCG | 10 Dec 6:30 am
+Zoltan Herczeg `zherczeg` | LCG | 6 Dec 15:35 | LCG | 10 Dec 6:30 am | Meat
 
 ## IRC channel
 
