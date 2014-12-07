@@ -38,7 +38,7 @@ Alberto Garcia `bertogg` | Local | | | | Fish
 Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35 |  Fish
 Alex Surkov `surkov` | | | |
 Andy Wingo `wingo` | LCG | 7 Dec 12:50 | LCG | 14 Dec 17:35 | Vegetarian
-Carlos Alberto Lopez Perez `clopez` | Local | | | Meat
+Carlos Alberto Lopez Perez `clopez` | Local | | | | Meat
 Carlos Garcia Campos `KaL` | LCG | 6 Dec 15:35 | LCG | 14 Dec 20:40 | Meat
 Claudio Saavedra `claudio___` | | | | | Fish
 ChangSeok Oh `changseok` | LCG | 6 Dec 20:40 | LCG | 11 Dec 06:45 | Meat
