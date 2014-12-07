@@ -15,12 +15,12 @@
 
 ## Breakout Sessions
 * **MathML** - martin, alex
-* **CSS Features**
-* **JavaScript Engines**
-* **Networking**
-* **Multimedia & WebRTC**
+* **CSS Features** - 
+* **JavaScript Engines** - 
+* **Networking** - 
+* **Multimedia & WebRTC** - 
 * **WebKitGTK+** - martin
-* **Tools & Tests**
+* **Tools & Tests** - 
 * **Graphics** - martin
 * **Web Platform Features** - martin
 
