@@ -4,7 +4,7 @@
 
               | Sun 7th | Mon 8th | Tue 9th | Wed 10th
 :------------:| :--------:|:--------:|:---------:|:-----------:
-10:00 - 10:30 | **"Kick-off Presentation"** by `mrobinson` | **"CSS Grid Layout"** by `svillar` | **"TyGL WebKit Port"** by `zherczegp` | **"Servo Overview"** by `mrobinson`
+10:00 - 10:30 | **"Kick-off Presentation"** by `mrobinson` | **"CSS Grid Layout"** by `svillar` | **"TyGL WebKit Port"** by `zherczeg` | **"Servo Overview"** by `mrobinson`
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking** | **Hacking** |
 13:30 - 15:00 | _Lunch Buffet_ | _Lunch [The Babel](http://thebabel.es/)_ | _Lunch Buffet_ | _Lunch Buffet_
 15:00 - 15:30 | **"Raspberry Pi Browser"** by `changseok` & `kov` | **"JavaScript New Features"** by `wingo`  | **"WebKit Wayland Port"** by `zdobersek` | **"WebRTC"** by Philippe Normand (tentative)
@@ -15,7 +15,7 @@
 
 ## Breakout Sessions
 * **MathML** - martin, alex
-* **CSS Features** - rego, alex
+* **CSS Features** - rego, alex, (zherczeg)
 * **JavaScript Engines** - aperezdc, ossy, zherczeg
 * **Networking** - kov, KaL, mcatanzaro
 * **Multimedia & WebRTC** - yoon, kov, KaL, mcatanzaro
