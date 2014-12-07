@@ -50,7 +50,7 @@ Guillaume Emont `guijemont` | LCG | 7 Dec 21:25 | |
 Gustavo Noronha `kov` | LCG | 6 Dec 11:30 | LCG | 11 Dec 12:15|
 Gwang Yoon Hwang `yoon` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15 | Meat
 Habib Virji `habibv` | LCG | 6 Dec 20:40| LCG | 10 Dec 15:30
-Javier Fernandez `lajava` | Local | | |
+Javier Fernandez `lajava` | Local | | Fish |
 Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25 | Vegetarian
 Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10 | Meat
 Martin Robinson `mrobinson` | Bus | 6 Dec | | | Vegetarian
