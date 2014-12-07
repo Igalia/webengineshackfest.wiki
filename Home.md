@@ -13,7 +13,7 @@
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
 
 * **MathML** - Sunday 12:30 - martin, alex, fredw, jdiggs, lajava
-* **WebKitGTK+** - Sunday 15:30  martin, aperezdc, alex, kov, KaL, mcatanzaro, changseok, zdobersek, slomo
+* **WebKitGTK+** - Sunday 15:30  martin, aperezdc, alex, berto, kov, KaL, mcatanzaro, changseok, zdobersek, slomo
 * **Tools & Tests** - Sunday 15:30 - ossy, clopez
 * **Networking** - Sunday 16:30 - kov, KaL, mcatanzaro, habibv
 * **Graphics** - Sunday 17:30 - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok, habibv, zdobersek\
