@@ -15,14 +15,14 @@
 
 ## Breakout Sessions
 * **MathML** - martin, alex
-* **CSS Features** - rego, alex, (zherczeg), changseok
-* **JavaScript Engines** - aperezdc, ossy, zherczeg
-* **Networking** - kov, KaL, mcatanzaro
-* **Multimedia & WebRTC** - yoon, kov, KaL, mcatanzaro
+* **CSS Features** - rego, alex, (zherczeg), changseok, habibv
+* **JavaScript Engines** - aperezdc, ossy, zherczeg, habibv
+* **Networking** - kov, KaL, mcatanzaro, habibv
+* **Multimedia & WebRTC** - yoon, kov, KaL, mcatanzaro, habibv
 * **WebKitGTK+** - martin, aperezdc, alex, kov, KaL, mcatanzaro, changseok
 * **Tools & Tests** - ossy
-* **Graphics** - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok
-* **Web Platform Features** - martin, kov, KaL, changseok
+* **Graphics** - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok, habibv
+* **Web Platform Features** - martin, kov, KaL, changseok, habibv
 
 ## Attendees
 
