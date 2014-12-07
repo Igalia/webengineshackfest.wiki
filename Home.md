@@ -16,12 +16,12 @@
 ## Breakout Sessions
 * **MathML** - martin, alex
 * **CSS Features** - rego, alex
-* **JavaScript Engines** - aperezdc, ossy
+* **JavaScript Engines** - aperezdc, ossy, zherczeg
 * **Networking** - kov
 * **Multimedia & WebRTC** - yoon, kov
 * **WebKitGTK+** - martin, aperezdc, alex, kov
 * **Tools & Tests** - ossy
-* **Graphics** - martin, yoon, aperezdc, alex, kov
+* **Graphics** - martin, yoon, aperezdc, alex, kov, zherczeg
 * **Web Platform Features** - martin, kov
 
 ## Attendees
