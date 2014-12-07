@@ -20,7 +20,7 @@
 * **Web Platform Features** - Sunday 18:30 - martin, kov, KaL, changseok, habibv, zdobersek
 * **JavaScript Engines** - Monday 10:30 - aperezdc, ossy, zherczeg, habibv, dpino
 * **Multimedia & WebRTC** - Monday 11:30 - yoon, kov, KaL, mcatanzaro, habibv, zdobersek, slomo
-* **CSS Features** - Tuesday 10:30 -  rego, alex, (zherczeg), changseok, habibv, lajava
+* **CSS Features** - Monday 12:30 -  rego, alex, (zherczeg), changseok, habibv, lajava
 
 ## Attendees
 
