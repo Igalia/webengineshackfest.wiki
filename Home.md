@@ -54,7 +54,7 @@ Javier Fernandez `lajava` | Local | | | | Fish |
 Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25 | Vegetarian
 Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10 | Meat
 Martin Robinson `mrobinson` | Bus | 6 Dec | | | Vegetarian
-Michael Catanzaro `mcatanzaro` | LCG | 6 Dec 12:50 | LCG | 15 Dec 13:10
+Michael Catanzaro `mcatanzaro` | LCG | 6 Dec 12:50 | LCG | 15 Dec 13:10 | Meat
 Mihnea Ovidenie `mihnea` | LCG | 5 Dec | LCG | 11 Dec | Fish
 Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
 Sebastian Dröge `slomo` | LCG | 6 Dec 12:50 | LCG | 11 Dec 9:25 | Vegan
