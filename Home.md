@@ -20,7 +20,7 @@
 * **Networking** - kov, KaL, mcatanzaro, habibv
 * **Multimedia & WebRTC** - yoon, kov, KaL, mcatanzaro, habibv, zdobersek
 * **WebKitGTK+** - martin, aperezdc, alex, kov, KaL, mcatanzaro, changseok, zdobersek
-* **Tools & Tests** - ossy
+* **Tools & Tests** - ossy, clopez
 * **Graphics** - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok, habibv, zdobersek
 * **Web Platform Features** - martin, kov, KaL, changseok, habibv, zdobersek
 
