@@ -13,6 +13,17 @@
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
 
 
+## Breakout Sessions
+* **MathML**
+* **CSS Features**
+* **JavaScript Engines**
+* **Networking**
+* **Multimedia & WebRTC**
+* **WebKitGTK+**
+* **Tools & Tests**
+* **Graphics**
+* **Web Platform Features**
+
 ## Attendees
 
 Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time
