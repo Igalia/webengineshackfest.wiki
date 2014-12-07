@@ -34,7 +34,7 @@
 Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time | Fish/Meat/Vegetarian/Vegan
 -----|----------------------------|-------------------|--------------------------------|---------------------|---------------
 Adrian Perez de Castro `aperezdc` | Train | 6 Dec | | | Meat
-Alberto Garcia `bertogg` | Local | | |
+Alberto Garcia `bertogg` | Local | | | Fish
 Alejandro G. Castro `alexg__` | LCG | 6 Dec 15:00 | LCG | 15 Dec 11:35 |  Fish
 Alex Surkov `surkov` | | | |
 Andy Wingo `wingo` | LCG | 7 Dec 12:50 | LCG | 14 Dec 17:35 | Vegetarian
