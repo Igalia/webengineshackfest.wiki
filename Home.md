@@ -21,7 +21,7 @@
 * **Multimedia & WebRTC** - yoon
 * **WebKitGTK+** - martin, aperezdc
 * **Tools & Tests** - 
-* **Graphics** - martin, yoon
+* **Graphics** - martin, yoon, aperezdc
 * **Web Platform Features** - martin
 
 ## Attendees
