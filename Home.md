@@ -52,7 +52,7 @@ Gwang Yoon Hwang `yoon` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15
 Habib Virji `habibv` | LCG | 6 Dec 20:40| LCG | 10 Dec 15:30
 Javier Fernandez `lajava` | Local | | |
 Joanmarie Diggs `joanie` | LCG | 6 Dec 12:50 | LCG | 16 Dec 9:25 | Vegetarian
-Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10
+Manuel Rego Casasnovas `rego` | Train | 7 Dec 9:24 | Train | 10 Dec 21.10 | Meat
 Martin Robinson `mrobinson` | Bus | 6 Dec | | | Vegetarian
 Michael Catanzaro `mcatanzaro` | LCG | 6 Dec 12:50 | LCG | 15 Dec 13:10
 Mihnea Ovidenie `mihnea` | LCG | 5 Dec | LCG | 11 Dec
