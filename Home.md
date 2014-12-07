@@ -14,7 +14,7 @@
 
 
 ## Breakout Sessions
-* **MathML** - martin, alex
+* **MathML** - martin, alex, fredw, jdiggs
 * **CSS Features** - rego, alex, (zherczeg), changseok, habibv
 * **JavaScript Engines** - aperezdc, ossy, zherczeg, habibv, dpino
 * **Networking** - kov, KaL, mcatanzaro, habibv
