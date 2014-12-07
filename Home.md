@@ -17,12 +17,12 @@
 * **MathML** - martin, alex
 * **CSS Features** - rego, alex
 * **JavaScript Engines** - aperezdc, ossy
-* **Networking** - 
-* **Multimedia & WebRTC** - yoon
-* **WebKitGTK+** - martin, aperezdc, alex
+* **Networking** - kov
+* **Multimedia & WebRTC** - yoon, kov
+* **WebKitGTK+** - martin, aperezdc, alex, kov
 * **Tools & Tests** - ossy
-* **Graphics** - martin, yoon, aperezdc, alex
-* **Web Platform Features** - martin
+* **Graphics** - martin, yoon, aperezdc, alex, kov
+* **Web Platform Features** - martin, kov
 
 ## Attendees
 
