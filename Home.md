@@ -47,7 +47,7 @@ Dan Winship `danw` | LCG | 6 Dec 15:35 | LCG | 11 Dec 12:15
 Diego Pino `dpino` | Train | 6 Dec | Train | 14 Dec |
 Frederic Wang `fredw` | LCG | 6 Dec 15:35 | LCG | 11 Dec 16:15 |
 Guillaume Emont `guijemont` | LCG | 7 Dec 21:25 | |
-Gustavo Noronha `kov` | LCG | 6 Dec 11:30 | LCG | 11 Dec 12:15|
+Gustavo Noronha `kov` | LCG | 6 Dec 11:30 | LCG | 11 Dec 12:15| Fish
 Gwang Yoon Hwang `yoon` | LCG | 6 Dec 15:35 | LCG | 18 Dec 12:15 | Meat
 Habib Virji `habibv` | LCG | 6 Dec 20:40| LCG | 10 Dec 15:30
 Javier Fernandez `lajava` | Local | | Fish |
