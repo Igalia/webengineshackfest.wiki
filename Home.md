@@ -16,10 +16,10 @@
 ## Breakout Sessions
 * **MathML** - martin, alex
 * **CSS Features** - rego
-* **JavaScript Engines** - 
+* **JavaScript Engines** - aperezdc
 * **Networking** - 
 * **Multimedia & WebRTC** - 
-* **WebKitGTK+** - martin
+* **WebKitGTK+** - martin, aperezdc
 * **Tools & Tests** - 
 * **Graphics** - martin
 * **Web Platform Features** - martin
