@@ -15,13 +15,13 @@
 
 ## Breakout Sessions
 * **MathML** - martin, alex
-* **CSS Features** - rego
+* **CSS Features** - rego, alex
 * **JavaScript Engines** - aperezdc
 * **Networking** - 
 * **Multimedia & WebRTC** - yoon
-* **WebKitGTK+** - martin, aperezdc
+* **WebKitGTK+** - martin, aperezdc, alex
 * **Tools & Tests** - 
-* **Graphics** - martin, yoon, aperezdc
+* **Graphics** - martin, yoon, aperezdc, alex
 * **Web Platform Features** - martin
 
 ## Attendees
