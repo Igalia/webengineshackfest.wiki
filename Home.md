@@ -60,9 +60,9 @@ Philippe Normand `philn` | LCG | 7 Dec 21:25 | |
 Sebastian Dröge `slomo` | LCG | 6 Dec 12:50 | LCG | 11 Dec 9:25 | Vegan
 Sergio Villar Senin `svillar` | Bus | 8 Dec | Bus | 9 Dec
 Tomas Popela `tpopela` | LCG | 6 Dec 23:10 | LCG | 11 Dec 6:45
-Xabier Rodriguez Calvar `calvaris` | Local | | |
+Xabier Rodriguez Calvar `calvaris` | Local | | | Meat
 Yosef Or Boczko `yoseforb` | | | |
-Youenn Fablet `youenn` | LCG | 6 Dec 12:50 | LCG | 10 Dec 17:35
+Youenn Fablet `youenn` | LCG | 6 Dec 12:50 | LCG | 10 Dec 17:35 | Meat
 Zan Dobersek `zdobersek` | LCG | 6 Dec 23:05 | | | Meat
 Zoltan Herczeg `zherczeg` | LCG | 6 Dec 15:35 | LCG | 10 Dec 6:30 am | Meat
 
