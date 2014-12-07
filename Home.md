@@ -12,17 +12,15 @@
 21:00 - 22:30 | _Dinner Kebab_ | _Dinner [Cambalache](http://www.pizzeriascambalache.es/)_ | _Dinner [Artabria](http://www.restauranteartabria.com/)_ | _Open Dinner (You decide)_
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
 
-
-## Breakout Sessions
-* **MathML** - martin, alex, fredw, jdiggs, lajava
-* **CSS Features** - rego, alex, (zherczeg), changseok, habibv, lajava
-* **JavaScript Engines** - aperezdc, ossy, zherczeg, habibv, dpino
-* **Networking** - kov, KaL, mcatanzaro, habibv
-* **Multimedia & WebRTC** - yoon, kov, KaL, mcatanzaro, habibv, zdobersek
-* **WebKitGTK+** - martin, aperezdc, alex, kov, KaL, mcatanzaro, changseok, zdobersek
-* **Tools & Tests** - ossy, clopez
-* **Graphics** - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok, habibv, zdobersek
-* **Web Platform Features** - martin, kov, KaL, changseok, habibv, zdobersek
+* **MathML** - Sunday 12:30pm - martin, alex, fredw, jdiggs, lajava
+* **WebKitGTK+** - Sunday 15:30pm  martin, aperezdc, alex, kov, KaL, mcatanzaro, changseok, zdobersek
+* **Tools & Tests** - Sunday 15:30pm - ossy, clopez
+* **Networking** - Sunday 16:30pm - kov, KaL, mcatanzaro, habibv
+* **Graphics** - Sunday 17:30pm - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok, habibv, zdobersek\
+* **Web Platform Features** - Sunday 18:30pm - martin, kov, KaL, changseok, habibv, zdobersek
+* **JavaScript Engines** - Monday 10:30pm - aperezdc, ossy, zherczeg, habibv, dpino
+* **Multimedia & WebRTC** - Monday 11:30pm - yoon, kov, KaL, mcatanzaro, habibv, zdobersek
+* **CSS Features** - Tuesday 10:30pm -  rego, alex, (zherczeg), changseok, habibv, lajava
 
 ## Attendees
 
