@@ -42,7 +42,7 @@ Carlos Alberto Lopez Perez `clopez` | Local | | |
 Carlos Garcia Campos `KaL` | LCG | 6 Dec 15:35 | LCG | 14 Dec 20:40
 Claudio Saavedra `claudio___` | | | |
 ChangSeok Oh `changseok` | LCG | 6 Dec 20:40 | LCG | 11 Dec 06:45
-Csaba Osztrogonac `ossy` | LCG | 6 Dec 15:35 | LCG | 10 Dec 6:30 am
+Csaba Osztrogonac `ossy` | LCG | 6 Dec 15:35 | LCG | 10 Dec 6:30 am | Vegetarian
 Dan Winship `danw` | LCG | 6 Dec 15:35 | LCG | 11 Dec 12:15
 Diego Pino `dpino` | Train | 6 Dec | Train | 14 Dec |
 Frederic Wang `fredw` | LCG | 6 Dec 15:35 | LCG | 11 Dec 16:15 |
