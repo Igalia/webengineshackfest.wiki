@@ -7,7 +7,7 @@
 10:00 - 10:30 | **"Kick-off Presentation"** by `mrobinson` | **"CSS Grid Layout"** by `svillar` | **"TyGL WebKit Port"** by `zherczeg` | **"Servo Overview"** by `mrobinson`
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking** | **Hacking** |
 13:30 - 15:00 | _Lunch Buffet_ | _Lunch [The Babel](http://thebabel.es/)_ | _Lunch Buffet_ | _Lunch Buffet_
-15:00 - 15:30 | **"Raspberry Pi Browser"** by `changseok` & `kov` | **"JavaScript New Features"** by `wingo`  | **"WebKit Wayland Port"** by `zdobersek` | **"WebRTC"** by `philn` (moved to break-out session)
+15:00 - 15:30 | **"Raspberry Pi Browser"** by `changseok` & `kov` | [**"State of JS Implementations"** by `wingo`](http://www.webengineshackfest.org/slides/state-of-js-implementations-2014-edition-by-andy-wingo.pdf) | **"WebKit Wayland Port"** by `zdobersek` | **"WebRTC"** by `philn` (moved to break-out session)
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking** | **Hacking**
 21:00 - 22:30 | _Dinner Kebab_ | _Dinner [Cambalache](http://www.pizzeriascambalache.es/)_ | _Dinner [Artabria](http://www.restauranteartabria.com/)_ | _Open Dinner (You decide)_
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
