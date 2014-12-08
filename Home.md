@@ -20,9 +20,9 @@
 * **Networking** - Sunday 16:30 - kov, KaL, mcatanzaro, habibv
 * **Graphics** - Sunday 17:30 - martin, yoon, aperezdc, alex, kov, zherczeg, KaL, changseok, habibv, zdobersek\
 * **Web Platform Features** - Sunday 18:30 - martin, kov, KaL, changseok, habibv, zdobersek
-* **JavaScript Engines** - Monday 10:30 - aperezdc, ossy, zherczeg, habibv, dpino, guijemont
 * **Multimedia & WebRTC** - Monday 11:30 - yoon, kov, KaL, mcatanzaro, habibv, zdobersek, slomo
 * **CSS Features** - Monday 12:30 -  rego, alex, (zherczeg), changseok, habibv, lajava
+* **JavaScript Engines** - Monday 15:30 - aperezdc, ossy, zherczeg, habibv, dpino, guijemont
 
 ## Reports
 
