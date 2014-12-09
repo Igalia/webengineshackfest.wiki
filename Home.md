@@ -23,7 +23,7 @@
 * **Multimedia & WebRTC** - Monday 11:30 - yoon, kov, KaL, mcatanzaro, habibv, zdobersek, slomo
 * **CSS Features** - Monday 12:30 -  rego, alex, (zherczeg), changseok, habibv, lajava
 * **JavaScript Engines** - Monday 15:30 - aperezdc, ossy, zherczeg, habibv, dpino, guijemont
-* **Epiphany** - Tuesday - 15:30 - claudio, hadess (remotely), kov, mcatanzaro, berto, KaL
+* **Epiphany** - Tuesday - 15:30 - claudio, hadess (remotely), kov, mcatanzaro, berto, KaL, aperezdc
 * **WebKitGTK+ Planning** - Tuesday 16:00
 ## Reports
 
