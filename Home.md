@@ -27,6 +27,7 @@
 * **WebKitGTK+ Planning** - Tuesday 16:00
 ## Reports
 
+* [**state of js implementations, 2014 edition**](https://wingolog.org/archives/2014/12/09/state-of-js-implementations-2014-edition) by `wingo`
 * ...
 
 
