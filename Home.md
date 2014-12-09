@@ -24,7 +24,7 @@
 * **CSS Features** - Monday 12:30 -  rego, alex, (zherczeg), changseok, habibv, lajava
 * **JavaScript Engines** - Monday 15:30 - aperezdc, ossy, zherczeg, habibv, dpino, guijemont
 * **Epiphany** - Tuesday - xx:xx - claudio, hadess (remotely), kov, mcatanzaro, berto, KaL
-
+* **WebKitGTK+ Planning** - Tuesday 15:30
 ## Reports
 
 * ...
