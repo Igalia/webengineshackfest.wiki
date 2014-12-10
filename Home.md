@@ -4,10 +4,10 @@
 
               | Sun 7th | Mon 8th | Tue 9th | Wed 10th
 :------------:| :--------:|:--------:|:---------:|:-----------:
-10:00 - 10:30 | **"Kick-off Presentation"** by `mrobinson` | [**"CSS Grid Layout"** by `svillar`](http://www.webengineshackfest.org/slides/css-grid-layout-by-sergio-villar.pdf) | [**"GPU Based 2D Rendering With TyGL"** by `zherczeg`](http://www.webengineshackfest.org/slides/gpu-based-2d-rendering-with-tygl-by-zoltan-herczeg.pdf) | **"Servo Overview"** by `mrobinson`
+10:00 - 10:30 | **"Kick-off Presentation"** by `mrobinson` | [**"CSS Grid Layout"** by `svillar`](http://www.webengineshackfest.org/slides/css-grid-layout-by-sergio-villar.pdf) | [**"GPU Based 2D Rendering With TyGL"** by `zherczeg`](http://www.webengineshackfest.org/slides/gpu-based-2d-rendering-with-tygl-by-zoltan-herczeg.pdf) | [**"A short introduction to Servo"** by `mrobinson`](http://www.webengineshackfest.org/slides/a-short-introduction-to-servo-by-martin-robinson.pdf)
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking** | **Hacking** |
 13:30 - 15:00 | _Lunch Buffet_ | _Lunch [The Babel](http://thebabel.es/)_ | _Lunch Buffet_ | _Lunch Buffet_
-15:00 - 15:30 | [**"Raspberry Pi Browser"** by `changseok` & `kov`](http://www.webengineshackfest.org/slides/raspberry-pi-browser-by-changSeok-oh-and-gustavo-noronha.pdf) | [**"State of JS Implementations"** by `wingo`](http://www.webengineshackfest.org/slides/state-of-js-implementations-2014-edition-by-andy-wingo.pdf) | **"WebKit Wayland Port"** by `zdobersek` | _free slot_
+15:00 - 15:30 | [**"Raspberry Pi Browser"** by `changseok` & `kov`](http://www.webengineshackfest.org/slides/raspberry-pi-browser-by-changSeok-oh-and-gustavo-noronha.pdf) | [**"State of JS Implementations"** by `wingo`](http://www.webengineshackfest.org/slides/state-of-js-implementations-2014-edition-by-andy-wingo.pdf) | [**"WebKit for Wayland"** by `zdobersek`](http://www.webengineshackfest.org/slides/webkit-for-wayland-by-zan-dobersek.pdf) | _free slot_
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking** | **Hacking**
 21:00 - 22:30 | _Dinner Kebab_ | _Dinner [Cambalache](http://www.pizzeriascambalache.es/)_ | _Dinner [Artabria](http://www.restauranteartabria.com/)_ | _Open Dinner (You decide)_
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
