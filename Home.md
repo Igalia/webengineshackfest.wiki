@@ -25,6 +25,8 @@
 * **JavaScript Engines** - Monday 15:30 - aperezdc, ossy, zherczeg, habibv, dpino, guijemont
 * **Epiphany** - Wednesday - 15:30 - claudio, hadess (remotely), kov, mcatanzaro, berto, KaL, aperezdc
 * **WebKitGTK+ Planning** - Tuesday 16:00
+* **WebKitGTK+ Security Model** - Wednesday 10:30
+
 ## Reports
 
 * [**state of js implementations, 2014 edition**](https://wingolog.org/archives/2014/12/09/state-of-js-implementations-2014-edition) by `wingo`
