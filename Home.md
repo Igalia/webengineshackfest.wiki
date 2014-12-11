@@ -31,6 +31,7 @@
 
 * [**state of js implementations, 2014 edition**](https://wingolog.org/archives/2014/12/09/state-of-js-implementations-2014-edition) by `wingo`
 * [**Web Engines Hackfest 2014**](http://blogs.igalia.com/mrego/2014/12/10/web-engines-hackfest-2014/) by `rego`
+* [**Web Engines Hackfest 2014**](http://blogs.igalia.com/jfernandez/2014/12/11/web-engines-hackfest-2014/) by `lajava`
 * ...
 
 
