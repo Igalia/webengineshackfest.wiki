@@ -33,7 +33,7 @@
 * [**Web Engines Hackfest 2014**](http://blogs.igalia.com/mrego/2014/12/10/web-engines-hackfest-2014/) by `rego`
 * [**Web Engines Hackfest 2014**](http://blogs.igalia.com/jfernandez/2014/12/11/web-engines-hackfest-2014/) by `lajava`
 * [**Web Engines Hackfest 2014**](https://coaxion.net/blog/2014/12/web-engines-hackfest-2014/) by `slomo`
-* ...
+* [**Web Engines Hackfest 2014**](http://base-art.net/Articles/web-engines-hackfest-2014/) by `philn`
 
 
 ## Attendees
