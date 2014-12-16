@@ -29,12 +29,12 @@
 
 ## Reports
 
-* [**state of js implementations, 2014 edition**](https://wingolog.org/archives/2014/12/09/state-of-js-implementations-2014-edition) by `wingo`
-* [**Web Engines Hackfest 2014**](http://blogs.igalia.com/mrego/2014/12/10/web-engines-hackfest-2014/) by `rego`
-* [**Web Engines Hackfest 2014**](http://blogs.igalia.com/jfernandez/2014/12/11/web-engines-hackfest-2014/) by `lajava`
-* [**Web Engines Hackfest 2014**](https://coaxion.net/blog/2014/12/web-engines-hackfest-2014/) by `slomo`
-* [**Web Engines Hackfest 2014**](http://base-art.net/Articles/web-engines-hackfest-2014/) by `philn`
-
+* [**state of js implementations, 2014 edition**](https://wingolog.org/archives/2014/12/09/state-of-js-implementations-2014-edition) by `wingo` (9 Dec 2014)
+* [**Web Engines Hackfest 2014**](http://blogs.igalia.com/mrego/2014/12/10/web-engines-hackfest-2014/) by `rego` (10 Dec 2014)
+* [**Web Engines Hackfest 2014**](http://blogs.igalia.com/jfernandez/2014/12/11/web-engines-hackfest-2014/) by `lajava` (11 Dec 2014)
+* [**Web Engines Hackfest 2014**](https://coaxion.net/blog/2014/12/web-engines-hackfest-2014/) by `slomo` (11 Dec 2014)
+* [**Web Engines Hackfest 2014**](http://base-art.net/Articles/web-engines-hackfest-2014/) by `philn` (15 Dec 2014)
+* [**Web Engines Hackfest 2014**](http://blog.kov.eti.br/2014/12/web-engines-hackfest-2014/) by `kov` (15 Dec 2014)
 
 ## Attendees
 
