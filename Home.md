@@ -35,6 +35,8 @@
 * [**Web Engines Hackfest 2014**](https://coaxion.net/blog/2014/12/web-engines-hackfest-2014/) by `slomo` (11 Dec 2014)
 * [**Web Engines Hackfest 2014**](http://base-art.net/Articles/web-engines-hackfest-2014/) by `philn` (15 Dec 2014)
 * [**Web Engines Hackfest 2014**](http://blog.kov.eti.br/2014/12/web-engines-hackfest-2014/) by `kov` (15 Dec 2014)
+* [**Web Engines Hackfest 2014**](http://blogs.igalia.com/xrcalvar/2015/01/07/streams-api-in-webkit-at-the-web-engines-hackfest/) by `calvaris` (8 Jan 2015)
+
 
 ## Attendees
 
