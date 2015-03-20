@@ -36,6 +36,7 @@
 * [**Web Engines Hackfest 2014**](http://base-art.net/Articles/web-engines-hackfest-2014/) by `philn` (15 Dec 2014)
 * [**Web Engines Hackfest 2014**](http://blog.kov.eti.br/2014/12/web-engines-hackfest-2014/) by `kov` (15 Dec 2014)
 * [**Streams API in WebKit at the Web Engines Hackfest**](http://blogs.igalia.com/xrcalvar/2015/01/07/streams-api-in-webkit-at-the-web-engines-hackfest/) by `calvaris` (8 Jan 2015)
+* [**JPEG-XR support on blink**](https://medium.com/@changseok/jpeg-xr-support-on-blink-175b47e8cf79) by `changseok` (20 Mar 2015)
 
 
 ## Attendees
