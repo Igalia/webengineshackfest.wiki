@@ -1,5 +1,56 @@
 # Web Engines Hackfest 2015
 
+URL: http://www.webengineshackfest.org
+
+## Scheduling
+
+              | Mon 7th | Tue 8th | Wed 9th
+:------------:| :--------:|:--------:|:---------:
+10:00 - 10:30 | **"Kick-off Presentation"** by `TBD` | **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD`
+10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
+13:30 - 15:00 | _Lunch TBD_ | _Lunch TBD_ | _Lunch TBD_
+15:00 - 15:30 |  **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD`
+15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking** | **Hacking**
+21:00 - 22:30 | _Dinner TBD_ | _Dinner TBD_ | _Dinner TBD_ | _Dinner TBD_
+22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
+
+### Breakout sessions
+
+* **TBD**
+
+## Attendees
+
+Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time | Fish/Meat/Vegetarian/Vegan
+-----|----------------------------|-------------------|--------------------------------|---------------------|---------------
+Alberto García | | | | |
+Alejandro G. Castro | | | | |
+Andrey Fedorov | | | | |
+Carlos A. López Pérez | | | | |
+Carlos García Campos | | | | |
+ChangSeok Oh | | | | |
+Claudio Saavedra | | | | |
+Dominik Röttsches | | | | |
+Enrique Ocaña González | | | | |
+Frédéric Wang | | | | |
+Gustavo Noronha | | | | |
+Gwang Yoon Hwang | | | | |
+Gyuyoung Kim | | | | |
+Hyowon Kim | | | | |
+Javier Fernández | | | | |
+Joanmarie Diggs | | | | |
+João Oliveira | | | | |
+Manuel Rego | | | | |
+Martin Robinson | | | | |
+Michael Catanzaro | | | | |
+Philippe Normand | | | | |
+Ryuan Choi | | | | |
+Sergio Villar Senín | | | | |
+Tomas Popela | | | | |
+Xabier Rodríguez Calvar | | | | |
+Youenn Fablet | | | | |
+Žan Dobersek | | | | |
+
+
 ## IRC channel
 
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
