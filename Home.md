@@ -31,7 +31,7 @@ ChangSeok Oh | | | | |
 Claudio Saavedra | | | | |
 Dominik Röttsches | | | | |
 Enrique Ocaña González | | | | |
-Frédéric Wang | | | | |
+Frédéric Wang | LCG | 4 Dec 16:55 | LCG | 11 Dec 15:30 |
 Gustavo Noronha | | | | |
 Gwang Yoon Hwang | | | | |
 Gyuyoung Kim | | | | |
