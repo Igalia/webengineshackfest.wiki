@@ -20,7 +20,7 @@ URL: http://www.webengineshackfest.org
 
 ## Attendees
 
-Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time | Fish/Meat/Vegetarian/Vegan
+Name | Arrival at station/airport | Arrival Date/Time | Departure from station/airport | Departure Date/Time | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
 -----|----------------------------|-------------------|--------------------------------|---------------------|---------------
 Alberto García | | | | |
 Alejandro G. Castro | | | | |
