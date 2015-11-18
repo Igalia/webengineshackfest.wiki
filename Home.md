@@ -30,7 +30,7 @@ URL: http://www.webengineshackfest.org
 
 #### Epiphany
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, csaavedra
+* People: KaL, kov, clopez, mcatanzaro, csaavedra, Arnaud
 * Tasks:
   * ...
 
