@@ -92,7 +92,7 @@ Javier Fernández | | | | |
 Joanmarie Diggs | | | | |
 João Oliveira | | | | |
 Manuel Rego | | | | |
-Martin Robinson | | | | |
+Martin Robinson | Train station | 7 December 7:48 | LCG | 14 Dec 7:00 | Vegetarian |
 Michael Catanzaro | LCG | 5 Dec 12:50 | LCG | 14 Dec 09:20 |
 Philippe Normand | | | | |
 Ryuan Choi | | | | |
