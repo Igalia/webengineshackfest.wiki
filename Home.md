@@ -41,7 +41,7 @@ Joanmarie Diggs | | | | |
 João Oliveira | | | | |
 Manuel Rego | | | | |
 Martin Robinson | | | | |
-Michael Catanzaro | | | | |
+Michael Catanzaro | LCG | 5 Dec 12:50 | LCG | 14 Dec 09:20 |
 Philippe Normand | | | | |
 Ryuan Choi | | | | |
 Sergio Villar Senín | | | | |
