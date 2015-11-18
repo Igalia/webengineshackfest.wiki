@@ -16,7 +16,59 @@ URL: http://www.webengineshackfest.org
 
 ### Breakout sessions
 
-* **TBD**
+#### WebKitGTK+
+* Date: Mon 7th - XX:XX
+* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin
+* Tasks: 
+  * ...
+
+#### WebKit for Wayland
+* Date: Mon 7th - XX:XX
+* People: zan, clopez, yoon
+* Tasks:
+  * ...
+
+#### Epiphany
+* Date: Mon 7th - XX:XX
+* People: KaL, kov, clopez, mcatanzaro, csaavedra
+* Tasks:
+  * ...
+
+#### Graphics
+* Date: Mon 7th - XX:XX
+* People: yoon, zan
+* Tasks:
+  * ...
+
+#### Multimedia
+* Date: Mon 7th - XX:XX
+* People: philn, eocanha
+* Tasks:
+  * ...
+
+#### Streams
+* Date: Mon 7th - XX:XX
+* People: calvaris, youenn
+* Tasks:
+  * ...
+
+#### MathML
+* Date: Mon 7th - XX:XX
+* People: alex, lajava, martin, joanie, fred, rego
+* Tasks:
+  * ...
+
+#### Layout
+* Date: Mon 7th - XX:XX
+* People: drott, lajava, rego, svillar
+* Tasks:
+  * ...
+
+#### Servo
+* Date: Mon 7th - XX:XX
+* People: martin, joao
+* Tasks:
+  * ...
 
 ## Attendees
 
