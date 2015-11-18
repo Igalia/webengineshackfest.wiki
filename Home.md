@@ -83,7 +83,7 @@ ChangSeok Oh | | | |
 Claudio Saavedra | | | |
 Dominik Röttsches | | | |
 Enrique Ocaña González | | | |
-Frédéric Wang | LCG @ 4 Dec 16:55 | LCG @ 11 Dec 15:30 |
+Frédéric Wang | LCG @ <br/> 4 Dec 16:55 | LCG @ <br/> 11 Dec 15:30 |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
 Gyuyoung Kim | | | |
@@ -92,8 +92,8 @@ Javier Fernández | | | |
 Joanmarie Diggs | | | |
 João Oliveira | | | |
 Manuel Rego | | | |
-Martin Robinson | Train station @ 7 December 7:48 | LCG @ 14 Dec 7:00 | Vegetarian |
-Michael Catanzaro | LCG @ 5 Dec 12:50 | LCG @ 14 Dec 09:20 |
+Martin Robinson | Train station @ <br/> 7 Dec 7:48 | LCG @ <br/> 14 Dec 7:00 | Vegetarian |
+Michael Catanzaro | LCG @ <br/> 5 Dec 12:50 | LCG @ <br/> 14 Dec 09:20 |
 Philippe Normand | | | |
 Ryuan Choi | | | |
 Sergio Villar Senín | | | |
