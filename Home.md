@@ -93,7 +93,7 @@ Hyowon Kim | | | |
 Javier Fernández | | | |
 Joanmarie Diggs | | | |
 João Oliveira | | | |
-Manuel Rego | | | |
+Manuel Rego | 7 Dec | 10 Dec | |
 Mario Sánchez Prada | | | |
 Martin Robinson | Train station @ <br/> 7 Dec 7:48 | LCG @ <br/> 14 Dec 7:00 | Vegetarian |
 Michael Catanzaro | LCG @ <br/> 5 Dec 12:50 | LCG @ <br/> 14 Dec 09:20 |
