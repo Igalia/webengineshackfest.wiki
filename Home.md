@@ -44,7 +44,7 @@ URL: http://www.webengineshackfest.org
 * Date: Mon 7th - XX:XX
 * People: philn, eocanha
 * Tasks:
-  * ...
+  * Improve current MSE implementation.
 
 #### Streams
 * Date: Mon 7th - XX:XX
@@ -82,7 +82,7 @@ Carlos García Campos | | | |
 ChangSeok Oh | | | |
 Claudio Saavedra | | | |
 Dominik Röttsches | | | |
-Enrique Ocaña González | | | |
+Enrique Ocaña González | 7 Dec 10:00 | 13 Dec | |
 Frédéric Wang | LCG @ <br/> 4 Dec 16:55 | LCG @ <br/> 11 Dec 15:30 |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
