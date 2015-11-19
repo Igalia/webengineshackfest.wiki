@@ -77,11 +77,13 @@ Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Veg
 Alberto García | | | |
 Alejandro G. Castro | | | |
 Andrey Fedorov | | | |
+Arnaud Bonatti | | | |
 Carlos A. López Pérez | | | |
 Carlos García Campos | | | |
 ChangSeok Oh | | | |
 Claudio Saavedra | | | |
 Dominik Röttsches | | | |
+Emanuele Aina | | | |
 Enrique Ocaña González | 7 Dec 10:00 | 13 Dec | |
 Frédéric Wang | LCG @ <br/> 4 Dec 16:55 | LCG @ <br/> 11 Dec 15:30 |
 Gustavo Noronha | | | |
