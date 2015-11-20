@@ -103,7 +103,7 @@ Sergio Villar Senín | | | |
 Tomas Popela | | | |
 Xabier Rodríguez Calvar | | | |
 Youenn Fablet | | | |
-Žan Dobersek | | | |
+Žan Dobersek | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 14 Dec 9:20 | |
 
 
 ## IRC channel
