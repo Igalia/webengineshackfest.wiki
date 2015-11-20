@@ -1,6 +1,8 @@
 # Web Engines Hackfest 2015
 
-URL: http://www.webengineshackfest.org
+**URL**: http://www.webengineshackfest.org
+
+**Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
 ## Scheduling
 
