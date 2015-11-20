@@ -87,7 +87,7 @@ Claudio Saavedra | | | |
 Dominik Röttsches | | | |
 Emanuele Aina | | | |
 Enrique Ocaña González | 7 Dec 10:00 | 13 Dec | |
-Frédéric Wang | LCG @ <br/> 4 Dec 16:55 | LCG @ <br/> 11 Dec 15:30 |
+Frédéric Wang | | | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
 Gyuyoung Kim | | | |
