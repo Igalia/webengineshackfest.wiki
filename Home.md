@@ -20,7 +20,7 @@
 
 #### WebKitGTK+
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin
+* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez
 * Tasks: 
   * ...
 
@@ -96,7 +96,7 @@ Javier Fernández | | | |
 Joanmarie Diggs | | | |
 João Oliveira | | | |
 Manuel Rego | 7 Dec | 10 Dec | |
-Mario Sánchez Prada | | | |
+Mario Sánchez Prada | LCG 6Dec 20:30 | LCG 10Dec 15:40 | |
 Martin Robinson | Train station @ <br/> 7 Dec 7:48 | LCG @ <br/> 14 Dec 7:00 | Vegetarian |
 Michael Catanzaro | LCG @ <br/> 5 Dec 12:50 | LCG @ <br/> 14 Dec 09:20 |
 Philippe Normand | | | |
