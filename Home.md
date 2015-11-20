@@ -101,7 +101,7 @@ Philippe Normand | | | |
 Ryuan Choi | | | |
 Sergio Villar Senín | | | |
 Tomas Popela | | | |
-Xabier Rodríguez Calvar | | | |
+Xabier Rodríguez Calvar | local | | |
 Youenn Fablet | | | |
 Žan Doberšek | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 14 Dec 9:20 | |
 
