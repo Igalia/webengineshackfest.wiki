@@ -86,7 +86,7 @@ ChangSeok Oh | | | |
 Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | | | |
 Emanuele Aina | | | |
-Enrique Ocaña González | 7 Dec 10:00 | 13 Dec | |
+Enrique Ocaña González | 6 Dec evening | 13 Dec | |
 Frédéric Wang | | | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
