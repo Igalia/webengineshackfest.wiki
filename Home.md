@@ -75,7 +75,7 @@ URL: http://www.webengineshackfest.org
 Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
 -----|----------------------------|-------------------|--------------------------------|---------------------|---------------
 Alberto García | | | |
-Alejandro G. Castro | LCG 5 Dec 14:00 | LCG 13 Dec 11:35 | Vegan |
+Alejandro G. Castro | LCG 5Dec 14:00 | LCG 13Dec 11:35 | Vegan |
 Andrey Fedorov | | | |
 Arnaud Bonatti | | | |
 Carlos A. López Pérez | | | |
