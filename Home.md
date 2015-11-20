@@ -26,7 +26,7 @@
 
 #### WebKit for Wayland
 * Date: Mon 7th - XX:XX
-* People: zan, clopez, yoon
+* People: zan, clopez, yoon, csaavedra
 * Tasks:
   * ...
 
@@ -83,7 +83,7 @@ Arnaud Bonatti | | | |
 Carlos A. López Pérez | | | |
 Carlos García Campos | | | |
 ChangSeok Oh | | | |
-Claudio Saavedra | | | |
+Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | | | |
 Emanuele Aina | | | |
 Enrique Ocaña González | 7 Dec 10:00 | 13 Dec | |
