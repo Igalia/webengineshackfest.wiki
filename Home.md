@@ -87,7 +87,7 @@ Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | | | |
 Emanuele Aina | | | |
 Enrique Ocaña González | 6 Dec evening | 13 Dec | |
-Frédéric Wang | | | |
+Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
 Gyuyoung Kim | | | |
