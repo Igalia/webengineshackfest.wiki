@@ -20,13 +20,13 @@
 
 #### WebKitGTK+
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez
+* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok
 * Tasks: 
   * ...
 
 #### WebKit for Wayland
 * Date: Mon 7th - XX:XX
-* People: zan, clopez, yoon, csaavedra
+* People: zan, clopez, yoon, csaavedra, changseok
 * Tasks:
   * ...
 
@@ -38,7 +38,7 @@
 
 #### Graphics
 * Date: Mon 7th - XX:XX
-* People: yoon, zan
+* People: yoon, zan, changseok
 * Tasks:
   * ...
 
@@ -62,7 +62,7 @@
 
 #### Layout
 * Date: Mon 7th - XX:XX
-* People: drott, lajava, rego, svillar
+* People: drott, lajava, rego, svillar, changseok
 * Tasks:
   * ...
 
@@ -82,7 +82,7 @@ Andrey Fedorov | | | |
 Arnaud Bonatti | | | |
 Carlos A. López Pérez | | | |
 Carlos García Campos | | | |
-ChangSeok Oh | | | |
+ChangSeok Oh | LCG 6 Dec 15:35 | LCG 12 Dec 12:15 | Meat |
 Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | | | |
 Emanuele Aina | LCG 6Dec 23:05 (IB0516) | LCG 10Dec 13:30 (IB0513) |
