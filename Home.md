@@ -91,7 +91,7 @@ Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
 Gyuyoung Kim | | | |
-Hyowon Kim | | | |
+Hyo Kim | | | |
 Javier Fernández | | | |
 Joanmarie Diggs | | | |
 João Oliveira | | | |
