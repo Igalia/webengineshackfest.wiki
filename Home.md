@@ -82,7 +82,7 @@ Andrey Fedorov | | | |
 Arnaud Bonatti | | | |
 Carlos A. López Pérez | | | |
 Carlos García Campos | | | |
-ChangSeok Oh | LCG 6 Dec 15:35 | LCG 12 Dec 12:15 | Meat |
+ChangSeok Oh | LCG<br/> 6 Dec 15:35 | LCG<br/> 12 Dec 12:15 | Meat |
 Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | | | |
 Emanuele Aina | LCG 6Dec 23:05 (IB0516) | LCG 10Dec 13:30 (IB0513) |
