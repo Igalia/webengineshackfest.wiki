@@ -85,7 +85,7 @@ Carlos García Campos | | | |
 ChangSeok Oh | | | |
 Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | | | |
-Emanuele Aina | | | |
+Emanuele Aina | LCG 23:05 (IB0516) | LCG 13:30 (IB0513) |
 Enrique Ocaña González | 6 Dec evening | 13 Dec | |
 Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
 Gustavo Noronha | | | |
