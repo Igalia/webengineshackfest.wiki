@@ -30,6 +30,13 @@
 * Tasks:
   * ...
 
+#### WebKitEFL
+* Date: Mon 7th - XX:XX
+* People: gyuyoung
+* Tasks:
+  * ...
+
+
 #### Epiphany
 * Date: Mon 7th - XX:XX
 * People: KaL, kov, clopez, mcatanzaro, csaavedra, Arnaud
@@ -90,7 +97,7 @@ Enrique Ocaña González | 6 Dec evening | 13 Dec | |
 Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | | | |
-Gyuyoung Kim | | | |
+Gyuyoung Kim | LCG 5Dec 23:05 | LCG 10Dec 09:20 | |
 Hyo Kim | | | |
 Javier Fernández | | | |
 Joanmarie Diggs | | | |
