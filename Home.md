@@ -39,7 +39,7 @@
 
 #### Epiphany
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, csaavedra, Arnaud
+* People: KaL, kov, clopez, mcatanzaro, csaavedra, Arnaud, tpopela
 * Tasks:
   * ...
 
@@ -109,7 +109,7 @@ Michael Catanzaro | LCG @ <br/> 5 Dec 12:50 | LCG @ <br/> 14 Dec 09:20 |
 Philippe Normand | LCG 6/12 21:20 | LCG 14/12 07:00 | |
 Ryuan Choi | | | |
 Sergio Villar Senín | | | |
-Tomas Popela | | | |
+Tomas Popela | LCG @ <br/> 6 Dec 21:20 | LCG @ <br/> 10 Dec 07:00 | |
 Xabier Rodríguez Calvar | local | | |
 Youenn Fablet | | | |
 Žan Doberšek | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 14 Dec 9:20 | |
