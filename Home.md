@@ -83,7 +83,7 @@
 
 Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
 -----|----------------------------|-------------------|--------------------------------|---------------------|---------------
-Alberto García | | | |
+Alberto García | 7 Dec | 10 Dec | |
 Alejandro G. Castro | LCG 5Dec 14:00 | LCG 13Dec 11:35 | Vegan/No oil |
 Andrey Fedorov | | | |
 Arnaud Bonatti | | | |
