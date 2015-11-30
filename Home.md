@@ -91,7 +91,7 @@ Carlos A. López Pérez | | | |
 Carlos García Campos | | | |
 ChangSeok Oh | LCG @<br/>6 Dec 15:35 | LCG @<br/>12 Dec 12:15 | |
 Claudio Saavedra | | | Vegetarian |
-Dominik Röttsches | | | |
+Dominik Röttsches | LCG 6Dec 23:05 (IB516)| LCG 10Dec 06:40 (IB511) | |
 Emanuele Aina | LCG 6Dec 23:05 (IB0516) | LCG 10Dec 13:30 (IB0513) |
 Enrique Ocaña González | 6 Dec evening | 13 Dec | |
 Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
