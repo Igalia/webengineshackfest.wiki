@@ -100,7 +100,7 @@ Gwang Yoon Hwang | | | |
 Gyuyoung Kim | LCG 5Dec 23:05 | LCG 10Dec 09:20 | |
 Hyo Kim | | | |
 Javier Fernández | | | |
-Joanmarie Diggs | | | |
+Joanmarie Diggs | | | Vegetarian (allergic to mushrooms) |
 João Oliveira | | | |
 Manuel Rego | 7 Dec | 10 Dec | |
 Mario Sánchez Prada | LCG 6Dec 20:30 | LCG 10Dec 15:40 | |
