@@ -106,7 +106,7 @@ Manuel Rego | 7 Dec | 10 Dec | |
 Mario Sánchez Prada | LCG 6Dec 20:30 | LCG 10Dec 15:40 | |
 Martin Robinson | Train station @ <br/> 7 Dec 7:48 | LCG @ <br/> 14 Dec 7:00 | Vegetarian |
 Michael Catanzaro | LCG @ <br/> 5 Dec 12:50 | LCG @ <br/> 14 Dec 09:20 |
-Philippe Normand | | | |
+Philippe Normand | LCG 6/12 21:20 | LCG 14/12 07:00 | |
 Ryuan Choi | | | |
 Sergio Villar Senín | | | |
 Tomas Popela | | | |
