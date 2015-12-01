@@ -13,7 +13,7 @@
 13:30 - 15:00 | _Lunch [The Babel](http://thebabel.es/)_ | _Lunch Buffet_ | _Lunch Buffet_
 15:00 - 15:30 |  **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD`
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking**
-21:00 - 22:30 | _Dinner Kebab_ | _Dinner [O Bebedeiro](http://www.adegaobebedeiro.com/)_ | _Open Dinner (tapas, [Cambalache](http://www.pizzeriascambalache.es/), etc.; you decide)_
+21:00 - 22:30 | _Dinner Kebab_ | _Dinner [Adega O Bebedeiro](http://www.adegaobebedeiro.com/)_ | _Open Dinner (tapas, [Cambalache](http://www.pizzeriascambalache.es/), etc.; you decide)_
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
 
 ### Breakout sessions
