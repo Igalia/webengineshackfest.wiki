@@ -8,10 +8,10 @@
 
               | Mon 7th | Tue 8th | Wed 9th
 :------------:| :--------:|:--------:|:---------:
-10:00 - 10:30 | **"Kick-off Presentation"** by `Martin Robinson` | **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD`
+10:00 - 10:30 | **"Kick-off Presentation"** by _Martin Robinson_ | **"TBD Talk"** by _TBD_ |  **"TBD Talk"** by _TBD_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch [The Babel](http://thebabel.es/)_ | _Lunch Buffet_ | _Lunch Buffet_
-15:00 - 15:30 |  **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD` |  **"TBD Talk"** by `TBD`
+15:00 - 15:30 |  **"TBD Talk"** by _TBD_ |  **"TBD Talk"** by _TBD_ |  **"TBD Talk"** by _TBD_
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking**
 21:00 - 22:30 | _Dinner Kebab_ | _Dinner [Adega O Bebedeiro](http://www.adegaobebedeiro.com/)_ | _Open Dinner (tapas, [Cambalache](http://www.pizzeriascambalache.es/), etc.; you decide)_
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
