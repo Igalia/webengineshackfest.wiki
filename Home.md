@@ -26,20 +26,20 @@
 
 #### WebKit for Wayland
 * Date: Mon 7th - XX:XX
-* People: zan, clopez, yoon, csaavedra, changseok
+* People: zan, clopez, yoon, csaavedra, changseok, KaL
 * Tasks:
   * ...
 
 #### WebKitEFL
 * Date: Mon 7th - XX:XX
-* People: gyuyoung
+* People: gyuyoung, KaL
 * Tasks:
   * ...
 
 
 #### Epiphany
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, csaavedra, Arnaud, tpopela
+* People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela
 * Tasks:
   * ...
 
@@ -51,7 +51,7 @@
 
 #### Multimedia
 * Date: Mon 7th - XX:XX
-* People: philn, eocanha
+* People: philn, eocanha, KaL
 * Tasks:
   * Improve current MSE implementation.
 
@@ -88,7 +88,7 @@ Alejandro G. Castro | LCG 5Dec 14:00 | LCG 13Dec 11:35 | Vegan/No oil |
 Andrey Fedorov | | | |
 Arnaud Bonatti | | | |
 Carlos A. López Pérez | | | |
-Carlos García Campos | | | |
+Carlos García Campos | LCG @ <br/> 6 Dec 23:05 | ??? | |
 ChangSeok Oh | LCG @<br/>6 Dec 15:35 | LCG @<br/>12 Dec 12:15 | |
 Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | LCG 6Dec 23:05 (IB516)| LCG 10Dec 06:40 (IB511) | |
