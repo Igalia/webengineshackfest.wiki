@@ -63,7 +63,7 @@
 
 #### MathML
 * Date: Mon 7th - XX:XX
-* People: alex, lajava, martin, joanie, fred, rego
+* People: alex, lajava, martin, joanie, fredw, rego
 * Tasks:
   * ...
 
@@ -75,7 +75,7 @@
 
 #### Servo
 * Date: Mon 7th - XX:XX
-* People: martin, joao
+* People: martin, joao, fredw
 * Tasks:
   * ...
 
@@ -94,7 +94,7 @@ Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | LCG 6Dec 23:05 (IB516)| LCG 10Dec 06:40 (IB511) | |
 Emanuele Aina | LCG 6Dec 23:05 (IB0516) | LCG 10Dec 13:30 (IB0513) |
 Enrique Ocaña González | 6 Dec evening | 13 Dec | |
-Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
+Frédéric Wang | LCG 4Dec 16:55 (IB524) | LCG 11Dec 15:30 (IB529) | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | LCG 6 Dec 15:35 | LCG 14 Dec 12:15 | |
 Gyuyoung Kim | LCG 5Dec 23:05 | LCG 10Dec 09:20 | |
