@@ -98,7 +98,7 @@ Frédéric Wang | LCG 4Dec 16:55 | LCG 11Dec 15:30 | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | LCG 6 Dec 15:35 | LCG 14 Dec 12:15 | |
 Gyuyoung Kim | LCG 5Dec 23:05 | LCG 10Dec 09:20 | |
-Hyo Kim | | | |
+Hyo Kim | LCG 7Dec 12:50 | LCG 10Dec 09:20 | |
 Javier Fernández | | | |
 Joanmarie Diggs | | | Vegetarian (allergic to mushrooms) |
 João Oliveira | 7 Dec |10 Dec |Vegetarian |
@@ -107,7 +107,7 @@ Mario Sánchez Prada | LCG 6Dec 20:30 | LCG 10Dec 15:40 | |
 Martin Robinson | Train station @ <br/> 7 Dec 7:48 | LCG @ <br/> 14 Dec 7:00 | Vegetarian |
 Michael Catanzaro | LCG @ <br/> 5 Dec 12:50 | LCG @ <br/> 14 Dec 09:20 |
 Philippe Normand | LCG 6/12 21:20 | LCG 14/12 07:00 | |
-Ryuan Choi | | | |
+Ryuan Choi | LCG 5Dec 23:05 | LCG 10Dec 09:20 | |
 Sergio Villar Senín | | | |
 Tomas Popela | LCG @ <br/> 6 Dec 21:20 | LCG @ <br/> 10 Dec 07:00 | |
 Xabier Rodríguez Calvar | local | | |
