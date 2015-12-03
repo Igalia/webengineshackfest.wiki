@@ -99,7 +99,7 @@ Gustavo Noronha | | | |
 Gwang Yoon Hwang | LCG 6 Dec 15:35 | LCG 14 Dec 12:15 | |
 Gyuyoung Kim | LCG 5Dec 23:05 | LCG 10Dec 09:20 | |
 Hyo Kim | LCG 7Dec 12:50 | LCG 10Dec 09:20 | |
-Javier Fernández | | | |
+Javier Fernández | local | | |
 Joanmarie Diggs | | | Vegetarian (allergic to mushrooms) |
 João Oliveira | 7 Dec |10 Dec |Vegetarian |
 Manuel Rego | 7 Dec | 10 Dec | |
