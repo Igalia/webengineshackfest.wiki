@@ -102,6 +102,7 @@ Hyo Kim | LCG 7Dec 12:50 | LCG 10Dec 09:20 | |
 Javier Fernández | local | | |
 Joanmarie Diggs | | | Vegetarian (allergic to mushrooms) |
 João Oliveira | 7 Dec |10 Dec |Vegetarian |
+Junegeol Kim | | | |
 Manuel Rego | 7 Dec | 10 Dec | |
 Mario Sánchez Prada | LCG 6Dec 20:30 | LCG 10Dec 15:40 | |
 Martin Robinson | Train station @ <br/> 7 Dec 7:48 | LCG @ <br/> 14 Dec 7:00 | Vegetarian |
