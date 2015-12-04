@@ -79,12 +79,6 @@
 * Tasks:
   * ...
 
-### Lighting talks
-* Date: Tue 8th - 12:00
-* Duration: ~5min each
-* Talks (**"Title"** by _person_):
-  * ...
-
 ## Attendees
 
 Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
