@@ -114,6 +114,7 @@ Tomas Popela | LCG @ <br/> 6 Dec 21:20 | LCG @ <br/> 10 Dec 07:00 | |
 Xabier Rodríguez Calvar | local | | |
 Youenn Fablet | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 9 Dec 18:00 | |
 Žan Doberšek | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 14 Dec 9:20 | |
+Eric Schrijver | LCG @ <br/> 7 Dec 12:50 | LCG @ <br/> 9 Dec 17:35 | |
 
 
 ## IRC channel
