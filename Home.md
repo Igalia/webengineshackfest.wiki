@@ -94,6 +94,7 @@ Claudio Saavedra | | | Vegetarian |
 Dominik Röttsches | LCG 6Dec 23:05 (IB516)| LCG 10Dec 06:40 (IB511) | |
 Emanuele Aina | LCG 6Dec 23:05 (IB0516) | LCG 10Dec 13:30 (IB0513) |
 Enrique Ocaña González | 6 Dec evening | 13 Dec | |
+Eric Schrijver | LCG @ <br/> 7 Dec 12:50 | LCG @ <br/> 9 Dec 17:35 | |
 Frédéric Wang | LCG 4Dec 16:55 (IB524) | LCG 11Dec 15:30 (IB529) | |
 Gustavo Noronha | | | |
 Gwang Yoon Hwang | LCG 6 Dec 15:35 | LCG 14 Dec 12:15 | |
@@ -114,7 +115,6 @@ Tomas Popela | LCG @ <br/> 6 Dec 21:20 | LCG @ <br/> 10 Dec 07:00 | |
 Xabier Rodríguez Calvar | local | | |
 Youenn Fablet | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 9 Dec 18:00 | |
 Žan Doberšek | LCG @ <br/> 6 Dec 23:05 | LCG @ <br/> 14 Dec 9:20 | |
-Eric Schrijver | LCG @ <br/> 7 Dec 12:50 | LCG @ <br/> 9 Dec 17:35 | |
 
 
 ## IRC channel
