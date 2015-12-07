@@ -18,62 +18,62 @@
 
 ### Breakout sessions
 
+#### MathML
+* Date: Monday 7th - 10:30 - 11:30
+* People: alex, lajava, martin, joanie, fredw, rego
+* Tasks:
+  * ...
+
 #### WebKitGTK+
-* Date: Mon 7th - XX:XX
+* Date: Monday 7th - 15:30 - 16:30
 * People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok, yoon, em
 * Tasks: 
+  * …
+
+#### WebKitEFL
+* Date: Monday 7th - 16:30 - 17:30
+* People: gyuyoung, KaL, zan
+* Tasks:
+  * …
+
+#### Multimedia, MediaSource and Streams API
+* Date: Monday 7th - 17:30 - 18:30
+* People: calvaris, youenn, philn, eocanha, KaL, zan, yoon
+* Tasks:
+  * …
+
+#### Layout in Blink and WebKit
+* Date: Tuesday 8th - 10:30 - 11:30
+* People: drott, lajava, rego, svillar, changseok, zan, joao
+* Tasks:
   * ...
 
 #### WebKit for Wayland
-* Date: Mon 7th - XX:XX (please Tuesday/Wednesday - zan)
+* Date: Tuesday 8th - 12:30 - 13:30
 * People: zan, clopez, yoon, csaavedra, changseok, KaL, mcatanzaro, em
 * Tasks:
   * ...
 
-#### WebKitEFL
-* Date: Mon 7th - XX:XX
-* People: gyuyoung, KaL, zan
-* Tasks:
-  * ...
-
 #### All WebKit Ports
-* Date: Mon 7th - XX:XX
+* Date: Tuesday 8th - 15:30 - 16:30
 * People: gyuyoung, KaL, zan, mcatanzaro, yoon, em
 * Tasks:
   * ...
 
 #### Epiphany
-* Date: Mon 7th - XX:XX
+* Date: Tuesday 8th 16:30 - 17:30  - XX:XX
 * People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela, zan, em
 * Tasks:
   * ...
 
 #### Graphics and Fonts
-* Date: Mon 7th - XX:XX
+* Date: Tuesday 8th - 18:30 - 19:30
 * People: yoon, zan, changseok, mcatanzaro
 * Tasks:
   * ...
 
-#### Multimedia, MediaSource and Streams API
-* Date: Mon 7th - XX:XX
-* People: calvaris, youenn, philn, eocanha, KaL, zan, yoon
-* Tasks:
-  * ...
-
-#### MathML
-* Date: Mon 7th - XX:XX
-* People: alex, lajava, martin, joanie, fredw, rego
-* Tasks:
-  * ...
-
-#### Layout in Blink and WebKit
-* Date: Mon 7th - XX:XX
-* People: drott, lajava, rego, svillar, changseok, zan, joao
-* Tasks:
-  * ...
-
 #### Servo
-* Date: Mon 7th - XX:XX
+* Date: Tuesday 8th - 19:30 - 20:30
 * People: martin, joao, fredw, zan
 * Tasks:
   * ...
