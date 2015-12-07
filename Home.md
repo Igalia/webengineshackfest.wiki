@@ -32,14 +32,14 @@
 
 #### WebKitEFL
 * Date: Mon 7th - XX:XX
-* People: gyuyoung, KaL
+* People: gyuyoung, KaL, zan
 * Tasks:
   * ...
 
 
 #### Epiphany
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela
+* People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela, zan
 * Tasks:
   * ...
 
@@ -51,7 +51,7 @@
 
 #### Multimedia
 * Date: Mon 7th - XX:XX
-* People: philn, eocanha, KaL
+* People: philn, eocanha, KaL, zan
 * Tasks:
   * Improve current MSE implementation.
 
@@ -69,13 +69,13 @@
 
 #### Layout
 * Date: Mon 7th - XX:XX
-* People: drott, lajava, rego, svillar, changseok
+* People: drott, lajava, rego, svillar, changseok, zan
 * Tasks:
   * ...
 
 #### Servo
 * Date: Mon 7th - XX:XX
-* People: martin, joao, fredw
+* People: martin, joao, fredw, zan
 * Tasks:
   * ...
 
