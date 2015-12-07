@@ -68,7 +68,7 @@
 
 #### Layout in Blink and WebKit
 * Date: Mon 7th - XX:XX
-* People: drott, lajava, rego, svillar, changseok, zan
+* People: drott, lajava, rego, svillar, changseok, zan, joao
 * Tasks:
   * ...
 
