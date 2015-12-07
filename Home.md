@@ -25,28 +25,22 @@
   * ...
 
 #### WebKitGTK+
-* Date: Monday 7th - 15:30 - 16:30
+* Date: Monday 7th - 17:30 - 18:30
 * People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok, yoon, em
 * Tasks: 
   * …
 
 #### WebKitEFL
-* Date: Monday 7th - 16:30 - 17:30
+* Date: Monday 7th - 18:30 - 19:30
 * People: gyuyoung, KaL, zan
 * Tasks:
   * …
 
 #### Multimedia, MediaSource and Streams API
-* Date: Monday 7th - 17:30 - 18:30
+* Date: Monday 7th - 19:30 - 20:30
 * People: calvaris, youenn, philn, eocanha, KaL, zan, yoon
 * Tasks:
   * …
-
-#### Servo
-* Date: Monday 7th - 18:30 - 19:30
-* People: martin, joao, fredw, zan
-* Tasks:
-  * ...
 
 #### Layout in Blink and WebKit
 * Date: Tuesday 8th - 10:30 - 11:30
@@ -77,6 +71,13 @@
 * People: yoon, zan, changseok, mcatanzaro
 * Tasks:
   * ...
+
+#### Servo
+* Date: Tuesday 8th - 17:30 - 18:30
+* People: martin, joao, fredw, zan
+* Tasks:
+  * ...
+
 
 ## Attendees
 
