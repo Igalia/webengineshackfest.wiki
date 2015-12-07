@@ -26,7 +26,7 @@
 
 #### WebKit for Wayland
 * Date: Mon 7th - XX:XX
-* People: zan, clopez, yoon, csaavedra, changseok, KaL
+* People: zan, clopez, yoon, csaavedra, changseok, KaL, mcatanzaro
 * Tasks:
   * ...
 
@@ -38,7 +38,7 @@
 
 #### All WebKit Ports
 * Date: Mon 7th - XX:XX
-* People: gyuyoung, KaL, zan
+* People: gyuyoung, KaL, zan, mcatanzaro
 * Tasks:
   * ...
 
@@ -50,7 +50,7 @@
 
 #### Graphics and Fonts
 * Date: Mon 7th - XX:XX
-* People: yoon, zan, changseok
+* People: yoon, zan, changseok, mcatanzaro
 * Tasks:
   * ...
 
