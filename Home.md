@@ -20,7 +20,7 @@
 
 #### MathML
 * Date: Monday 7th - 10:30 - 11:30
-* People: alex, lajava, martin, joanie, fredw, rego
+* People: alex, lajava, martin, joanie, fredw, rego, drott
 * Tasks:
   1. Remove flexbox dependency (C++ and CSS, in theory this should not break a11y) and fix test failures (check rendering and accessibility).
   2. Submit proposal to Apple
