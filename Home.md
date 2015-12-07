@@ -42,6 +42,12 @@
 * Tasks:
   * …
 
+#### Servo
+* Date: Monday 7th - 18:30 - 19:30
+* People: martin, joao, fredw, zan
+* Tasks:
+  * ...
+
 #### Layout in Blink and WebKit
 * Date: Tuesday 8th - 10:30 - 11:30
 * People: drott, lajava, rego, svillar, changseok, zan, joao
@@ -49,32 +55,26 @@
   * ...
 
 #### WebKit for Wayland
-* Date: Tuesday 8th - 12:30 - 13:30
+* Date: Tuesday 8th - 11:30 - 12:30
 * People: zan, clopez, yoon, csaavedra, changseok, KaL, mcatanzaro, em
 * Tasks:
   * ...
 
 #### All WebKit Ports
-* Date: Tuesday 8th - 15:30 - 16:30
+* Date: Tuesday 8th - 12:30 - 13:30
 * People: gyuyoung, KaL, zan, mcatanzaro, yoon, em
 * Tasks:
   * ...
 
 #### Epiphany
-* Date: Tuesday 8th 16:30 - 17:30  - XX:XX
+* Date: Tuesday 8th 15:30 - 16:30  - XX:XX
 * People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela, zan, em
 * Tasks:
   * ...
 
 #### Graphics and Fonts
-* Date: Tuesday 8th - 18:30 - 19:30
+* Date: Tuesday 8th - 16:30 - 17:30
 * People: yoon, zan, changseok, mcatanzaro
-* Tasks:
-  * ...
-
-#### Servo
-* Date: Tuesday 8th - 19:30 - 20:30
-* People: martin, joao, fredw, zan
 * Tasks:
   * ...
 
