@@ -25,7 +25,7 @@
   * ...
 
 #### WebKit for Wayland
-* Date: Mon 7th - XX:XX
+* Date: Mon 7th - XX:XX (please Tuesday/Wednesday - zan)
 * People: zan, clopez, yoon, csaavedra, changseok, KaL, mcatanzaro
 * Tasks:
   * ...
