@@ -20,13 +20,13 @@
 
 #### WebKitGTK+
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok, yoon
+* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok, yoon, em
 * Tasks: 
   * ...
 
 #### WebKit for Wayland
 * Date: Mon 7th - XX:XX (please Tuesday/Wednesday - zan)
-* People: zan, clopez, yoon, csaavedra, changseok, KaL, mcatanzaro
+* People: zan, clopez, yoon, csaavedra, changseok, KaL, mcatanzaro, em
 * Tasks:
   * ...
 
@@ -38,13 +38,13 @@
 
 #### All WebKit Ports
 * Date: Mon 7th - XX:XX
-* People: gyuyoung, KaL, zan, mcatanzaro, yoon
+* People: gyuyoung, KaL, zan, mcatanzaro, yoon, em
 * Tasks:
   * ...
 
 #### Epiphany
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela, zan
+* People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela, zan, em
 * Tasks:
   * ...
 
