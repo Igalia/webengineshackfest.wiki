@@ -22,7 +22,20 @@
 * Date: Monday 7th - 10:30 - 11:30
 * People: alex, lajava, martin, joanie, fredw, rego
 * Tasks:
-  * ...
+  1. Remove flexbox dependency (C++ and CSS, in theory this should not break a11y) and fix test failures (check rendering and accessibility).
+  2. Submit proposal to Apple
+  3. Reduce complexity of RenderTree (get rid of anonymous trees, in theory this should not break a11y)
+    - MathMLRenderBlock
+    - MathMLRenderFraction
+    - MathMLRenderRoot
+    - MathMLRenderRow
+    - MathMLRenderScripts
+    - MathMLRenderUnderOver
+  4. Add more tests (conformance and performance)
+  5. Future Blink implementation.
+    - Either import WebKit's support when improved (code cleaned up, high math rendering quality)
+    - Or an Houdini implementation using an extended font API (OpenType MATH table, access to non-Unicode glyphs, font metrics... cf "MathML in HTML5" implementation note) 
+  6. Misc: What about math accessibility, selection, editing?
 
 #### WebKitGTK+
 * Date: Monday 7th - 17:30 - 18:30
