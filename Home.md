@@ -20,7 +20,7 @@
 
 #### WebKitGTK+
 * Date: Mon 7th - XX:XX
-* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok
+* People: KaL, kov, clopez, mcatanzaro, tpopela, zan, martin, msanchez, changseok, yoon
 * Tasks: 
   * ...
 
@@ -38,7 +38,7 @@
 
 #### All WebKit Ports
 * Date: Mon 7th - XX:XX
-* People: gyuyoung, KaL, zan, mcatanzaro
+* People: gyuyoung, KaL, zan, mcatanzaro, yoon
 * Tasks:
   * ...
 
@@ -56,7 +56,7 @@
 
 #### Multimedia, MediaSource and Streams API
 * Date: Mon 7th - XX:XX
-* People: calvaris, youenn, philn, eocanha, KaL, zan
+* People: calvaris, youenn, philn, eocanha, KaL, zan, yoon
 * Tasks:
   * ...
 
