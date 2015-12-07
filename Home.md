@@ -36,6 +36,11 @@
 * Tasks:
   * ...
 
+#### All WebKit Ports
+* Date: Mon 7th - XX:XX
+* People: gyuyoung, KaL, zan
+* Tasks:
+  * ...
 
 #### Epiphany
 * Date: Mon 7th - XX:XX
@@ -43,21 +48,15 @@
 * Tasks:
   * ...
 
-#### Graphics
+#### Graphics and Fonts
 * Date: Mon 7th - XX:XX
 * People: yoon, zan, changseok
 * Tasks:
   * ...
 
-#### Multimedia
+#### Multimedia, MediaSource and Streams API
 * Date: Mon 7th - XX:XX
-* People: philn, eocanha, KaL, zan
-* Tasks:
-  * Improve current MSE implementation.
-
-#### Streams
-* Date: Mon 7th - XX:XX
-* People: calvaris, youenn
+* People: calvaris, youenn, philn, eocanha, KaL, zan
 * Tasks:
   * ...
 
@@ -67,7 +66,7 @@
 * Tasks:
   * ...
 
-#### Layout
+#### Layout in Blink and WebKit
 * Date: Mon 7th - XX:XX
 * People: drott, lajava, rego, svillar, changseok, zan
 * Tasks:
