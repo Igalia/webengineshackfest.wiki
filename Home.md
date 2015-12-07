@@ -67,7 +67,7 @@
   * ...
 
 #### Epiphany
-* Date: Tuesday 8th 15:30 - 16:30  - XX:XX
+* Date: Tuesday 8th 15:30 - 16:30
 * People: KaL, kov, clopez, mcatanzaro, csaavedra, arnaud, tpopela, zan, em
 * Tasks:
   * ...
