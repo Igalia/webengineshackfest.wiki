@@ -53,7 +53,7 @@
 * Date: Monday 7th - 19:30 - 20:30
 * People: calvaris, youenn, philn, eocanha, KaL, zan, yoon
 * Tasks:
-  * …
+  * Improve current MSE implementation.
 
 #### Layout in Blink and WebKit
 * Date: Tuesday 8th - 10:30 - 11:30
