@@ -95,8 +95,7 @@
 * Date: Tue 8th - 17:00
 * Duration: ~5min each
 * Talks (**"Title"** by _person_):
-  * ...
-
+  * **"Webview tag for webapps implementation"** by _Andrey_
 
 ## Attendees
 
