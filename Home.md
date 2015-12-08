@@ -91,6 +91,12 @@
 * Tasks:
   * ...
 
+#### WebKitGTK++
+ * Date:Tuesday 8 - 18:30 - 19:30
+ * People: folks
+ * Tasks:
+   * ...
+
 ### Lightning talks
 * Date: Tue 8th - 17:00
 * Duration: ~5min each
