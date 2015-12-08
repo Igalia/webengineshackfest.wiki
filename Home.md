@@ -92,7 +92,7 @@
   * ...
 
 ### Lighting talks
-* Date: Tue 8th - 12:00
+* Date: Tue 8th - 17:00
 * Duration: ~5min each
 * Talks (**"Title"** by _person_):
   * ...
