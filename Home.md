@@ -69,7 +69,7 @@
 
 #### All WebKit Ports
 * Date: Tuesday 8th - 12:30 - 13:30
-* People: gyuyoung, KaL, zan, mcatanzaro, yoon, em
+* People: gyuyoung, KaL, zan, mcatanzaro, yoon, em, kov
 * Tasks:
   * ...
 
@@ -87,7 +87,7 @@
 
 #### Servo
 * Date: Tuesday 8th - 17:30 - 18:30
-* People: martin, joao, fredw, zan
+* People: martin, joao, fredw, zan, kov
 * Tasks:
   * ...
 
