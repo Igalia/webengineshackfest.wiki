@@ -91,7 +91,7 @@
 * Tasks:
   * ...
 
-### Lighting talks
+### Lightning talks
 * Date: Tue 8th - 17:00
 * Duration: ~5min each
 * Talks (**"Title"** by _person_):
