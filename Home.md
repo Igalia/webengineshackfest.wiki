@@ -102,7 +102,7 @@
 * Duration: ~5min each
 * Talks (**"Title"** by _person_):
   * **"Webview tag for webapps implementation"** by _Andrey_
-  * **"The browser as a tool for print publications"** by _Eric Schrijver_
+  * [**"The browser as a tool for print publications"** by _Eric Schrijver_](http://write.osp.kitchen/s/web-engines-2015.md)
 
 ## Reports
 
