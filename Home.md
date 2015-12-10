@@ -16,6 +16,13 @@
 21:00 - 22:30 | _Pizza_ | _Dinner [Adega O Bebedeiro](http://www.adegaobebedeiro.com/)_ | _Open Dinner (tapas, [Cambalache](http://www.pizzeriascambalache.es/), kebab, octopus, etc.; you decide)_
 22:30 - ... | **Crazy hacking** | **Crazy hacking** | **Crazy hacking** | **Crazy hacking**
 
+### Lightning talks
+* Date: Tue 8th - 17:00
+* Duration: ~5min each
+* Talks (**"Title"** by _person_):
+  * **"Webview tag for webapps implementation"** by _Andrey_
+  * [**"The browser as a tool for print publications"** by _Eric Schrijver_](http://write.osp.kitchen/s/web-engines-2015.md)
+
 ### Breakout sessions
 
 #### MathML
@@ -96,13 +103,6 @@
  * People: folks
  * Tasks:
    * ...
-
-### Lightning talks
-* Date: Tue 8th - 17:00
-* Duration: ~5min each
-* Talks (**"Title"** by _person_):
-  * **"Webview tag for webapps implementation"** by _Andrey_
-  * [**"The browser as a tool for print publications"** by _Eric Schrijver_](http://write.osp.kitchen/s/web-engines-2015.md)
 
 ## Reports
 
