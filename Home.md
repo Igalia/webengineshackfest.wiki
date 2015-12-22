@@ -107,6 +107,7 @@
 ## Reports
 
 * [**MathML at the Web Engines Hackfest 2015**](http://www.maths-informatique-jeux.com/blog/frederic/?post/2015/12/20/MathML-at-the-Web-Engines-Hackfest-2015) by _Frédéric Wang_ (20 Dec 2015)
+* [**Layout Topics on the Web Engines Hackfest 2015**](http://blogs.igalia.com/mrego/2015/12/21/layout-topics-on-the-web-engines-hackfest-2015/) by _Manuel Rego_ (21 Dec 2015)
 * ...
 
 ## Attendees
