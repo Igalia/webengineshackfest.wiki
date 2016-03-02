@@ -109,6 +109,7 @@
 * [**MathML at the Web Engines Hackfest 2015**](http://www.maths-informatique-jeux.com/blog/frederic/?post/2015/12/20/MathML-at-the-Web-Engines-Hackfest-2015) by _Frédéric Wang_ (20 Dec 2015)
 * [**Layout Topics on the Web Engines Hackfest 2015**](http://blogs.igalia.com/mrego/2015/12/21/layout-topics-on-the-web-engines-hackfest-2015/) by _Manuel Rego_ (21 Dec 2015)
 * [**Web Engines Hackfest according to me**](http://blogs.igalia.com/xrcalvar/2016/02/01/web-engines-hackfest-according-to-me/) by _Xabier Rodríguez Calvar_ (01 Feb 2016)
+* [Improving Media Source Extensions on WebKit ports based on GStreamer](http://eocanha.org/blog/2016/02/18/improving-media-source-extensions-on-gstreamer-based-webkit-ports/) by _Enrique Ocaña González_ (18 Feb 2016)
 * ...
 
 ## Attendees
