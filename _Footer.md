@@ -1,3 +1,3 @@
-# Web Engines Hackfest 2015
+# Web Engines Hackfest 2016
 
 URL: http://www.webengineshackfest.org/
