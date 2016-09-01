@@ -6,11 +6,68 @@
 
 **Dates**: 26-28 September 2016
 
-## Web Engines Hackfest 2015
 
-URL: http://www.webengineshackfest.org/2015/
+## Scheduling
 
-Wiki: https://github.com/Igalia/webengineshackfest/wiki/2015
+              | Mon 26th | Tue 27th | Wed 28th
+:------------:| :-------:|:--------:|:---------:
+10:00 - 10:30 | **"Kick-off Presentation"** by _TBD_ | _Talk Slot 2_ | _Talk Slot 4_
+10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
+13:30 - 15:00 | _Lunch TBD_ | _Lunch TBD_ | _Lunch TBD_
+15:00 - 15:30 | _Talk Slot 1_ | _Talk Slot 3_ | _Talk Slot 5_
+15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking**
+21:00 - 22:30 | _Dinner TBD_ | _Dinner TBD_ | _Dinner TBD_
+22:30 - ... | **Nightly hacking** | **Nightly hacking** | **Nightly hacking**
+
+### Breakout sessions
+
+#### Title
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+## Attendees
+
+Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
+-----|---------|----------------|-------------------------------------------------------
+Alejandro G. Castro  |  |  |  |  
+Andre Moreira Magalhaes |  |  |  |  
+Anthony Ramine  |  |  |  |  
+Antonio Gomes |  |  |  |  
+Arnaud Bonatti |  |  |  |  
+Behdad Esfahbod  |  |  |  |  
+Caitlin Potter  |  |  |  |  
+Carlos A. López Pérez  |  |  |  |  
+Carlos García Campos |  |  |  |  
+Claudio Saavedra  |  |  |  |  
+Christian Biesinger |  |  |  |  
+Danilo Cesar Lemes de Paula |  |  |  |  
+Diane Hosfelt  |  |  |  |  
+Emanuele Aina  |  |  |  |  
+Emilio Cobos  |  |  |  |  
+Enrique Ocaña González  |  |  |  |  
+Frédéric Wang |  |  |  |  
+Gustavo Noronha  |  |  |  |  
+Gwang Yoon Hwang  |  |  |  |  
+Henrique Ferreiro  |  |  |  |  
+Jack Moffitt  |  |  |  |  
+Javier Fernández  |  |  |  |  
+Joanmarie Diggs  |  |  |  |  
+Josh Wolfe |  |  |  |  
+Khaled Hosny  |  |  |  |  
+Manish Goregaokar  |  |  |  |  
+Manuel Rego  |  |  |  |  
+Martin Robinson  |  |  |  |  
+Michael Catanzaro |  |  |  |  
+Philippe Normand  |  |  |  |  
+Sergio Villar Senín  |  |  |  |  
+Simon Sapin  |  |  |  |  
+Shing Lyu |  |  |  |  
+Tomas Popela |  |  |  |  
+Trevor Saunders  |  |  |  |  
+Xabier Rodríguez Calvar  |  |  |  |  
+Žan Dobersek  |  |  |  |  
 
 ## IRC channel
 
