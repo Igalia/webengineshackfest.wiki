@@ -33,6 +33,7 @@ Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Veg
 -----|---------|----------------|-------------------------------------------------------
 Alejandro G. Castro  |  |  |  |  
 Andre Moreira Magalhaes |  |  |  |  
+Andrey Fedorov |  |  |  |  
 Anthony Ramine  |  |  |  |  
 Antonio Gomes |  |  |  |  
 Arnaud Bonatti |  |  |  |  
@@ -67,6 +68,7 @@ Shing Lyu |  |  |  |
 Tomas Popela |  |  |  |  
 Trevor Saunders  |  |  |  |  
 Xabier Rodríguez Calvar  |  |  |  |  
+Youenn Fablet  |  |  |  |  
 Žan Dobersek  |  |  |  |  
 
 ## IRC channel
