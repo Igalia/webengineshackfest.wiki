@@ -74,3 +74,7 @@ Youenn Fablet  |  |  |  |
 ## IRC channel
 
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
+
+## Sponsors
+
+[![Web Engines Hackfest 2016 Sponsors](http://www.webengineshackfest.org/img/logos/sponsors.png "Web Engines Hackfest 2016 Sponsors")](http://www.webengineshackfest.org/#sponsors)
