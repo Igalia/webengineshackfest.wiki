@@ -54,7 +54,7 @@ Gwang Yoon Hwang  |  |  |  |
 Henrique Ferreiro  |  |  |  |  
 Jack Moffitt  |  |  |  |  
 Javier Fernández  |  |  |  |  
-Joanmarie Diggs  |  |  |  |  
+Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |  
 Josh Wolfe |  |  |  |  
 Khaled Hosny  |  |  |  |  
 Manish Goregaokar  |  |  |  |  
