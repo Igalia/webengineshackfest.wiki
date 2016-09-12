@@ -21,13 +21,13 @@
 
 ### Breakout sessions
 
-#### Layout
+#### Accessibility
 * Date: 
 * People: 
 * Tasks:
   * ...
 
-#### JavaScript
+#### Layout
 * Date: 
 * People: 
 * Tasks:
@@ -40,6 +40,12 @@
   * ...
 
 #### Servo
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+#### V8
 * Date: 
 * People: 
 * Tasks:
