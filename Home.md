@@ -114,7 +114,7 @@ Khaled Hosny  |  |  |  |
 Manish Goregaokar  | 25th 3:30PM  | 29th 12:15PM |  |  
 Manuel Rego  | 26th 09:00 | 28th 21:00 |  |  
 Martin Robinson  |  |  |  |  
-Michael Catanzaro |  |  |  |  
+Michael Catanzaro | 09/25 12:50 | 10/3 09:20 | Vegetarian |  
 Philippe Normand  |  |  |  |  
 Sergio Villar Senín  |  |  |  |  
 Simon Sapin  |  |  |  |  
