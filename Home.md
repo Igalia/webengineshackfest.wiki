@@ -112,7 +112,7 @@ Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |
 Josh Wolfe |  |  |  |  
 Khaled Hosny  |  |  |  |  
 Manish Goregaokar  |  |  |  |  
-Manuel Rego  |  |  |  |  
+Manuel Rego  | 26th 09:00 | 28th 21:00 |  |  
 Martin Robinson  |  |  |  |  
 Michael Catanzaro |  |  |  |  
 Philippe Normand  |  |  |  |  
