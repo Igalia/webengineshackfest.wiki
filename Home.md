@@ -111,7 +111,7 @@ Javier Fernández  |  |  |  |
 Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |  
 Josh Wolfe |  |  |  |  
 Khaled Hosny  |  |  |  |  
-Manish Goregaokar  |  |  |  |  
+Manish Goregaokar  | 25th 3:30PM  | 29th 12:15PM |  |  
 Manuel Rego  | 26th 09:00 | 28th 21:00 |  |  
 Martin Robinson  |  |  |  |  
 Michael Catanzaro |  |  |  |  
