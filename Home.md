@@ -21,6 +21,42 @@
 
 ### Breakout sessions
 
+#### Layout
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+#### JavaScript
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+#### MathML
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+#### Servo
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+#### WebKitGTK+
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
+#### WebKit for Wayland
+* Date: 
+* People: 
+* Tasks:
+  * ...
+
 #### Title
 * Date: 
 * People: 
