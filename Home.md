@@ -47,7 +47,7 @@
 
 #### MathML
 * Date: 
-* People: 
+* People: fred
 * Tasks:
   * ...
 
@@ -102,7 +102,7 @@ Diane Hosfelt  |  |  |  |
 Emanuele Aina  |  |  |  |  
 Emilio Cobos  |  |  |  |  
 Enrique Ocaña González  |  |  |  |  
-Frédéric Wang |  |  |  |  
+Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | / |
 Gustavo Noronha  |  |  |  |  
 Gwang Yoon Hwang  |  |  |  |  
 Henrique Ferreiro  |  |  |  |  
