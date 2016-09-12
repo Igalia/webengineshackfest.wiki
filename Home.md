@@ -119,7 +119,7 @@ Philippe Normand  |  |  |  |
 Sergio Villar Senín  |  |  |  |  
 Simon Sapin  |  |  |  |  
 Shing Lyu |  |  |  |  
-Tomas Popela |  |  |  |  
+Tomas Popela | 23rd 23:20 | 29th 06:45 |  |  
 Trevor Saunders  |  |  |  |  
 Xabier Rodríguez Calvar  |  |  |  |  
 Youenn Fablet  |  |  |  |  
