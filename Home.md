@@ -103,7 +103,7 @@ Emanuele Aina  |  |  |  |
 Emilio Cobos  |  |  |  |  
 Enrique Ocaña González  |  |  |  |  
 Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | / |
-Gustavo Noronha  |  |  |  |  Allergy(!) to gluten, rice, onions, shrimp
+Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Possibly allergic to gluten, rice, onions, shrimp |
 Gwang Yoon Hwang  |  |  |  |  
 Henrique Ferreiro  |  |  |  |  
 Jack Moffitt  |  |  |  |  
