@@ -121,7 +121,7 @@ Simon Sapin  |  |  |  |
 Shing Lyu | 25th 16:55  | 29th 09:20 |  |  
 Tomas Popela | 23rd 23:20 | 29th 06:45 |  |  
 Trevor Saunders  |  |  |  |  
-Xabier Rodríguez Calvar  |  |  |  |  
+Xabier Rodríguez Calvar  |  |  | vegan |  
 Youenn Fablet  |  |  |  |  
 Žan Dobersek  |  |  |  |  
 
