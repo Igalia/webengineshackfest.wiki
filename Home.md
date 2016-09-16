@@ -95,7 +95,7 @@ Behdad Esfahbod  |  |  |  |
 Caitlin Potter  |  |  |  |  
 Carlos A. López Pérez  |  |  |  |  
 Carlos García Campos |  |  |  |  
-Claudio Saavedra  |  |  |  |  
+Claudio Saavedra  |  |  | Vegan |  
 Christian Biesinger |  |  |  |  
 Danilo Cesar Lemes de Paula |  |  |  |  
 Diane Hosfelt  |  |  |  |  
