@@ -122,7 +122,7 @@ Shing Lyu | 25th 16:55  | 29th 09:20 |  |
 Tomas Popela | 23rd 23:20 | 29th 06:45 |  |  
 Trevor Saunders  |  |  |  |  
 Xabier Rodríguez Calvar  |  |  | vegan |  
-Youenn Fablet  |  |  |  |  
+Youenn Fablet  | 25th 20:21 | 29th 09:20 |  |  
 Žan Dobersek  |  |  |  |  
 
 ## IRC channel
