@@ -101,7 +101,7 @@ Danilo Cesar Lemes de Paula |  |  |  |
 Diane Hosfelt  |  |  |  |  
 Emanuele Aina  |  |  |  |  
 Emilio Cobos  |  |  |  |  
-Enrique Ocaña González  |  |  |  |  
+Enrique Ocaña González  | 26th 10:00 | 2nd 18:30 | Vegetarian, no mushrooms |  
 Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | / |
 Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Possibly allergic to gluten, rice, onions, shrimp |
 Gwang Yoon Hwang  |  |  |  |  
