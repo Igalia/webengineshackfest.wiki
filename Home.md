@@ -81,7 +81,7 @@
 * Tasks:
   * ...
 
-## Attendees
+## Attendees-
 
 Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
 -----|---------|----------------|-------------------------------------------------------
@@ -96,7 +96,7 @@ Caitlin Potter  |  |  |  |
 Carlos A. López Pérez  |  |  |  |  
 Carlos García Campos |  |  |  |  
 Claudio Saavedra  |  |  | Vegan |  
-Christian Biesinger |  |  |  |  
+Christian Biesinger | 09-26 12:50 | 09-29 06:45 |  |  
 Danilo Cesar Lemes de Paula |  |  |  |  
 Diane Hosfelt  |  |  |  |  
 Emanuele Aina  |  |  |  |  
