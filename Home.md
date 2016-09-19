@@ -13,11 +13,11 @@
 :------------:| :-------:|:--------:|:---------:
 10:00 - 10:30 | **"Kick-off Presentation"** by _TBD_ | _Talk Slot 2_ | _Talk Slot 4_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
-13:30 - 15:00 | _Lunch TBD_ | _Lunch TBD_ | _Lunch TBD_
+13:30 - 15:00 | _Lunch Buffet_ | _Lunch Buffet_ | _Lunch Buffet_
 15:00 - 15:30 | _Talk Slot 1_ | _Talk Slot 3_ | _Talk Slot 5_
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking**
-21:00 - 22:30 | _Dinner TBD_ | _Dinner TBD_ | _Dinner TBD_
-22:30 - ... | **Nightly hacking** | **Nightly hacking** | **Nightly hacking**
+21:00 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28  | _Dinner Comer y Picar_ <br> Comandante Fontanes, 1
+22:30 - ... | **Nightly hacking** | **Nightly hacking** | **Igalia 15th Anniversary Party** <br> _Mardi Gras_ <br> Travesía Torre, 8
 
 ### Breakout sessions
 
