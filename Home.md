@@ -115,7 +115,7 @@ Manish Goregaokar  | 25th 3:30PM  | 29th 12:15PM |  |
 Manuel Rego  | 26th 09:00 | 28th 21:00 |  |  
 Martin Robinson  | |  | Lacto-ovo-vegetarian (perfectly happy to eat vegan food) |  
 Michael Catanzaro | 09/25 12:50 | 10/3 09:20 | Vegetarian |  
-Philippe Normand  |  |  |  |  
+Philippe Normand  |  |  | Vegetarian |  
 Sergio Villar Senín  |  |  |  |  
 Simon Sapin  |  |  |  | 
 Shing Lyu | 25th 16:55  | 29th 09:20 |  |  
