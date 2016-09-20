@@ -98,7 +98,7 @@ Carlos García Campos |  |  |  |
 Claudio Saavedra  |  |  | Vegan |  
 Christian Biesinger | 09-26 12:50 | 09-29 06:45 |  |  
 Danilo Cesar Lemes de Paula |  |  |  |  
-Diane Hosfelt  |  |  |  |  
+Diane Hosfelt  | 9/24 2320 | 9/29 0820 | gluten free |  
 Emanuele Aina  |  |  |  |  
 Emilio Cobos  |  |  |  |  
 Enrique Ocaña González  | 26th 10:00 | 2nd 18:30 | Vegetarian, no mushrooms |  
