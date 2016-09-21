@@ -110,7 +110,7 @@ Jack Moffitt  | 24th 12:50PM | 29th 6:00AM |  |
 Javier Fernández  |  |  |  |  
 Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |  
 Josh Wolfe |  |  |  |  
-Khaled Hosny  | 25th 20:10 (BA8847) | 29th 15:05 (BA8835) | Halal food (No pork mainly), or alternatively vegan food |  
+Khaled Hosny  | 25th 20:20 (IB522) | 30th 09:20 (IB519) | Halal food (no pork mainly), or alternatively vegan food |  
 Manish Goregaokar  | 25th 3:30PM  | 29th 12:15PM |  |  
 Manuel Rego  | 26th 09:00 | 28th 21:00 |  |  
 Martin Robinson  | |  | Lacto-ovo-vegetarian (perfectly happy to eat vegan food) |  
