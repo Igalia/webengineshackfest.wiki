@@ -106,7 +106,7 @@ Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | / |
 Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Possibly allergic to gluten, rice, onions, shrimp |
 Gwang Yoon Hwang  |  |  |  |  
 Henrique Ferreiro  |  |  | vegetarian/vegan |  
-Jack Moffitt  |  |  |  |  
+Jack Moffitt  | 24th 12:50PM | 29th 6:00AM |  |  
 Javier Fernández  |  |  |  |  
 Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |  
 Josh Wolfe |  |  |  |  
