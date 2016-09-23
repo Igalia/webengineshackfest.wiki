@@ -117,7 +117,7 @@ Martin Robinson  | |  | Lacto-ovo-vegetarian (perfectly happy to eat vegan food)
 Michael Catanzaro | 09/25 12:50 | 10/3 09:20 | Vegetarian |  
 Philippe Normand  |  |  | Vegetarian |  
 Sergio Villar Senín  |  |  |  |  
-Simon Sapin  |  |  |  | 
+Simon Sapin  | 25th 14:35 | 29th 12:15 | Meat | 
 Shing Lyu | 25th 16:55  | 29th 09:20 |  |  
 Tomas Popela | 23rd 23:20 | 29th 06:45 |  |  
 Trevor Saunders  |  |  |  |  
