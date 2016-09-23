@@ -102,7 +102,7 @@ Diane Hosfelt  | 9/24 2320 | 9/29 0820 | gluten free |
 Emanuele Aina  |  |  |  |  
 Emilio Cobos  |  |  |  |  
 Enrique Ocaña González  | 26th 10:00 | 2nd 18:30 | Vegetarian, no mushrooms |  
-Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | / |
+Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | Meat |
 Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Possibly allergic to gluten, rice, onions, shrimp |
 Gwang Yoon Hwang  |  |  |  |  
 Henrique Ferreiro  |  |  | vegetarian/vegan |  
