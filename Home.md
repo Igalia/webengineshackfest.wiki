@@ -88,7 +88,7 @@ Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Veg
 Alejandro G. Castro  |  |  |  Vegan, no oil, whole grains |  
 Andre Moreira Magalhaes |  |  |  |  
 Andrey Fedorov |  |  | Meat |  
-Anthony Ramine  | 09-25 3:30PM | 09-29 12:15PM |  |  
+Anthony Ramine  | 09-25 3:30PM | 09-29 12:15PM | FISH 🐟🐠🎣🐡🍥 |  
 Antonio Gomes |  |  |  |  
 Arnaud Bonatti |  |  |  |  
 Behdad Esfahbod  |  |  |  |  
