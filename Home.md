@@ -96,7 +96,7 @@ Caitlin Potter  |  9/25 15:30 | 10/04 13:00 | Meat 🐄🐮🍴😊 (kosher) |
 Carlos A. López Pérez  |  |  |  |  
 Carlos García Campos |  |  |  |  
 Claudio Saavedra  |  |  | Vegan |  
-Christian Biesinger | 09-26 12:50 | 09-29 06:45 |  |  
+Christian Biesinger | 09-26 12:50 | 09-29 06:45 | MEAT |  
 Danilo Cesar Lemes de Paula |  |  |  |  
 Diane Hosfelt  | 9/24 2320 | 9/29 0820 | gluten free, Meat |  
 Emanuele Aina  |  |  |  |  
