@@ -111,7 +111,7 @@ Javier Fernández  |  |  |  |
 Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |  
 Josh Wolfe |  |  |  |  
 Khaled Hosny  | 25th 20:20 (IB522) | 30th 09:20 (IB519) | Halal food (no pork mainly), or alternatively vegan food |  
-Manish Goregaokar  | 25th 3:30PM  | 29th 12:15PM |  |  
+Manish Goregaokar  | 25th 3:30PM  | 29th 12:15PM | meat |  
 Manuel Rego  | 26th 09:00 | 28th 21:00 | Fish |  
 Martin Robinson  | |  | Lacto-ovo-vegetarian (perfectly happy to eat vegan food) |  
 Michael Catanzaro | 09/25 12:50 | 10/3 09:20 | Vegetarian |  
