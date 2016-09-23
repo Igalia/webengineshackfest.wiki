@@ -92,7 +92,7 @@ Anthony Ramine  | 09-25 3:30PM | 09-29 12:15PM | FISH 🐟🐠🎣🐡🍥 |
 Antonio Gomes |  |  |  |  
 Arnaud Bonatti |  |  |  |  
 Behdad Esfahbod  |  |  |  |  
-Caitlin Potter  |  |  |  |  
+Caitlin Potter  |  9/25 15:30 | 10/04 13:00 | Meat 🐄🐮🍴😊 (kosher) |  
 Carlos A. López Pérez  |  |  |  |  
 Carlos García Campos |  |  |  |  
 Claudio Saavedra  |  |  | Vegan |  
