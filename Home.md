@@ -103,7 +103,7 @@ Emanuele Aina  |  |  |  |
 Emilio Cobos  |  |  |  |  
 Enrique Ocaña González  | 26th 10:00 | 2nd 18:30 | Vegetarian, no mushrooms |  
 Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | Meat |
-Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Possibly allergic to gluten, rice, onions, shrimp |
+Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Meat! Chicken and fish also great, no pork unfortunately. Possibly allergic to gluten, rice, onions, shrimp, pork |
 Gwang Yoon Hwang  |  |  |  |  
 Henrique Ferreiro  |  |  | vegetarian/vegan |  
 Jack Moffitt  | 24th 12:50PM | 29th 6:00AM |  |  
