@@ -24,7 +24,7 @@
 
 #### WebKitGTK+ / Epiphany
 * Date: Monday, 11:30
-* People: khaled kov
+* People: khaled kov yoon
 * Tasks:
   * ...
 
@@ -36,7 +36,7 @@
 
 #### WPE / WebKit for Wayland
 * Date: Monday, 16:30
-* People: 
+* People: yoon
 * Tasks:
   * ...
 
@@ -60,7 +60,7 @@
 
 #### Graphics in WebKit
 * Date: Tuesday, 16:30
-* People: 
+* People: yoon
 * Tasks:
   * ...
 
