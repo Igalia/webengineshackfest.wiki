@@ -27,19 +27,13 @@
 * Tasks:
   * ...
 
-#### Layout
+#### Layout Models (Grid, Flexbox)
 * Date: 
 * People: 
 * Tasks:
   * ...
 
-#### WebRTC
-* Date: 
-* People: 
-* Tasks:
-  * ...
-
-#### Multimedia
+#### JavaScript Engines
 * Date: 
 * People: 
 * Tasks:
@@ -57,25 +51,19 @@
 * Tasks:
   * ...
 
-#### V8
-* Date: 
-* People: 
-* Tasks:
-  * ...
-
-#### WebKitGTK+
+#### WebKitGTK+ / Epiphany
 * Date: 
 * People: khaled
 * Tasks:
   * ...
 
-#### WebKit for Wayland
+#### WPE / WebKit for Wayland
 * Date: 
 * People: 
 * Tasks:
   * ...
 
-#### Title
+#### Graphics in WebKit
 * Date: 
 * People: 
 * Tasks:
