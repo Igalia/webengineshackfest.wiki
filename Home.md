@@ -48,7 +48,7 @@
 
 #### WebRTC
 * Date: Monday, 18:30
-* People: 
+* People: philn, alexg
 * Tasks:
   * ...
 
@@ -60,7 +60,7 @@
 
 #### MathML
 * Date: Tuesday, 15:30
-* People: fred, khaled, rego
+* People: fred, khaled, rego, alexg
 * Tasks:
   * ...
 
