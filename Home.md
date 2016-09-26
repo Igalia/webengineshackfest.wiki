@@ -107,7 +107,7 @@ Michael Catanzaro | 09/25 12:50 | 10/3 09:20 | Vegetarian |
 Philippe Normand  |  |  | Vegetarian |  
 Sergio Villar Senín  |  |  |  |  
 Simon Sapin  | 25th 14:35 | 29th 12:15 | Meat | 
-Shing Lyu | 25th 16:55  | 29th 09:20 |  |  
+Shing Lyu | 25th 16:55  | 29th 09:20 | Fish |  
 Tomas Popela | 23rd 23:20 | 29th 06:45 | Meat |  
 Trevor Saunders  | 25th at 12:50 lcg  | 30th at 9:20 lcg  | meat |  
 Xabier Rodríguez Calvar  |  |  | vegan |  
