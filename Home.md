@@ -107,7 +107,7 @@ Gustavo Noronha  | 25th 16:55 | 29th 21:00 |  Meat! Chicken and fish also great,
 Gwang Yoon Hwang  | 25th 20:10 |  | Meat |  
 Henrique Ferreiro  |  |  | vegetarian/vegan |  
 Jack Moffitt  | 24th 12:50PM | 29th 6:00AM | Meat |  
-Javier Fernández  |  |  |  |  
+Javier Fernández  |  |  | Fish |  
 Joanmarie Diggs  |  |  | Vegetarian, allergic to mushrooms |  
 Josh Wolfe |  |  |  |  
 Khaled Hosny  | 25th 20:20 (IB522) | 30th 09:20 (IB519) | Meat. Halal food (no pork mainly), or alternatively vegan food |  
