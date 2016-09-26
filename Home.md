@@ -34,6 +34,13 @@
 * Tasks:
   * ...
 
+#### WPE / WebKit for Wayland
+* Date: Monday, 16:30
+* People: 
+* Tasks:
+  * ...
+
+
 #### Accessibility
 * Date: 
 * People: 
@@ -55,12 +62,6 @@
 #### MathML
 * Date: 
 * People: fred, khaled
-* Tasks:
-  * ...
-
-#### WPE / WebKit for Wayland
-* Date: 
-* People: 
 * Tasks:
   * ...
 
