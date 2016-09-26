@@ -47,7 +47,7 @@
 
 #### MathML
 * Date: 
-* People: fred
+* People: fred, khaled
 * Tasks:
   * ...
 
@@ -65,7 +65,7 @@
 
 #### WebKitGTK+
 * Date: 
-* People: 
+* People: khaled
 * Tasks:
   * ...
 
