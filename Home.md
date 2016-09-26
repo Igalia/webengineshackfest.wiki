@@ -88,7 +88,7 @@ Claudio Saavedra  |  |  | Vegan |
 Christian Biesinger | 09-26 12:50 | 09-29 06:45 | MEAT |  
 Danilo Cesar Lemes de Paula |  |  |  |  
 Diane Hosfelt  | 9/24 2320 | 9/29 0820 | gluten free, Meat |  
-Emanuele Aina  |  |  |  |  
+Emanuele Aina  |  |  | Unrestricted, as long as it's edible by some lax standard I'm fine |  
 Emilio Cobos  | | | Meat |  
 Enrique Ocaña González  | 26th 10:00 | 2nd 18:30 | Vegetarian, no mushrooms |  
 Frédéric Wang | 09/25 16:55 (IB524) | 10/03 13:30 (IB513) | Meat |
