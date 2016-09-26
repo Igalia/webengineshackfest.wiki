@@ -24,7 +24,7 @@
 
 #### WebKitGTK+ / Epiphany
 * Date: Monday, 11:30
-* People: khaled
+* People: khaled kov
 * Tasks:
   * ...
 
