@@ -30,7 +30,7 @@
 
 #### Servo
 * Date: Monday, 15:30
-* People: 
+* People: rego
 * Tasks:
   * ...
 
@@ -42,7 +42,7 @@
 
 #### Layout Models (Grid, Flexbox)
 * Date: Monday, 17:30
-* People: 
+* People: rego
 * Tasks:
   * ...
 
@@ -54,7 +54,7 @@
 
 #### MathML
 * Date: Tuesday, 15:30
-* People: fred, khaled
+* People: fred, khaled, rego
 * Tasks:
   * ...
 
