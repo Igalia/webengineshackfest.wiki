@@ -82,7 +82,7 @@ Antonio Gomes |  |  |  |
 Arnaud Bonatti |  |  |  |  
 Behdad Esfahbod  |  |  | Meat |  
 Caitlin Potter  |  9/25 15:30 | 10/04 13:00 | Meat 🐄🐮🍴😊 (kosher) |  
-Carlos A. López Pérez  |  |  |  |  
+Carlos A. López Pérez  |  |  | Fish |  
 Carlos García Campos |  |  | Meat |  
 Claudio Saavedra  |  |  | Vegan |  
 Christian Biesinger | 09-26 12:50 | 09-29 06:45 | MEAT |  
