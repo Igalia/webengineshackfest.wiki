@@ -41,25 +41,25 @@
   * ...
 
 #### Layout Models (Grid, Flexbox)
-* Date: Tuesday, 11:30
+* Date: Monday, 17:30
 * People: 
 * Tasks:
   * ...
 
 #### JavaScript Engines
-* Date: Tuesday, 15:30
+* Date: Tuesday, 11:30
 * People: 
 * Tasks:
   * ...
 
 #### MathML
-* Date: Tuesday, 16:30
+* Date: Tuesday, 15:30
 * People: fred, khaled
 * Tasks:
   * ...
 
 #### Graphics in WebKit
-* Date: Tuesday, 17:30
+* Date: Tuesday, 16:30
 * People: 
 * Tasks:
   * ...
