@@ -23,8 +23,14 @@
 
 
 #### WebKitGTK+ / Epiphany
-* Date: Monday, 11:30AM
+* Date: Monday, 11:30
 * People: khaled
+* Tasks:
+  * ...
+
+#### Servo
+* Date: Monday, 15:30
+* People: 
 * Tasks:
   * ...
 
@@ -49,12 +55,6 @@
 #### MathML
 * Date: 
 * People: fred, khaled
-* Tasks:
-  * ...
-
-#### Servo
-* Date: 
-* People: 
 * Tasks:
   * ...
 
