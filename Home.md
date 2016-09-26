@@ -42,7 +42,7 @@
 
 #### Layout Models (Grid, Flexbox)
 * Date: Monday, 17:30
-* People: rego
+* People: rego, jack
 * Tasks:
   * ...
 
@@ -60,7 +60,7 @@
 
 #### MathML
 * Date: Tuesday, 15:30
-* People: fred, khaled, rego, alexg
+* People: fred, khaled, rego, alexg, jack
 * Tasks:
   * ...
 
