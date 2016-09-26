@@ -40,33 +40,26 @@
 * Tasks:
   * ...
 
-
-#### Accessibility
-* Date: 
-* People: 
-* Tasks:
-  * ...
-
 #### Layout Models (Grid, Flexbox)
-* Date: 
+* Date: Tuesday, 11:30
 * People: 
 * Tasks:
   * ...
 
 #### JavaScript Engines
-* Date: 
+* Date: Tuesday, 15:30
 * People: 
 * Tasks:
   * ...
 
 #### MathML
-* Date: 
+* Date: Tuesday, 16:30
 * People: fred, khaled
 * Tasks:
   * ...
 
 #### Graphics in WebKit
-* Date: 
+* Date: Tuesday, 17:30
 * People: 
 * Tasks:
   * ...
