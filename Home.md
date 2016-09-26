@@ -70,7 +70,7 @@
 * Tasks:
   * ...
 
-## Attendees-
+## Attendees
 
 Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
 -----|---------|----------------|-------------------------------------------------------
