@@ -21,6 +21,13 @@
 
 ### Breakout sessions
 
+
+#### WebKitGTK+ / Epiphany
+* Date: Monday, 11:30AM
+* People: khaled
+* Tasks:
+  * ...
+
 #### Accessibility
 * Date: 
 * People: 
@@ -48,12 +55,6 @@
 #### Servo
 * Date: 
 * People: 
-* Tasks:
-  * ...
-
-#### WebKitGTK+ / Epiphany
-* Date: 
-* People: khaled
 * Tasks:
   * ...
 
