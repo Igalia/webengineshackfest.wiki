@@ -42,7 +42,7 @@
 
 #### Layout Models (Grid, Flexbox)
 * Date: Monday, 17:30
-* People: rego, jack
+* People: rego, jack, cbiesinger
 * Tasks:
   * ...
 
