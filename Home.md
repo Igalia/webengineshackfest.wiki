@@ -11,7 +11,7 @@
 
               | Mon 26th | Tue 27th | Wed 28th
 :------------:| :-------:|:--------:|:---------:
-10:00 - 10:30 | **"Kick-off Presentation"** <br> by _Martin Robinson_ | **"HarfBuzz, the First Ten Years"** <br> by _Behdad Esfahbod_ | **"From WebKit for Wayland to WPE"** <br> by _Žan Dobersek_
+10:00 - 10:30 | **"Kick-off Presentation"** <br> by _Martin Robinson_ | [**"HarfBuzz, the First Ten Years"** <br> by _Behdad Esfahbod_](http://www.webengineshackfest.org/slides/ten-years-of-harfbuzz-by-behdad-esfahbod.pdf) | **"From WebKit for Wayland to WPE"** <br> by _Žan Dobersek_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch Buffet_ | _Lunch Buffet_ | _Lunch Buffet_
 15:00 - 15:30 | [**"Servo: Today & Tomorrow"** <br> by _Jack Moffitt_](http://www.webengineshackfest.org/slides/servo-today-and-tomorrow-by-jack-moffitt.pdf) | **"Fetch API"** <br> by _Youenn Fablet_ | **"Cluttering WebKitGTK+"** <br> by _Gustavo Noronha_
