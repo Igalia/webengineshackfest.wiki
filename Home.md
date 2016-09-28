@@ -25,50 +25,39 @@
 #### WebKitGTK+ / Epiphany
 * Date: Monday, 11:30
 * People: khaled kov yoon
-* Tasks:
-  * ...
 
 #### Servo
 * Date: Monday, 15:30
 * People: rego
-* Tasks:
-  * ...
 
 #### WPE / WebKit for Wayland
 * Date: Monday, 16:30
 * People: yoon
-* Tasks:
-  * ...
 
 #### Layout Models (Grid, Flexbox)
 * Date: Monday, 17:30
 * People: rego, jack, cbiesinger
-* Tasks:
-  * ...
 
 #### WebRTC
 * Date: Monday, 18:30
 * People: philn, alexg
-* Tasks:
-  * ...
 
 #### JavaScript Engines
 * Date: Tuesday, 11:30
 * People: 
-* Tasks:
-  * ...
 
 #### MathML
 * Date: Tuesday, 15:30
 * People: fred, khaled, rego, alexg, jack
-* Tasks:
-  * ...
 
 #### Graphics in WebKit
 * Date: Tuesday, 16:30
 * People: yoon
-* Tasks:
-  * ...
+
+## Reports
+
+* ...
+
 
 ## Attendees
 
