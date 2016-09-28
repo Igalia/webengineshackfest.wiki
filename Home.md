@@ -16,7 +16,7 @@
 13:30 - 15:00 | _Lunch Buffet_ | _Lunch Buffet_ | _Lunch Buffet_
 15:00 - 15:30 | [**"Servo: Today & Tomorrow"** <br> by _Jack Moffitt_](http://www.webengineshackfest.org/slides/servo-today-and-tomorrow-by-jack-moffitt.pdf) | [**"Fetching Bytes and Words on the Web"** <br> by _Youenn Fablet_](http://www.webengineshackfest.org/slides/fetching-bytes-and-words-on-the-web-by-youenn-fablet/) | **"Cluttering WebKitGTK+"** <br> by _Gustavo Noronha_
 15:30 - 21:00 | **Hacking** | **Hacking** | **Hacking**
-21:00 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28  | _Dinner Comer y Picar_ <br> Comandante Fontanes, 1
+21:00 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28  | **20:30** _Dinner Comer y Picar_ <br> Comandante Fontanes, 1
 22:30 - ... | **Nightly hacking** | **Nightly hacking** | **Igalia 15th Anniversary Party** <br> _Mardi Gras_ <br> Travesía Torre, 8
 
 ### Breakout sessions
