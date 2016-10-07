@@ -56,8 +56,9 @@
 
 ## Reports
 
-* [Web Engines Hackfest 2016](https://www.collabora.com/news-and-blog/blog/2016/10/06/web-engines-hackfest-2016/) by Gustavo Noronha
-* [Fonts at the Web Engines Hackfest 2016](http://frederic-wang.fr/fonts-at-the-web-engines-hackfest-2016.html) by Frédéric Wang
+* **[Web Engines Hackfest 2016](https://www.collabora.com/news-and-blog/blog/2016/10/06/web-engines-hackfest-2016/)** by *Gustavo Noronha* (06 Oct 2016)
+* **[Fonts at the Web Engines Hackfest 2016](http://frederic-wang.fr/fonts-at-the-web-engines-hackfest-2016.html)** by *Frédéric Wang* (06 Oct 2016)
+* ...
 
 ## Attendees
 
