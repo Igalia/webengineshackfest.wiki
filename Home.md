@@ -11,7 +11,7 @@
 
               | Mon 26th | Tue 27th | Wed 28th
 :------------:| :-------:|:--------:|:---------:
-10:00 - 10:30 | **"Kick-off Presentation"** <br> by _Martin Robinson_ | [**"HarfBuzz, the First Ten Years"** <br> by _Behdad Esfahbod_](http://www.webengineshackfest.org/slides/ten-years-of-harfbuzz-by-behdad-esfahbod.pdf) | [**"From 'WebKit for Wayland' to WPE"** <br> by _Žan Doberšek_](http://www.webengineshackfest.org/slides/from-webkit-for-wayland-to-wpe-zan-dobersek.pdf)
+10:00 - 10:30 | **"Kick-off Presentation"** <br> by _Martin Robinson_ | [**"Ten Years of HarfBuzz"** <br> by _Behdad Esfahbod_](http://www.webengineshackfest.org/slides/ten-years-of-harfbuzz-by-behdad-esfahbod.pdf) | [**"From 'WebKit for Wayland' to WPE"** <br> by _Žan Doberšek_](http://www.webengineshackfest.org/slides/from-webkit-for-wayland-to-wpe-zan-dobersek.pdf)
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch Buffet_ | _Lunch Buffet_ | _Lunch Buffet_
 15:00 - 15:30 | [**"Servo: Today & Tomorrow"** <br> by _Jack Moffitt_](https://youtu.be/UGl9VVIOo3E?list=PL4sEzdAGvRgCYXot-o5cVKOobIXZI5iLF)<br>[[Slides](http://www.webengineshackfest.org/slides/servo-today-and-tomorrow-by-jack-moffitt.pdf)] | [**"Fetching Bytes and Words on the Web"** <br> by _Youenn Fablet_](http://www.webengineshackfest.org/slides/fetching-bytes-and-words-on-the-web-by-youenn-fablet/) | [**"Cluttering WebKitGTK+"** <br> by _Gustavo Noronha_](http://www.webengineshackfest.org/slides/cluttering-webkitgtk-by-gustavo-noronha.pdf)
