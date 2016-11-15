@@ -60,7 +60,7 @@
 * **[Fonts at the Web Engines Hackfest 2016](http://frederic-wang.fr/fonts-at-the-web-engines-hackfest-2016.html)** by *Frédéric Wang* (06 Oct 2016)
 * **[Web Engines Hackfest 2016](https://blogs.igalia.com/jfernandez/2016/10/09/web-engines-hackfest-2016/)** by *Javier Fernández* (09 Oct 2016)
 * **[Web Engines Hackfest 2016](https://blogs.igalia.com/xrcalvar/2016/11/10/web-engines-hackfest-2016/)** by *Xabier Rodríguez* (10 Nov 2016)
-* **[Recap of the Web Engines Hackfest 2016](https://blogs.igalia.com/mrego/2016/11/15/recap-of-the-web-engines-hackfest-2016/)** by ** (15 Nov 2016)
+* **[Recap of the Web Engines Hackfest 2016](https://blogs.igalia.com/mrego/2016/11/15/recap-of-the-web-engines-hackfest-2016/)** by *Manuel Rego* (15 Nov 2016)
 * ...
 
 ## Attendees
