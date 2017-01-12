@@ -7,28 +7,11 @@
 **Dates**: 2-4 October 2017
 
 
-## Scheduling
+## Wiki 2016
 
-              | Mon 2nd | Tue 3rd | Wed 4th
-:------------:| :------:|:-------:|:--------:
+https://github.com/Igalia/webengineshackfest/wiki/2016
 
-TBD
-
-### Breakout sessions
-
-TBD
-
-## Attendees
-
-Name | Arrival | Departure Date | Dietary restrictions (Fish/Meat/Vegetarian/Vegan/etc.)
------|---------|----------------|-------------------------------------------------------
-
-TBD
 
 ## IRC channel
 
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
-
-## Sponsors
-
-TBD
