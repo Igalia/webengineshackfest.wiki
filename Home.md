@@ -27,3 +27,4 @@ TBD
 
 ## Sponsors
 
+[![Web Engines Hackfest 2017 Sponsors](http://www.webengineshackfest.org/img/logos/sponsors.png "Web Engines Hackfest 2017 Sponsors")](http://www.webengineshackfest.org/#sponsors)
