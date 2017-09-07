@@ -27,11 +27,19 @@
 * Date: 
 * People: 
 
+#### Servo
+* Date: 
+* People: 
+
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: 
 * People: 
 
 #### Web Predictability and Compatibility
+* Date: 
+* People: 
+
+#### Graphics
 * Date: 
 * People: 
 
@@ -47,11 +55,9 @@
 * Date: 
 * People: 
 
-
-
-, , , , Multimedia, Media Source, WebRTC, Layout, MathML, Graphics, Fonts, Accessibility, WebVR, Servo, Epiphany.
-
-
+#### Epiphany
+* Date: 
+* People: 
 
 ### Attendees
 
