@@ -109,7 +109,7 @@
 | Olivier Blin |  |  |
 | Philip Jägenstedt |  |  |
 | Philippe Normand |  |  |
-| Raphael Kubo da Costa |  |  |
+| Raphael Kubo da Costa | 01.10.2017 - 17:00 | 04.10.2017 - 17:40 |
 | Robert Kroeger |  |  |
 | Robin Templeton |  |  |
 | Salvador de la Puente |  |  |
