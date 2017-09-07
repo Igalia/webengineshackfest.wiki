@@ -63,7 +63,7 @@
 
 | Name | Arrival | Departure Date |
 |------|---------|----------------|
-| Adenilson Cavalcanti |  |  |
+| Adenilson Cavalcanti | 2017-09-30 12:55PM | 2017-10-04 10:00AM |
 | Adrián Pérez de Castro | 2017-10-01 18:50 | - |
 | Alejandro G. Castro |  |  |
 | Alexandre Gouaillard |  |  |
