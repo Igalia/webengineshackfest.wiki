@@ -97,7 +97,6 @@
 | Jonathan Kew |  |  |
 | José Dapena Paz |  |  |
 | Josh Wolfe |  |  |
-| Julien Isorce |  |  |
 | Kevin Ngo |  |  |
 | Lorenzo Tilve |  |  |
 | Maksim Sisov |  |  |
