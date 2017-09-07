@@ -117,7 +117,7 @@
 | Santosh Mahto |  |  |
 | Sebastian Dröge |  |  |
 | Sergio Villar |  |  |
-| Tomas Popela | 29.9.2017 - 20:15 | 5:10 - 13:35 |
+| Tomas Popela | 29.9.2017 - 20:15 | 5.10.2017 - 13:35 |
 | Tomeu Vizoso |  |  |
 | Xabier Rodríguez Calvar |  |  |
 | Xan López |  |  |
