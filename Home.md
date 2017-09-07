@@ -19,7 +19,39 @@
 
 ### Breakout sessions
 
-TBD
+#### WebKit Ports (WebKitGTK+ and WPE)
+* Date: 
+* People: 
+
+#### Chromium (Servicification and Mus/Ozone/Wayland)
+* Date: 
+* People: 
+
+#### JavaScript (V8, JSC and SpiderMonkey)
+* Date: 
+* People: 
+
+#### Web Predictability and Compatibility
+* Date: 
+* People: 
+
+#### Multimedia (Media Source, WebRTC, ...)
+* Date: 
+* People: 
+
+#### WebVR
+* Date: 
+* People: 
+
+#### MathML (Fonts)
+* Date: 
+* People: 
+
+
+
+, , , , Multimedia, Media Source, WebRTC, Layout, MathML, Graphics, Fonts, Accessibility, WebVR, Servo, Epiphany.
+
+
 
 ### Attendees
 
