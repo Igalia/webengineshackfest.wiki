@@ -64,7 +64,7 @@
 | Name | Arrival | Departure Date |
 |------|---------|----------------|
 | Adenilson Cavalcanti |  |  |
-| Adrián Pérez de Castro | 2017-10-01 18:50 | - |
+| Adrián Pérez de Castro | 2017-10-01 - 18:50 | - |
 | Alejandro G. Castro |  |  |
 | Alexandre Gouaillard |  |  |
 | Alicia Boya |  |  |
@@ -102,21 +102,21 @@
 | Maksim Sisov |  |  |
 | Manuel Rego |  |  |
 | Martin Robinson |  |  |
-| Michael Catanzaro |  |  |
+| Michael Catanzaro | 2017-10-01 - 11:25 | 2017-10-09 - 06:50 |
 | Michael Unisaer |  |  |
 | Miguel Gómez |  |  |
 | Ms2ger |  |  |
 | Olivier Blin |  |  |
 | Philip Jägenstedt |  |  |
 | Philippe Normand |  |  |
-| Raphael Kubo da Costa | 01.10.2017 - 17:00 | 04.10.2017 - 17:40 |
+| Raphael Kubo da Costa | 2017-10-01 - 17:00 | 2017-10-04 - 17:40 |
 | Robert Kroeger |  |  |
 | Robin Templeton |  |  |
 | Salvador de la Puente |  |  |
 | Santosh Mahto |  |  |
 | Sebastian Dröge |  |  |
 | Sergio Villar |  |  |
-| Tomas Popela | 29.9.2017 - 20:15 | 5.10.2017 - 13:35 |
+| Tomas Popela | 2017-09-29 - 20:15 | 2017-10-05 - 13:35 |
 | Tomeu Vizoso |  |  |
 | Xabier Rodríguez Calvar |  |  |
 | Xan López |  |  |
