@@ -64,7 +64,7 @@
 | Name | Arrival | Departure Date |
 |------|---------|----------------|
 | Adenilson Cavalcanti |  |  |
-| Adrián Pérez de Castro |  |  |
+| Adrián Pérez de Castro | 2017-10-01 18:50 | - |
 | Alejandro G. Castro |  |  |
 | Alexandre Gouaillard |  |  |
 | Alicia Boya |  |  |
