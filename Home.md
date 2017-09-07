@@ -80,7 +80,7 @@
 | Diego F. Goberna |  |  |
 | Diego Marcos |  |  |
 | Don Olmstead |  |  |
-| Emanuele Aina |  |  |
+| Emanuele Aina | 2017-10-01 17:00 | 2017-10-05 13:35 |
 | Emilio Cobos |  |  |
 | Enrique Ocaña González |  |  |
 | Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |
