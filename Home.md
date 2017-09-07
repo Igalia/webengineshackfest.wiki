@@ -25,7 +25,7 @@
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: 
-* People: 
+* People: Fred
 
 #### Servo
 * Date: 
@@ -37,7 +37,7 @@
 
 #### Web Predictability and Compatibility
 * Date: 
-* People: 
+* People: Fred
 
 #### Graphics
 * Date: 
@@ -53,7 +53,7 @@
 
 #### MathML (Fonts)
 * Date: 
-* People: 
+* People: Fred
 
 #### Epiphany
 * Date: 
@@ -83,7 +83,7 @@
 | Emanuele Aina |  |  |
 | Emilio Cobos |  |  |
 | Enrique Ocaña González |  |  |
-| Frédéric Wang |  |  |
+| Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |
 | Gabriel Ivașcu |  |  |
 | Guillaume Emont |  |  |
 | Gustavo Noronha |  |  |
