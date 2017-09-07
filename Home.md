@@ -21,6 +21,72 @@
 
 TBD
 
+### Attendees
+
+| Name | Arrival | Departure Date |
+|------|---------|----------------|
+| Adenilson Cavalcanti |  |  |
+| Adrián Pérez de Castro |  |  |
+| Alejandro G. Castro |  |  |
+| Alexandre Gouaillard |  |  |
+| Alicia Boya |  |  |
+| Antonio Gomes |  |  |
+| Behdad Esfahbod |  |  |
+| Caio Lima |  |  |
+| Caitlin Potter |  |  |
+| Carlos García Campos |  |  |
+| Carlos López |  |  |
+| Charlie Turner |  |  |
+| Claudio Saavedra |  |  |
+| Daniel Ehrenberg |  |  |
+| Diego F. Goberna |  |  |
+| Diego Marcos |  |  |
+| Don Olmstead |  |  |
+| Emanuele Aina |  |  |
+| Emilio Cobos |  |  |
+| Enrique Ocaña González |  |  |
+| Frédéric Wang |  |  |
+| Gabriel Ivașcu |  |  |
+| Guillaume Emont |  |  |
+| Gustavo Noronha |  |  |
+| Gwangyeung Moon |  |  |
+| Gyuyoung Kim |  |  |
+| Henrique Ferreiro |  |  |
+| Jacobo Aragunde |  |  |
+| Jani Hautakangas |  |  |
+| Javier Fernández |  |  |
+| Joanmarie Diggs |  |  |
+| Jonathan Kew |  |  |
+| José Dapena Paz |  |  |
+| Josh Wolfe |  |  |
+| Julien Isorce |  |  |
+| Kevin Ngo |  |  |
+| Lorenzo Tilve |  |  |
+| Maksim Sisov |  |  |
+| Manuel Rego |  |  |
+| Martin Robinson |  |  |
+| Michael Catanzaro |  |  |
+| Michael Unisaer |  |  |
+| Miguel Gómez |  |  |
+| Ms2ger |  |  |
+| Olivier Blin |  |  |
+| Philip Jägenstedt |  |  |
+| Philippe Normand |  |  |
+| Raphael Kubo da Costa |  |  |
+| Robert Kroeger |  |  |
+| Robin Templeton |  |  |
+| Salvador de la Puente |  |  |
+| Santosh Mahto |  |  |
+| Sebastian Dröge |  |  |
+| Sergio Villar |  |  |
+| Tomas Popela |  |  |
+| Tomeu Vizoso |  |  |
+| Xabier Rodríguez Calvar |  |  |
+| Xan López |  |  |
+| Youenn Fablet |  |  |
+| Yusuke Suzuki |  |  |
+| Žan Dobersek |  |  |
+
 ## IRC channel
 
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
