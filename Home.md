@@ -21,7 +21,7 @@
 
 #### WebKit Ports (WebKitGTK+ and WPE)
 * Date: 
-* People: 
+* People: Michael
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: 
@@ -57,7 +57,7 @@
 
 #### Epiphany
 * Date: 
-* People: 
+* People: Michael
 
 ### Attendees
 
