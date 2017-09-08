@@ -37,11 +37,15 @@
 
 #### Web Predictability and Compatibility
 * Date: 
-* People: Fred
+* People: Fred, Rego
 
 #### Graphics
 * Date: 
 * People: 
+
+#### Layout (Grid, ...)
+* Date: 
+* People: Rego
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: 
@@ -49,11 +53,11 @@
 
 #### WebVR
 * Date: 
-* People: 
+* People: Rego
 
 #### MathML (Fonts)
 * Date: 
-* People: Fred
+* People: Fred, Rego
 
 #### Epiphany
 * Date: 
