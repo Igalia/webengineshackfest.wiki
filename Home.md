@@ -87,6 +87,7 @@
 | Emanuele Aina | 2017-10-01 17:00 | 2017-10-05 13:35 |
 | Emilio Cobos |  |  |
 | Enrique Ocaña González |  |  |
+| Fernando Serrano |  |  |
 | Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |
 | Gabriel Ivașcu |  |  |
 | Guillaume Emont |  |  |
@@ -100,6 +101,7 @@
 | Joanmarie Diggs |  |  |
 | Jonathan Kew |  |  |
 | José Dapena Paz |  |  |
+| Josh Matthews |  |  |
 | Josh Wolfe |  |  |
 | Kevin Ngo |  |  |
 | Lorenzo Tilve |  |  |
