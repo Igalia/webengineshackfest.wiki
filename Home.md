@@ -27,6 +27,10 @@
 * Date: 
 * People: Fred
 
+#### Chromium for Yocto (and other downstreams?)
+* Date:
+* People: Raphael (rakuco)
+
 #### Servo
 * Date: 
 * People: 
