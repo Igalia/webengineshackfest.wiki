@@ -41,7 +41,7 @@
 
 #### Web Predictability and Compatibility
 * Date: 
-* People: Fred, Rego
+* People: Fred, Rego, Raphael
 
 #### Graphics
 * Date: 
