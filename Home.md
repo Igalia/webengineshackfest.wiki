@@ -45,7 +45,7 @@
 
 #### WPT (Web Platform Tests)
 * Date:
-* People: Rego
+* People: Rego, Raphael
 
 #### Graphics
 * Date: 
