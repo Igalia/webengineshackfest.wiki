@@ -17,7 +17,7 @@
 15:30 - 20:30 | **Hacking** | **Hacking** | **Hacking**
 20:30 - 22:30 | _Dinner Comer y Picar_ <br> Comandante Fontanes, 1 | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28 | _Pizza_
 
-### Breakout sessions
+### Breakout sessions/Workshops
 
 #### WebKit Ports (WebKitGTK+ and WPE)
 * Date: 
