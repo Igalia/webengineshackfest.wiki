@@ -43,6 +43,10 @@
 * Date: 
 * People: Fred, Rego, Raphael
 
+#### WPT (Web Platform Tests)
+* Date:
+* People: Rego
+
 #### Graphics
 * Date: 
 * People: 
