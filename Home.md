@@ -97,7 +97,7 @@
 | Enrique Ocaña González |  |  |
 | Fernando Serrano |  |  |
 | Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |
-| Gabriel Ivașcu |  |  |
+| Gabriel Ivașcu | 2017-10-01 15:30 | 2017-10-05 06:50 |
 | Guillaume Emont | 2017-10-02 12:55 (IB 512) | 2017-10-09 9:25 (IB 519) |
 | Gustavo Noronha |  |  |
 | Gwangyeung Moon |  |  |
