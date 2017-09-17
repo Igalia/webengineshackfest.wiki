@@ -107,7 +107,7 @@
 | Jani Hautakangas |  |  |
 | Javier Fernández |  |  |
 | Joanmarie Diggs |  |  |
-| Jonathan Kew |  |  |
+| Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |
 | José Dapena Paz |  |  |
 | Josh Matthews |  |  |
 | Josh Wolfe |  |  |
