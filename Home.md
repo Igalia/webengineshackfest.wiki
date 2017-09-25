@@ -10,10 +10,10 @@
 
 |              | Mon 2nd | Tue 3rd | Wed 4th|
 |--------------|---------|---------|--------|
-10:00 - 10:30 | **"Kick-off Presentation"** | **Talk TBD** | **Talk TBD**
+10:00 - 10:30 | **"Improving interop with web-platform-tests"** <br> by _Philip Jägenstedt_ | **"Chromium's way to Wayland"** <br> by _Antonio Gomes_ & _Maksim Sisov_ | **"WebRTC in WebKit"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
-15:00 - 15:30 | **Talk TBD** | **Talk TBD** | **Talk TBD**
+15:00 - 15:30 | **"Optimizing zlib for ARM"** <br> by _Adenilson Cavalcanti_ | **"BigInt: integers as big as you want in JavaScript"** <br> by _Daniel Ehrenberg_ | **"Challenges of the VR Web"** <br> by _Salvador de la Puente_
 15:30 - 20:30 | **Hacking** | **Hacking** | **Hacking**
 20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28 | _Dinner Comer y Picar_ <br> Comandante Fontanes, 1
 
