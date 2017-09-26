@@ -25,11 +25,11 @@
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: 
-* People: Fred
+* People: Fred, Dape
 
 #### Chromium for Yocto (and other downstreams?)
 * Date:
-* People: Raphael (rakuco)
+* People: Raphael (rakuco), Dape
 
 #### Servo
 * Date: 
