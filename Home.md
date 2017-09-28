@@ -115,7 +115,7 @@
 | Lorenzo Tilve |  |  |
 | Maksim Sisov | 2017-10-02 23:15 | 2017-10-09 06:35 |
 | Manuel Rego |  |  |
-| Mario Sánchez Prada |  |  |
+| Mario Sánchez Prada | 2017-10-01 23:35 | 2017-10-04 18:20 |
 | Martin Robinson |  |  |
 | Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 |
 | Michael Unisaer |  |  |
