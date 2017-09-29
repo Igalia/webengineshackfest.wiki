@@ -99,7 +99,7 @@
 | Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |
 | Gabriel Ivașcu | 2017-10-01 15:30 | 2017-10-05 06:50 |
 | Guillaume Emont | 2017-10-02 12:55 (IB 512) | 2017-10-09 9:25 (IB 519) |
-| Gustavo Noronha |  |  |
+| Gustavo Noronha | 2017-10-01 10:30 (TAP 1082) | 2017-10-05 11:10 (TAP 1085) |
 | Gwangyeung Moon |  |  |
 | Gyuyoung Kim |  |  |
 | Henrique Ferreiro |  |  |
