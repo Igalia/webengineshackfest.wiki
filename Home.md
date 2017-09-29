@@ -123,7 +123,7 @@
 | Ms2ger |  |  |
 | Olivier Blin |  |  |
 | Philip Jägenstedt |  |  |
-| Philippe Normand |  |  |
+| Philippe Normand | 2017-10-01 17:00 | 2017-10-09 |
 | Raphael Kubo da Costa | 2017-10-01 17:00 | 2017-10-04 17:40 |
 | Robert Kroeger |  |  |
 | Robin Templeton |  |  |
