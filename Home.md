@@ -137,7 +137,7 @@
 | Xan López |  |  |
 | Youenn Fablet | 2017-10-01 23:00 | 2017-10-05 06:30 |
 | Yusuke Suzuki |  |  |
-| Žan Dobersek |  |  |
+| Žan Doberšek | 2017-10-01 20:15 |  |
 
 ## IRC channel
 
