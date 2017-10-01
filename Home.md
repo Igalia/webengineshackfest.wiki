@@ -92,7 +92,7 @@
 | Diego F. Goberna |  |  |
 | Diego Marcos |  |  |
 | Don Olmstead |  |  |
-| Emanuele Aina | 2017-10-01 17:00 | 2017-10-05 13:35 |
+| Emanuele Aina | 2017-10-01 ~~17:00~~ delayed to 19:15  | 2017-10-05 13:35 |
 | Emilio Cobos |  |  |
 | Enrique Ocaña González |  |  |
 | Fernando Serrano |  |  |
