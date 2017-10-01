@@ -21,11 +21,11 @@
 
 #### WebKit Ports (WebKitGTK+ and WPE)
 * Date: 
-* People: Michael
+* People: Michael, Emanuele
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: 
-* People: Fred, Dape
+* People: Fred, Dape, Emanuele
 
 #### Chromium for Yocto (and other downstreams?)
 * Date:
@@ -33,7 +33,7 @@
 
 #### Servo
 * Date: 
-* People: 
+* People: Emanuele
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: 
@@ -45,11 +45,11 @@
 
 #### WPT (Web Platform Tests)
 * Date:
-* People: Rego, Raphael
+* People: Rego, Raphael, Emanuele
 
 #### Graphics
 * Date: 
-* People: 
+* People: Emanuele
 
 #### Layout (Grid, ...)
 * Date: 
@@ -57,11 +57,11 @@
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: 
-* People: 
+* People: Emanuele
 
 #### WebVR
 * Date: 
-* People: Rego
+* People: Rego, Emanuele
 
 #### MathML (Fonts)
 * Date: 
@@ -69,7 +69,7 @@
 
 #### Epiphany
 * Date: 
-* People: Michael
+* People: Michael, Emanuele
 
 ### Attendees
 
