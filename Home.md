@@ -23,6 +23,10 @@
 * Date: Monday 2nd Oct - 11:30
 * People: Michael, Emanuele, Gustavo, Adrián
 
+#### Servo
+* Date: Monday 2nd Oct - 12:30
+* People: Emanuele, Gustavo
+
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: Tuesday 3rd Oct - 10:00
 * People: Fred, Dape, Emanuele, Gustavo
@@ -30,10 +34,6 @@
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
 * People: Raphael (rakuco), Dape
-
-#### Servo
-* Date: Monday 2nd Oct - 12:30
-* People: Emanuele, Gustavo
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: Tuesday 3rd Oct - 16:00
