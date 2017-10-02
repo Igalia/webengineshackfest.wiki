@@ -39,6 +39,10 @@
 * Date: Monday 2nd Oct - 18:00
 * People: Emanuele, Gustavo
 
+#### Viz: Future of Chrome Graphics
+* Date: Monday 2nd Oct - 18:30
+* People: Rob, Antonio
+
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: Monday 2nd Oct - 19:00
 * People: Emanuele, Gustavo, Philippe, Sebastian, Josh
@@ -132,7 +136,7 @@
 | Philip Jägenstedt |  |  |   |
 | Philippe Normand | 2017-10-01 17:00 | 2017-10-09 | vegan  |
 | Raphael Kubo da Costa | 2017-10-01 17:00 | 2017-10-04 17:40 |   |
-| Robert Kroeger |  |  |   |
+| Robert Kroeger | 2017-10-01 | 2017-10-5 11:30 | fish |
 | Robin Templeton |  |  |   |
 | Salvador de la Puente |  |  |   |
 | Santosh Mahto |  |  |   |
