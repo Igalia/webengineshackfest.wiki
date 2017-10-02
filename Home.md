@@ -25,7 +25,7 @@
 
 #### Servo
 * Date: Monday 2nd Oct - 12:30
-* People: Emanuele, Gustavo, Josh
+* People: Emanuele, Gustavo, Josh, Philippe, Sebastian
 
 #### Web Predictability and Compatibility
 * Date: Monday 2nd Oct - 16:00
@@ -41,7 +41,7 @@
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: Monday 2nd Oct - 19:00
-* People: Emanuele, Gustavo
+* People: Emanuele, Gustavo, Philippe, Sebastian
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: Tuesday 3rd Oct - 10:00
