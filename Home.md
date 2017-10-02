@@ -29,7 +29,7 @@
 
 #### Web Predictability and Compatibility
 * Date: Monday 2nd Oct - 16:00
-* People: Fred, Rego, Raphael
+* People: Fred, Rego, Raphael, Josh
 
 #### WPT (Web Platform Tests)
 * Date: Monday 2nd Oct - 17:00
@@ -41,7 +41,7 @@
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: Monday 2nd Oct - 19:00
-* People: Emanuele, Gustavo, Philippe, Sebastian
+* People: Emanuele, Gustavo, Philippe, Sebastian, Josh
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: Tuesday 3rd Oct - 10:00
