@@ -49,7 +49,7 @@
 
 #### Chromium/Wayland implementation walk-through
 * Date: Monday 2nd Oct - 12:15
-* People: Fred, Dape, Emanuele, Gustavo
+* People: Fred, Dape, Emanuele, Gustavo, Santosh
 
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
