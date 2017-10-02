@@ -21,11 +21,11 @@
 
 #### WebKit Ports (WebKitGTK+ and WPE)
 * Date: 
-* People: Michael, Emanuele
+* People: Michael, Emanuele, Gustavo
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: 
-* People: Fred, Dape, Emanuele
+* People: Fred, Dape, Emanuele, Gustavo
 
 #### Chromium for Yocto (and other downstreams?)
 * Date:
@@ -33,7 +33,7 @@
 
 #### Servo
 * Date: 
-* People: Emanuele
+* People: Emanuele, Gustavo
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: 
@@ -41,7 +41,7 @@
 
 #### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Date: TBD
- * People: Guillaume, Caio, Emanuele, ...
+ * People: Guillaume, Caio, Emanuele, Gustavo, ...
 
 #### Web Predictability and Compatibility
 * Date: 
@@ -53,7 +53,7 @@
 
 #### Graphics
 * Date: 
-* People: Emanuele
+* People: Emanuele, Gustavo
 
 #### Layout (Grid, ...)
 * Date: 
@@ -61,11 +61,11 @@
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: 
-* People: Emanuele
+* People: Emanuele, Gustavo
 
 #### WebVR
 * Date: 
-* People: Rego, Emanuele
+* People: Rego, Emanuele, Gustavo
 
 #### MathML (Fonts)
 * Date: 
@@ -73,7 +73,7 @@
 
 #### Epiphany
 * Date: 
-* People: Michael, Emanuele
+* People: Michael, Emanuele, Gustavo
 
 ### Attendees
 
