@@ -20,59 +20,59 @@
 ### Breakout sessions/Workshops
 
 #### WebKit Ports (WebKitGTK+ and WPE)
-* Date: 
+* Date: Monday 2nd Oct - 11:30
 * People: Michael, Emanuele, Gustavo, Adrián
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
-* Date: 
+* Date: Tuesday 3rd Oct - 10:00
 * People: Fred, Dape, Emanuele, Gustavo
 
 #### Chromium for Yocto (and other downstreams?)
-* Date:
+* Date: Tuesday 3rd Oct - 11:00
 * People: Raphael (rakuco), Dape
 
 #### Servo
-* Date: 
+* Date: Monday 2nd Oct - 12:30
 * People: Emanuele, Gustavo
 
 #### JavaScript (V8, JSC and SpiderMonkey)
-* Date: 
+* Date: Tuesday 3rd Oct - 16:00
 * People: 
 
 #### Let's brainstorm on the future of JavaScriptCore on embedded platforms
- * Date: TBD
+ * Date: Tuesday 3rd Oct - 17:00
  * People: Guillaume, Caio, Emanuele, Gustavo, Adrián
 
 #### Web Predictability and Compatibility
-* Date: 
+* Date: Monday 2nd Oct - 16:00
 * People: Fred, Rego, Raphael
 
 #### WPT (Web Platform Tests)
-* Date:
+* Date: Monday 2nd Oct - 17:00
 * People: Rego, Raphael, Emanuele, Josh
 
 #### Graphics
-* Date: 
+* Date: Monday 2nd Oct - 18:00
 * People: Emanuele, Gustavo
 
 #### Layout (Grid, ...)
-* Date: 
+* Date: Tuesday 3rd Oct - 12:00
 * People: Rego
 
 #### Multimedia (Media Source, WebRTC, ...)
-* Date: 
+* Date: Monday 2nd Oct - 19:00
 * People: Emanuele, Gustavo
 
 #### WebVR
-* Date: 
+* Date: Wednesday 4th Oct - 16:00
 * People: Rego, Emanuele, Gustavo, Sergio
 
 #### MathML (Fonts)
-* Date: 
+* Date: Tuesday 3rd Oct - 18:00
 * People: Fred, Rego
 
 #### Epiphany
-* Date: 
+* Date: Wednesday 4th Oct - 11:00
 * People: Michael, Emanuele, Gustavo, Adrián
 
 ### Attendees
