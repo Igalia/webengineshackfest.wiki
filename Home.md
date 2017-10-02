@@ -46,16 +46,12 @@
 **Note:** We will find out some place for this other than the break room, check the wiki later or ask us Carlos or Adrián if you are interested. 
 
 #### Graphics
-* Date: Monday 2nd Oct - 18:00
+* Date: Monday 2nd Oct - 19:00
 * People: Emanuele, Gustavo
 
 #### Viz: Future of Chrome Graphics
-* Date: Monday 2nd Oct - 18:30
+* Date: Monday 2nd Oct - 19:30
 * People: Rob, Antonio, Fred
-
-#### Multimedia (Media Source, WebRTC, ...)
-* Date: Monday 2nd Oct - 19:00
-* People: Emanuele, Gustavo, Philippe, Sebastian, Josh, Philip
 
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
@@ -80,6 +76,10 @@
 #### Epiphany
 * Date: Wednesday 4th Oct - 11:00
 * People: Michael, Emanuele, Gustavo, Adrián
+
+#### Multimedia (Media Source, WebRTC, ...)
+* Date: Wednesday 4th Oct - 12:00
+* People: Emanuele, Gustavo, Philippe, Sebastian, Josh, Philip
 
 #### WebVR
 * Date: Wednesday 4th Oct - 16:00
