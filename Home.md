@@ -117,7 +117,7 @@
 | Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |   |
 | José Dapena Paz |  |  |   |
 | Josh Matthews |  |  | fish  |
-| Josh Wolfe |  |  |   |
+| Josh Wolfe |  |  | Meat |
 | Kevin Ngo |  |  |   |
 | Lorenzo Tilve |  |  |   |
 | Maksim Sisov | 2017-10-02 23:15 | 2017-10-09 06:35 |   |
