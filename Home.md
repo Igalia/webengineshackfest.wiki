@@ -94,7 +94,7 @@
 | Carlos García Campos |  |  |   |
 | Carlos López |  |  |   |
 | Charlie Turner |  |  |   |
-| Claudio Saavedra |  |  |   |
+| Claudio Saavedra |  |  |  vegan |
 | Daniel Ehrenberg |  |  |   |
 | Diego F. Goberna |  |  |   |
 | Diego Marcos |  |  |   |
