@@ -116,7 +116,7 @@
 | Henrique Ferreiro |  |  |   |
 | Jacobo Aragunde |  |  |   |
 | Jani Hautakangas |  |  |   |
-| Javier Fernández |  |  |   |
+| Javier Fernández |  |  | fish  |
 | Joanmarie Diggs |  |  |   |
 | Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |   |
 | José Dapena Paz |  |  |   |
