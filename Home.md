@@ -33,7 +33,7 @@
 
 #### WPT (Web Platform Tests)
 * Date: Monday 2nd Oct - 17:00
-* People: Rego, Raphael, Emanuele, Josh
+* People: Rego, Raphael, Emanuele, Josh, Fred
 
 #### Graphics
 * Date: Monday 2nd Oct - 18:00
