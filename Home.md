@@ -21,7 +21,7 @@
 
 #### WebKit Ports (WebKitGTK+ and WPE)
 * Date: 
-* People: Michael, Emanuele, Gustavo
+* People: Michael, Emanuele, Gustavo, Adrián
 
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: 
@@ -41,7 +41,7 @@
 
 #### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Date: TBD
- * People: Guillaume, Caio, Emanuele, Gustavo, ...
+ * People: Guillaume, Caio, Emanuele, Gustavo, Adrián
 
 #### Web Predictability and Compatibility
 * Date: 
@@ -73,7 +73,7 @@
 
 #### Epiphany
 * Date: 
-* People: Michael, Emanuele, Gustavo
+* People: Michael, Emanuele, Gustavo, Adrián
 
 ### Attendees
 
@@ -83,7 +83,7 @@
 | Name | Arrival | Departure Date | Fish/Meat/Vegan |
 |------|---------|----------------|-----------------|
 | Adenilson Cavalcanti | 2017-09-30 12:55PM | 2017-10-04 10:00AM |   |
-| Adrián Pérez de Castro | 2017-10-01 18:50 | - |   |
+| Adrián Pérez de Castro | 2017-10-01 23:10 | - | Meat |
 | Alejandro G. Castro |  |  |   |
 | Alexandre Gouaillard | 2017-10-01 19:55 | 2017-10-05 12:15 |   |
 | Alicia Boya |  |  |   |
