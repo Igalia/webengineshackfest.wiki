@@ -57,7 +57,7 @@
 
 #### Layout (Grid, ...)
 * Date: Tuesday 3rd Oct - 12:00
-* People: Rego, Fred
+* People: Rego, Fred, Javi (lajava)
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: Tuesday 3rd Oct - 16:00
@@ -69,7 +69,7 @@
 
 #### MathML (Fonts)
 * Date: Tuesday 3rd Oct - 18:00
-* People: Fred, Rego
+* People: Fred, Rego, Javi (lajava)
 
 #### Epiphany
 * Date: Wednesday 4th Oct - 11:00
@@ -77,7 +77,7 @@
 
 #### WebVR
 * Date: Wednesday 4th Oct - 16:00
-* People: Rego, Emanuele, Gustavo, Sergio, Fred
+* People: Rego, Emanuele, Gustavo, Sergio, Fred, Javi (lajava)
 
 ### Attendees
 
