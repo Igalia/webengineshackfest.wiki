@@ -41,7 +41,7 @@
 
 #### Viz: Future of Chrome Graphics
 * Date: Monday 2nd Oct - 18:30
-* People: Rob, Antonio
+* People: Rob, Antonio, Fred
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: Monday 2nd Oct - 19:00
