@@ -110,7 +110,7 @@
 | Diego Marcos |  |  |   |
 | Don Olmstead |  |  |   |
 | Emanuele Aina | 2017-10-01 ~~17:00~~ delayed to 20:15 (IB 522)  | 2017-10-05 13:35 |   |
-| Emilio Cobos |  |  |   |
+| Emilio Cobos |  |  | fish |
 | Enrique Ocaña González |  |  |   |
 | Fernando Serrano |  |  |   |
 | Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 | meat  |
