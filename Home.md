@@ -39,7 +39,7 @@
 * Date: 
 * People: 
 
-#### Future of JavaScriptCore on embedded platforms
+#### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Date: TBD
  * People: Guillaume, Caio, ...
 
