@@ -77,71 +77,71 @@
 
 ### Attendees
 
-| Name | Arrival | Departure Date |
-|------|---------|----------------|
-| Adenilson Cavalcanti | 2017-09-30 12:55PM | 2017-10-04 10:00AM |
-| Adrián Pérez de Castro | 2017-10-01 18:50 | - |
-| Alejandro G. Castro |  |  |
-| Alexandre Gouaillard | 2017-10-01 19:55 | 2017-10-05 12:15 |
-| Alicia Boya |  |  |
-| Antonio Gomes |  |  |
-| Behdad Esfahbod |  |  |
-| Caio Lima |  |  |
-| Caitlin Potter |  |  |
-| Carlos García Campos |  |  |
-| Carlos López |  |  |
-| Charlie Turner |  |  |
-| Claudio Saavedra |  |  |
-| Daniel Ehrenberg |  |  |
-| Diego F. Goberna |  |  |
-| Diego Marcos |  |  |
-| Don Olmstead |  |  |
-| Emanuele Aina | 2017-10-01 ~~17:00~~ delayed to 20:15 (IB 522)  | 2017-10-05 13:35 |
-| Emilio Cobos |  |  |
-| Enrique Ocaña González |  |  |
-| Fernando Serrano |  |  |
-| Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |
-| Gabriel Ivașcu | 2017-10-01 15:30 | 2017-10-05 06:50 |
-| Guillaume Emont | 2017-10-02 12:55 (IB 512) | 2017-10-09 9:25 (IB 519) |
-| Gustavo Noronha | 2017-10-01 23:23 (IB 516) | 2017-10-05 11:10 (TAP 1085) |
-| Gwangyeung Moon |  |  |
-| Gyuyoung Kim |  |  |
-| Henrique Ferreiro |  |  |
-| Jacobo Aragunde |  |  |
-| Jani Hautakangas |  |  |
-| Javier Fernández |  |  |
-| Joanmarie Diggs |  |  |
-| Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |
-| José Dapena Paz |  |  |
-| Josh Matthews |  |  |
-| Josh Wolfe |  |  |
-| Kevin Ngo |  |  |
-| Lorenzo Tilve |  |  |
-| Maksim Sisov | 2017-10-02 23:15 | 2017-10-09 06:35 |
-| Manuel Rego |  |  |
-| Mario Sánchez Prada | 2017-10-01 23:35 | 2017-10-04 18:20 |
-| Martin Robinson |  |  |
-| Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 |
-| Michael Unisaer |  |  |
-| Miguel Gómez |  |  |
-| Ms2ger |  |  |
-| Olivier Blin |  |  |
-| Philip Jägenstedt |  |  |
-| Philippe Normand | 2017-10-01 17:00 | 2017-10-09 |
-| Raphael Kubo da Costa | 2017-10-01 17:00 | 2017-10-04 17:40 |
-| Robert Kroeger |  |  |
-| Robin Templeton |  |  |
-| Salvador de la Puente |  |  |
-| Santosh Mahto |  |  |
-| Sebastian Dröge |  |  |
-| Sergio Villar |  |  |
-| Tomas Popela | 2017-09-29 20:15 | 2017-10-05 13:35 |
-| Tomeu Vizoso |  |  |
-| Xabier Rodríguez Calvar |  |  |
-| Xan López |  |  |
-| Youenn Fablet | 2017-10-01 23:00 | 2017-10-05 06:30 |
-| Yusuke Suzuki |  |  |
-| Žan Doberšek | 2017-10-01 20:15 |  |
+| Name | Arrival | Departure Date | Fish/Meat/Vegan |
+|------|---------|----------------|-----------------|
+| Adenilson Cavalcanti | 2017-09-30 12:55PM | 2017-10-04 10:00AM |   |
+| Adrián Pérez de Castro | 2017-10-01 18:50 | - |   |
+| Alejandro G. Castro |  |  |   |
+| Alexandre Gouaillard | 2017-10-01 19:55 | 2017-10-05 12:15 |   |
+| Alicia Boya |  |  |   |
+| Antonio Gomes |  |  |   |
+| Behdad Esfahbod |  |  |   |
+| Caio Lima |  |  |   |
+| Caitlin Potter |  |  |   |
+| Carlos García Campos |  |  |   |
+| Carlos López |  |  |   |
+| Charlie Turner |  |  |   |
+| Claudio Saavedra |  |  |   |
+| Daniel Ehrenberg |  |  |   |
+| Diego F. Goberna |  |  |   |
+| Diego Marcos |  |  |   |
+| Don Olmstead |  |  |   |
+| Emanuele Aina | 2017-10-01 ~~17:00~~ delayed to 20:15 (IB 522)  | 2017-10-05 13:35 |   |
+| Emilio Cobos |  |  |   |
+| Enrique Ocaña González |  |  |   |
+| Fernando Serrano |  |  |   |
+| Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |   |
+| Gabriel Ivașcu | 2017-10-01 15:30 | 2017-10-05 06:50 |   |
+| Guillaume Emont | 2017-10-02 12:55 (IB 512) | 2017-10-09 9:25 (IB 519) |   |
+| Gustavo Noronha | 2017-10-01 23:23 (IB 516) | 2017-10-05 11:10 (TAP 1085) |   |
+| Gwangyeung Moon |  |  |   |
+| Gyuyoung Kim |  |  |   |
+| Henrique Ferreiro |  |  |   |
+| Jacobo Aragunde |  |  |   |
+| Jani Hautakangas |  |  |   |
+| Javier Fernández |  |  |   |
+| Joanmarie Diggs |  |  |   |
+| Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |   |
+| José Dapena Paz |  |  |   |
+| Josh Matthews |  |  |   |
+| Josh Wolfe |  |  |   |
+| Kevin Ngo |  |  |   |
+| Lorenzo Tilve |  |  |   |
+| Maksim Sisov | 2017-10-02 23:15 | 2017-10-09 06:35 |   |
+| Manuel Rego |  |  |   |
+| Mario Sánchez Prada | 2017-10-01 23:35 | 2017-10-04 18:20 |   |
+| Martin Robinson |  |  |   |
+| Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 |   |
+| Michael Unisaer |  |  |   |
+| Miguel Gómez |  |  |   |
+| Ms2ger |  |  |   |
+| Olivier Blin |  |  |   |
+| Philip Jägenstedt |  |  |   |
+| Philippe Normand | 2017-10-01 17:00 | 2017-10-09 |   |
+| Raphael Kubo da Costa | 2017-10-01 17:00 | 2017-10-04 17:40 |   |
+| Robert Kroeger |  |  |   |
+| Robin Templeton |  |  |   |
+| Salvador de la Puente |  |  |   |
+| Santosh Mahto |  |  |   |
+| Sebastian Dröge |  |  |   |
+| Sergio Villar |  |  |   |
+| Tomas Popela | 2017-09-29 20:15 | 2017-10-05 13:35 |   |
+| Tomeu Vizoso |  |  |   |
+| Xabier Rodríguez Calvar |  |  |   |
+| Xan López |  |  |   |
+| Youenn Fablet | 2017-10-01 23:00 | 2017-10-05 06:30 |   |
+| Yusuke Suzuki |  |  |   |
+| Žan Doberšek | 2017-10-01 20:15 |  |   |
 
 ## IRC channel
 
