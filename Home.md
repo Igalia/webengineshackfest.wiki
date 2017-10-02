@@ -124,7 +124,7 @@
 | Manuel Rego |  |  |   |
 | Mario Sánchez Prada | 2017-10-01 23:35 | 2017-10-04 18:20 |   |
 | Martin Robinson |  |  |  Vegan  |
-| Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 |   |
+| Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 | vegan |
 | Michael Unisaer |  |  |   |
 | Miguel Gómez |  |  |   |
 | Ms2ger |  |  |   |
