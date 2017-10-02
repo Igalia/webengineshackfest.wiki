@@ -10,7 +10,7 @@
 
 |              | Mon 2nd | Tue 3rd | Wed 4th|
 |--------------|---------|---------|--------|
-10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"Improving interop with web-platform-tests"** <br> by _Philip Jägenstedt_ | **"Chromium's way to Wayland"** <br> by _Antonio Gomes_ & _Maksim Sisov_ | **"WebRTC in WebKit"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_
+10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"[Improving interop with web-platform-tests](https://bit.ly/hackfest-wpt)"** <br> by _Philip Jägenstedt_ | **"Chromium's way to Wayland"** <br> by _Antonio Gomes_ & _Maksim Sisov_ | **"WebRTC in WebKit"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
 15:00 - 15:30 | **"Optimizing zlib for ARM"** <br> by _Adenilson Cavalcanti_ | **"BigInt: integers as big as you want in JavaScript"** <br> by _Daniel Ehrenberg_ | **"Challenges of the VR Web"** <br> by _Salvador de la Puente_
@@ -33,11 +33,11 @@
 
 #### Web Predictability and Compatibility
 * Date: Monday 2nd Oct - 16:00
-* People: Fred, Rego, Raphael, Josh
+* People: Fred, Rego, Raphael, Josh, Philip
 
 #### WPT (Web Platform Tests)
 * Date: Monday 2nd Oct - 17:00
-* People: Rego, Raphael, Emanuele, Josh, Fred
+* People: Rego, Raphael, Emanuele, Josh, Fred, Philip
 
 #### Graphics
 * Date: Monday 2nd Oct - 18:00
@@ -49,7 +49,7 @@
 
 #### Multimedia (Media Source, WebRTC, ...)
 * Date: Monday 2nd Oct - 19:00
-* People: Emanuele, Gustavo, Philippe, Sebastian, Josh
+* People: Emanuele, Gustavo, Philippe, Sebastian, Josh, Philip
 
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
@@ -57,7 +57,7 @@
 
 #### Layout (Grid, ...)
 * Date: Tuesday 3rd Oct - 12:00
-* People: Rego, Fred, Javi (lajava)
+* People: Rego, Fred, Javi (lajava), Philip
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: Tuesday 3rd Oct - 16:00
@@ -133,7 +133,7 @@
 | Miguel Gómez |  |  |   |
 | Ms2ger |  |  |   |
 | Olivier Blin | 2017-10-02 23:15 | 2017-10-05 06:35 | meat  |
-| Philip Jägenstedt |  |  |   |
+| Philip Jägenstedt |  |  | vegan |
 | Philippe Normand | 2017-10-01 17:00 | 2017-10-09 | vegan  |
 | Raphael Kubo da Costa | 2017-10-01 17:00 | 2017-10-04 17:40 | fish |
 | Robert Kroeger | 2017-10-01 | 2017-10-5 11:30 | fish |
