@@ -27,6 +27,18 @@
 * Date: Monday 2nd Oct - 12:30
 * People: Emanuele, Gustavo
 
+#### Web Predictability and Compatibility
+* Date: Monday 2nd Oct - 16:00
+* People: Fred, Rego, Raphael
+
+#### WPT (Web Platform Tests)
+* Date: Monday 2nd Oct - 17:00
+* People: Rego, Raphael, Emanuele, Josh
+
+#### Graphics
+* Date: Monday 2nd Oct - 18:00
+* People: Emanuele, Gustavo
+
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: Tuesday 3rd Oct - 10:00
 * People: Fred, Dape, Emanuele, Gustavo
@@ -42,18 +54,6 @@
 #### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Date: Tuesday 3rd Oct - 17:00
  * People: Guillaume, Caio, Emanuele, Gustavo, Adrián
-
-#### Web Predictability and Compatibility
-* Date: Monday 2nd Oct - 16:00
-* People: Fred, Rego, Raphael
-
-#### WPT (Web Platform Tests)
-* Date: Monday 2nd Oct - 17:00
-* People: Rego, Raphael, Emanuele, Josh
-
-#### Graphics
-* Date: Monday 2nd Oct - 18:00
-* People: Emanuele, Gustavo
 
 #### Layout (Grid, ...)
 * Date: Tuesday 3rd Oct - 12:00
