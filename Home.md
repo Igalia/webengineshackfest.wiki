@@ -27,6 +27,10 @@
 * Date: Monday 2nd Oct - 12:30
 * People: Emanuele, Gustavo, Josh, Philippe, Sebastian
 
+#### Chromium/Wayland implementation walk-through
+* Date: Monday 2nd Oct - 12:30
+* People: Antonio, Robert, Fred, Dape, Emanuele, Gustavo, Santosh, Jani
+
 #### Web Predictability and Compatibility
 * Date: Monday 2nd Oct - 16:00
 * People: Fred, Rego, Raphael, Josh
@@ -47,13 +51,9 @@
 * Date: Monday 2nd Oct - 19:00
 * People: Emanuele, Gustavo, Philippe, Sebastian, Josh
 
-#### Chromium/Wayland implementation walk-through
-* Date: Monday 2nd Oct - 12:15
-* People: Fred, Dape, Emanuele, Gustavo, Santosh
-
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
-* People: Raphael (rakuco), Dape
+* People: Raphael (rakuco), Dape, Antonio
 
 #### Layout (Grid, ...)
 * Date: Tuesday 3rd Oct - 12:00
