@@ -41,7 +41,7 @@
 
 #### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Date: TBD
- * People: Guillaume, Caio, ...
+ * People: Guillaume, Caio, Emanuele, ...
 
 #### Web Predictability and Compatibility
 * Date: 
