@@ -57,7 +57,7 @@
 
 #### Layout (Grid, ...)
 * Date: Tuesday 3rd Oct - 12:00
-* People: Rego
+* People: Rego, Fred
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: Tuesday 3rd Oct - 16:00
@@ -77,7 +77,7 @@
 
 #### WebVR
 * Date: Wednesday 4th Oct - 16:00
-* People: Rego, Emanuele, Gustavo, Sergio
+* People: Rego, Emanuele, Gustavo, Sergio, Fred
 
 ### Attendees
 
