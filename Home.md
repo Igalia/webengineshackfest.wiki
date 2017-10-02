@@ -39,6 +39,10 @@
 * Date: 
 * People: 
 
+#### Future of JavaScriptCore on embedded platforms
+ * Date: TBD
+ * People: Guillaume, Caio, ...
+
 #### Web Predictability and Compatibility
 * Date: 
 * People: Fred, Rego, Raphael
