@@ -77,6 +77,9 @@
 
 ### Attendees
 
+* Fish: Hake with cuttlefish cooked in its own ink
+* Meat: Galician grilled rib steak
+
 | Name | Arrival | Departure Date | Fish/Meat/Vegan |
 |------|---------|----------------|-----------------|
 | Adenilson Cavalcanti | 2017-09-30 12:55PM | 2017-10-04 10:00AM |   |
