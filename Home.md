@@ -136,7 +136,7 @@
 | Robin Templeton |  |  |   |
 | Salvador de la Puente |  |  |   |
 | Santosh Mahto |  |  |   |
-| Sebastian Dröge |  |  |   |
+| Sebastian Dröge |  |  | vegan  |
 | Sergio Villar |  |  |   |
 | Tomas Popela | 2017-09-29 20:15 | 2017-10-05 13:35 | meat |
 | Tomeu Vizoso |  |  |   |
