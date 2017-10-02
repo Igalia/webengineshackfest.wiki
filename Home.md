@@ -59,7 +59,7 @@
 
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
-* People: Raphael (rakuco), Dape, Antonio
+* People: Raphael (rakuco), Dape, Antonio, Jacobo
 
 #### Layout (Grid, ...)
 * Date: Tuesday 3rd Oct - 12:00
