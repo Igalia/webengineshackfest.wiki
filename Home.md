@@ -123,7 +123,7 @@
 | Maksim Sisov | 2017-10-02 23:15 | 2017-10-09 06:35 |   |
 | Manuel Rego |  |  |   |
 | Mario Sánchez Prada | 2017-10-01 23:35 | 2017-10-04 18:20 |   |
-| Martin Robinson |  |  |   |
+| Martin Robinson |  |  |  Vegan  |
 | Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 |   |
 | Michael Unisaer |  |  |   |
 | Miguel Gómez |  |  |   |
@@ -136,7 +136,7 @@
 | Robin Templeton |  |  |   |
 | Salvador de la Puente |  |  |   |
 | Santosh Mahto |  |  |   |
-| Sebastian Dröge |  |  | vegan  |
+| Sebastian Dröge |  |  |   |
 | Sergio Villar |  |  |   |
 | Tomas Popela | 2017-09-29 20:15 | 2017-10-05 13:35 | meat |
 | Tomeu Vizoso |  |  |   |
