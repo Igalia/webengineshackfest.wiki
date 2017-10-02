@@ -91,7 +91,7 @@
 | Behdad Esfahbod |  |  |   |
 | Caio Lima |  |  |   |
 | Caitlin Potter |  |  |   |
-| Carlos García Campos |  |  |   |
+| Carlos García Campos |  |  | meat |
 | Carlos López |  |  |   |
 | Charlie Turner |  |  |   |
 | Claudio Saavedra |  |  |  vegan |
