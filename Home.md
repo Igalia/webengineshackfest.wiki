@@ -103,7 +103,7 @@
 | Emilio Cobos |  |  |   |
 | Enrique Ocaña González |  |  |   |
 | Fernando Serrano |  |  |   |
-| Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 |   |
+| Frédéric Wang |  2017-10-01 17:00 | 2017-10-09 17:40 | meat  |
 | Gabriel Ivașcu | 2017-10-01 15:30 | 2017-10-05 06:50 |   |
 | Guillaume Emont | 2017-10-02 12:55 (IB 512) | 2017-10-09 9:25 (IB 519) |   |
 | Gustavo Noronha | 2017-10-01 23:23 (IB 516) | 2017-10-05 11:10 (TAP 1085) |   |
@@ -142,7 +142,7 @@
 | Tomeu Vizoso |  |  |   |
 | Xabier Rodríguez Calvar |  |  |   |
 | Xan López |  |  |   |
-| Youenn Fablet | 2017-10-01 23:00 | 2017-10-05 06:30 | fish  |
+| Youenn Fablet | 2017-10-01 23:00 | 2017-10-05 06:30 |   |
 | Yusuke Suzuki |  |  |   |
 | Žan Doberšek | 2017-10-01 20:15 |  |   |
 
