@@ -36,8 +36,8 @@
 * People: Fred, Rego, Raphael, Josh, Philip
 
 #### WPT (Web Platform Tests)
-* Date: Monday 2nd Oct - 17:00
-* People: Rego, Raphael, Emanuele, Josh, Fred, Philip
+* Date: Monday 2nd Oct - 17:00, 
+* People: Rego, Raphael, Emanuele, Josh, Fred, Philip, Javi (lajava)
 
 #### JavaScriptCore GLib bindings
 * Date: Monday 2nd Oct - 17:00
