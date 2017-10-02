@@ -98,7 +98,7 @@
 | Alexandre Gouaillard | 2017-10-01 19:55 | 2017-10-05 12:15 |   |
 | Alicia Boya |  |  |   |
 | Antonio Gomes |  |  |   |
-| Behdad Esfahbod |  |  |   |
+| Behdad Esfahbod | 2017-10-01 | 2017-10-04 afternoon | meat |
 | Caio Lima |  |  |   |
 | Caitlin Potter |  |  |   |
 | Carlos García Campos |  |  | meat |
