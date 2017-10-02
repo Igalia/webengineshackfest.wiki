@@ -124,7 +124,7 @@
 | Jani Hautakangas |  |  |   |
 | Javier Fernández |  |  | fish  |
 | Joanmarie Diggs |  |  |   |
-| Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |   |
+| Jonathan Kew | 2017-10-01 23:35 | 2017-10-05 18:20 |  Meat |
 | José Dapena Paz |  |  |   |
 | Josh Matthews |  |  | fish  |
 | Josh Wolfe |  |  | Meat |
