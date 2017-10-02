@@ -57,7 +57,7 @@
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: Tuesday 3rd Oct - 16:00
-* People: 
+* People: jwolfe
 
 #### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Date: Tuesday 3rd Oct - 17:00
