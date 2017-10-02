@@ -51,7 +51,7 @@
 
 #### Viz: Future of Chrome Graphics
 * Date: Monday 2nd Oct - 19:30
-* People: Rob, Antonio, Fred
+* People: Rob, Antonio, Fred, Jacobo
 
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
