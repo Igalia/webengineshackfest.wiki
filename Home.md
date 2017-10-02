@@ -25,7 +25,7 @@
 
 #### Servo
 * Date: Monday 2nd Oct - 12:30
-* People: Emanuele, Gustavo
+* People: Emanuele, Gustavo, Josh
 
 #### Web Predictability and Compatibility
 * Date: Monday 2nd Oct - 16:00
