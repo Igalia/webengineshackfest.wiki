@@ -49,7 +49,7 @@
 
 #### WPT (Web Platform Tests)
 * Date:
-* People: Rego, Raphael, Emanuele
+* People: Rego, Raphael, Emanuele, Josh
 
 #### Graphics
 * Date: 
