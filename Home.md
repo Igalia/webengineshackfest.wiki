@@ -39,6 +39,10 @@
 * Date: Monday 2nd Oct - 18:00
 * People: Emanuele, Gustavo
 
+#### Multimedia (Media Source, WebRTC, ...)
+* Date: Monday 2nd Oct - 19:00
+* People: Emanuele, Gustavo
+
 #### Chromium (Servicification and Mus/Ozone/Wayland)
 * Date: Tuesday 3rd Oct - 10:00
 * People: Fred, Dape, Emanuele, Gustavo
@@ -46,6 +50,10 @@
 #### Chromium for Yocto (and other downstreams?)
 * Date: Tuesday 3rd Oct - 11:00
 * People: Raphael (rakuco), Dape
+
+#### Layout (Grid, ...)
+* Date: Tuesday 3rd Oct - 12:00
+* People: Rego
 
 #### JavaScript (V8, JSC and SpiderMonkey)
 * Date: Tuesday 3rd Oct - 16:00
@@ -55,18 +63,6 @@
  * Date: Tuesday 3rd Oct - 17:00
  * People: Guillaume, Caio, Emanuele, Gustavo, Adrián
 
-#### Layout (Grid, ...)
-* Date: Tuesday 3rd Oct - 12:00
-* People: Rego
-
-#### Multimedia (Media Source, WebRTC, ...)
-* Date: Monday 2nd Oct - 19:00
-* People: Emanuele, Gustavo
-
-#### WebVR
-* Date: Wednesday 4th Oct - 16:00
-* People: Rego, Emanuele, Gustavo, Sergio
-
 #### MathML (Fonts)
 * Date: Tuesday 3rd Oct - 18:00
 * People: Fred, Rego
@@ -74,6 +70,10 @@
 #### Epiphany
 * Date: Wednesday 4th Oct - 11:00
 * People: Michael, Emanuele, Gustavo, Adrián
+
+#### WebVR
+* Date: Wednesday 4th Oct - 16:00
+* People: Rego, Emanuele, Gustavo, Sergio
 
 ### Attendees
 
