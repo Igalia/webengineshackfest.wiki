@@ -137,7 +137,7 @@
 | Michael Catanzaro | 2017-10-01 11:25 | 2017-10-09 06:50 | vegan |
 | Michael Unisaer |  |  |   |
 | Miguel Gómez |  |  |   |
-| Ms2ger |  |  |   |
+| Ms2ger |  |  | meat  |
 | Olivier Blin | 2017-10-02 23:15 | 2017-10-05 06:35 | meat  |
 | Philip Jägenstedt |  |  | vegan |
 | Philippe Normand | 2017-10-01 17:00 | 2017-10-09 | vegan  |
