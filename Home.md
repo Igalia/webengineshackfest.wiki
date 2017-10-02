@@ -130,7 +130,7 @@
 | Ms2ger |  |  |   |
 | Olivier Blin | 2017-10-02 23:15 | 2017-10-05 06:35 | meat  |
 | Philip Jägenstedt |  |  |   |
-| Philippe Normand | 2017-10-01 17:00 | 2017-10-09 |   |
+| Philippe Normand | 2017-10-01 17:00 | 2017-10-09 | vegan  |
 | Raphael Kubo da Costa | 2017-10-01 17:00 | 2017-10-04 17:40 |   |
 | Robert Kroeger |  |  |   |
 | Robin Templeton |  |  |   |
