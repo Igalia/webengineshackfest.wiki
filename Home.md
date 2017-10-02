@@ -39,6 +39,12 @@
 * Date: Monday 2nd Oct - 17:00
 * People: Rego, Raphael, Emanuele, Josh, Fred, Philip
 
+#### JavaScriptCore GLib bindings
+* Date: Monday 2nd Oct - 17:00
+* People: Yusuke, Carlos, Caio, Adrián
+
+**Note:** We will find out some place for this other than the break room, check the wiki later or ask us Carlos or Adrián if you are interested. 
+
 #### Graphics
 * Date: Monday 2nd Oct - 18:00
 * People: Emanuele, Gustavo
