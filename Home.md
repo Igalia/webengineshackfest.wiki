@@ -43,8 +43,8 @@
 * Date: Monday 2nd Oct - 19:00
 * People: Emanuele, Gustavo, Philippe, Sebastian, Josh
 
-#### Chromium (Servicification and Mus/Ozone/Wayland)
-* Date: Tuesday 3rd Oct - 10:00
+#### Chromium/Wayland implementation walk-through
+* Date: Monday 2nd Oct - 12:15
 * People: Fred, Dape, Emanuele, Gustavo
 
 #### Chromium for Yocto (and other downstreams?)
