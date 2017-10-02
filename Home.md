@@ -65,7 +65,7 @@
 
 #### WebVR
 * Date: 
-* People: Rego, Emanuele, Gustavo
+* People: Rego, Emanuele, Gustavo, Sergio
 
 #### MathML (Fonts)
 * Date: 
