@@ -41,7 +41,7 @@
 
 #### JavaScriptCore GLib bindings
 * Date: Monday 2nd Oct - 17:00
-* People: Yusuke, Carlos, Caio, Adrián
+* People: Yusuke, Carlos, Caio, Adrián, Gustavo
 
 **Note:** We will find out some place for this other than the break room, check the wiki later or ask us Carlos or Adrián if you are interested. 
 
