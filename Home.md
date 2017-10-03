@@ -10,7 +10,7 @@
 
 |              | Mon 2nd | Tue 3rd | Wed 4th|
 |--------------|---------|---------|--------|
-10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"[Improving interop with web-platform-tests](https://bit.ly/hackfest-wpt)"** <br> by _Philip Jägenstedt_ | **"Chromium's way to Wayland"** <br> by _Antonio Gomes_ & _Maksim Sisov_ | **"WebRTC in WebKit"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_
+10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"[Improving interop with web-platform-tests](https://bit.ly/hackfest-wpt)"** <br> by _Philip Jägenstedt_ | **"[Chromium's way to Wayland](https://docs.google.com/presentation/d/1A04yNTY686m8IojSUcyhyHxEUY2sBZBg3pJBrYJwq3Q/)"** <br> by _Antonio Gomes_ & _Maksim Sisov_ | **"WebRTC in WebKit"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
 15:00 - 15:30 | **"[Optimizing zlib for ARM](https://goo.gl/Grsf9B)"** <br> by _Adenilson Cavalcanti_ | **"[BigInt: integers as big as you want in JavaScript](https://docs.google.com/presentation/d/1axSegfHfND4vuQTFG4W_NNDn6bR5-_IW-GmgImQuxpg/edit#slide=id.p)"** <br> by _Daniel Ehrenberg_ | **"Challenges of the VR Web"** <br> by _Salvador de la Puente_
