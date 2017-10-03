@@ -76,6 +76,7 @@
 ##### MathML (Fonts)
 * Time: 18:00
 * People: Fred, Rego, Javi (lajava)
+* Proposed agenda: Review of last year's topics & work (Importing new WebKit code to Chromium, OpenType MATH support in HarfBuzz), LayoutNG and related work (discussions with Google, Chromium's prototype), Variable fonts (new axes for vertical/horizontal stretchy operators?), Gecko's refactoring (switch to Stylo, lazy attribute/data parsing?), remove compile time flag for WebKit? ....
 
 #### Wednesday 4th Oct
 
