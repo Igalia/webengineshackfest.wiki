@@ -19,70 +19,76 @@
 
 ### Breakout sessions/Workshops
 
-#### WebKit Ports (WebKitGTK+ and WPE)
-* Date: Monday 2nd Oct - 11:30
+#### Monday 2nd Oct
+
+##### WebKit Ports (WebKitGTK+ and WPE)
+* Time: 11:30
 * People: Michael, Emanuele, Gustavo, Adrián
 
-#### Servo
-* Date: Monday 2nd Oct - 12:30
+##### Servo
+* Time: 12:30
 * People: Emanuele, Gustavo, Josh, Philippe, Sebastian
 
-#### Chromium/Wayland implementation walk-through
-* Date: Monday 2nd Oct - 12:30
+##### Chromium/Wayland implementation walk-through
+* Time: 12:30
 * People: Antonio, Robert, Fred, Dape, Emanuele, Gustavo, Santosh, Jani
 
-#### Web Predictability and Compatibility
-* Date: Monday 2nd Oct - 16:00
+##### Web Predictability and Compatibility
+* Time: 16:00
 * People: Fred, Rego, Raphael, Josh, Philip
 
-#### WPT (Web Platform Tests)
-* Date: Monday 2nd Oct - 17:00, 
+##### WPT (Web Platform Tests)
+* Time: 17:00 
 * People: Rego, Raphael, Emanuele, Josh, Fred, Philip, Javi (lajava)
 
-#### JavaScriptCore GLib bindings
-* Date: Monday 2nd Oct - 17:00
+##### JavaScriptCore GLib bindings
+* Time: 17:00
 * People: Yusuke, Carlos, Caio, Adrián, Gustavo
 
 **Note:** We will find out some place for this other than the break room, check the wiki later or ask us Carlos or Adrián if you are interested. 
 
-#### Graphics
-* Date: Monday 2nd Oct - 19:00
+##### Graphics
+* Time: 19:00
 * People: Emanuele, Gustavo
 
-#### Viz: Future of Chrome Graphics
-* Date: Monday 2nd Oct - 19:30
+##### Viz: Future of Chrome Graphics
+* Time: 19:30
 * People: Rob, Antonio, Fred, Jacobo
 
-#### Chromium for Yocto (and other downstreams?)
-* Date: Tuesday 3rd Oct - 11:00
+#### Tuesday 3rd Oct
+
+##### Chromium for Yocto (and other downstreams?)
+* Time: 11:00
 * People: Raphael (rakuco), Dape, Antonio, Jacobo
 
-#### Layout (Grid, ...)
-* Date: Tuesday 3rd Oct - 12:00
+##### Layout (Grid, ...)
+* Time: 12:00
 * People: Rego, Fred, Javi (lajava), Philip
 
-#### JavaScript (V8, JSC and SpiderMonkey)
-* Date: Tuesday 3rd Oct - 16:00
+##### JavaScript (V8, JSC and SpiderMonkey)
+* Time: 16:00
 * People: jwolfe, Fred
 
-#### Let's brainstorm on the future of JavaScriptCore on embedded platforms
- * Date: Tuesday 3rd Oct - 17:00
+##### Let's brainstorm on the future of JavaScriptCore on embedded platforms
+ * Time: 17:00
  * People: Guillaume, Caio, Emanuele, Gustavo, Adrián
 
-#### MathML (Fonts)
-* Date: Tuesday 3rd Oct - 18:00
+##### MathML (Fonts)
+* Time: 18:00
 * People: Fred, Rego, Javi (lajava)
 
-#### Epiphany
-* Date: Wednesday 4th Oct - 11:00
+#### Wednesday 4th Oct
+
+##### Epiphany
+* Time: 11:00
 * People: Michael, Emanuele, Gustavo, Adrián
 
-#### Multimedia (Media Source, WebRTC, ...)
-* Date: Wednesday 4th Oct - 12:00
+##### Multimedia (Media Source, WebRTC, ...)
+* Time: 12:00
 * People: Emanuele, Gustavo, Philippe, Sebastian, Josh, Philip
 
-#### WebVR
-* Date: Wednesday 4th Oct - 16:00
+##### WebVR
+* Time: 16:00
 * People: Rego, Emanuele, Gustavo, Sergio, Fred, Javi (lajava)
 
 ### Attendees
