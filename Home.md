@@ -47,10 +47,6 @@
 
 **Note:** We will find out some place for this other than the break room, check the wiki later or ask us Carlos or Adrián if you are interested. 
 
-##### Graphics
-* Time: 19:00
-* People: Emanuele, Gustavo
-
 ##### Viz: Future of Chrome Graphics
 * Time: 19:30
 * People: Rob, Antonio, Fred, Jacobo
@@ -64,6 +60,10 @@
 ##### Layout (Grid, ...)
 * Time: 12:00
 * People: Rego, Fred, Javi (lajava), Philip
+
+##### Graphics
+* Time: 15:00
+* People: Emanuele, Gustavo
 
 ##### JavaScript (V8, JSC and SpiderMonkey)
 * Time: 16:00
