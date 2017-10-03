@@ -67,7 +67,7 @@
 
 ##### JavaScript (V8, JSC and SpiderMonkey)
 * Time: 16:00
-* People: jwolfe, Fred, Guillaume
+* People: jwolfe, Fred, Guillaume, Caio
 
 ##### Let's brainstorm on the future of JavaScriptCore on embedded platforms
  * Time: 17:00
