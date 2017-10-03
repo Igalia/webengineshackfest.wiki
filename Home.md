@@ -112,7 +112,7 @@
 | Carlos López |  |  |   |
 | Charlie Turner |  |  |   |
 | Claudio Saavedra |  |  |  vegan |
-| Daniel Ehrenberg |  |  |   |
+| Daniel Ehrenberg |  |  |  fish |
 | Diego F. Goberna |  |  |   |
 | Diego Marcos |  |  |   |
 | Don Olmstead |  |  |   |
