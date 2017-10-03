@@ -82,7 +82,7 @@
 
 ##### Epiphany
 * Time: 11:00
-* People: Michael, Emanuele, Gustavo, Adrián
+* People: Michael, Emanuele, Gustavo, Adrián, Gabriel
 
 ##### Multimedia (Media Source, WebRTC, ...)
 * Time: 12:00
