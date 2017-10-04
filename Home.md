@@ -61,10 +61,6 @@
 * Time: 12:00
 * People: Rego, Fred, Javi (lajava), Philip
 
-##### Graphics
-* Time: 15:00
-* People: Emanuele, Gustavo
-
 ##### JavaScript (V8, JSC and SpiderMonkey)
 * Time: 16:00
 * People: jwolfe, Fred, Guillaume, Caio
@@ -91,6 +87,11 @@
 ##### WebVR
 * Time: 16:00
 * People: Rego, Emanuele, Gustavo, Sergio, Fred, Javi (lajava)
+
+##### Graphics
+* Time: 17:00
+* People: Emanuele, Gustavo, Žan, Adrián
+
 
 ### Attendees
 
