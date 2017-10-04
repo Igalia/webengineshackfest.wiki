@@ -152,7 +152,7 @@
 | Robert Kroeger | 2017-10-01 | 2017-10-5 11:30 | fish |
 | Robin Templeton |  |  |   |
 | Salvador de la Puente |  |  |   |
-| Santosh Mahto |  |  |   |
+| Santosh Mahto |  |  | 2017-10-04 18:00  | vegan  |
 | Sebastian Dröge | 2017-10-01 | 2017-10-05 7:00 | vegan |
 | Sergio Villar |  |  |   |
 | Tomas Popela | 2017-09-29 20:15 | 2017-10-05 13:35 | meat |
