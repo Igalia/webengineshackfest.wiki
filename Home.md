@@ -10,10 +10,10 @@
 
 |              | Mon 2nd | Tue 3rd | Wed 4th|
 |--------------|---------|---------|--------|
-10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"[Improving interop with web-platform-tests](https://bit.ly/hackfest-wpt)"** <br> by _Philip Jägenstedt_ | **"[The Chromium/Wayland project](https://docs.google.com/presentation/d/1A04yNTY686m8IojSUcyhyHxEUY2sBZBg3pJBrYJwq3Q/)"** <br> by _Antonio Gomes_ & _Maksim Sisov_ | **"WebRTC(s) in WebKit(s)!"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_
+10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> [**"Improving interop with web-platform-tests"** <br> by _Philip Jägenstedt_](https://webengineshackfest.org/slides/improving-interop-with-web-platform-tests-by-philip-jagenstedt.pdf) | [**"The Chromium/Wayland project"** <br> by _Antonio Gomes_ & _Maksim Sisov_](https://webengineshackfest.org/slides/the-chromium-wayland-project-by-antonio-gomes-and-maksim-sisov.pdf) | [**"WebRTC(s) in WebKit(s)!"** <br> by _Youenn Fablet_ & _Alejandro G. Castro_](https://webengineshackfest.org/slides/webrtcs-in-webkits-by-alex-garcia-castro-and-youenn-fablet.pdf)
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
-15:00 - 15:30 | **"[Optimizing zlib for ARM](https://goo.gl/Grsf9B)"** <br> by _Adenilson Cavalcanti_ | **"[BigInt: Integers as big as you want in JavaScript](https://docs.google.com/presentation/d/1axSegfHfND4vuQTFG4W_NNDn6bR5-_IW-GmgImQuxpg/edit#slide=id.p)"** <br> by _Daniel Ehrenberg_ | **"Challenges of the VR Web"** <br> by _Salvador de la Puente_
+15:00 - 15:30 | [**"Optimizing zlib for ARM"** <br> by _Adenilson Cavalcanti_](https://webengineshackfest.org/slides/optimizing-zlib-for-arm-by-adenilson-cavalcanti.pdf) | [**"BigInt: Integers as big as you want in JavaScript"** <br> by _Daniel Ehrenberg_](https://webengineshackfest.org/slides/bigint-integers-as-big-as-you-want-in-javascript-by-daniel-ehrenberg.pdf) | **"Challenges of the VR Web"** <br> by _Salvador de la Puente_
 15:30 - 20:30 | **Hacking** | **Hacking** | **Hacking**
 20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28 | _Dinner Comer y Picar_ <br> Comandante Fontanes, 1
 
