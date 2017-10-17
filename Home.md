@@ -94,6 +94,7 @@
 
 ### Reports
 
+* **[Who knew we still had low-hanging fruits?](https://blog.kov.eti.br/2017/10/who-knew-we-still-had-low-hanging-fruits/)** by *Gustavo Noronha* (16 Oct 2017)
 * ...
 
 ### Attendees
