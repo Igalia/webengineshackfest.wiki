@@ -97,7 +97,7 @@
 * **[Who knew we still had low-hanging fruits?](https://blog.kov.eti.br/2017/10/who-knew-we-still-had-low-hanging-fruits/)** by *Gustavo Noronha* (16 Oct 2017)
 * **[Web Engines Hackfest, 2017 Edition](https://perezdecastro.org/2017/web-engines-hackfest-towards-wpe-releases.html)** by *Adrián Pérez de Castro* (21 Oct 2017)
 * **[Rendering HTML5 video in Servo with GStreamer](https://coaxion.net/blog/2017/10/rendering-html5-video-in-servo-with-gstreamer/)** by *Sebastian Dröge* (21 Oct 2017)
-* ...
+* **[Recent Browser Events](http://frederic-wang.fr/recent-browser-events.html)** *Frédéric Wang* (23 Oct 2017) 
 
 ### Attendees
 
