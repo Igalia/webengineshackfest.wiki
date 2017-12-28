@@ -98,6 +98,7 @@
 * **[Web Engines Hackfest, 2017 Edition](https://perezdecastro.org/2017/web-engines-hackfest-towards-wpe-releases.html)** by *Adrián Pérez de Castro* (21 Oct 2017)
 * **[Rendering HTML5 video in Servo with GStreamer](https://coaxion.net/blog/2017/10/rendering-html5-video-in-servo-with-gstreamer/)** by *Sebastian Dröge* (21 Oct 2017)
 * **[Recent Browser Events](http://frederic-wang.fr/recent-browser-events.html)** by *Frédéric Wang* (23 Oct 2017) 
+* **[Web Engines Hackfest 2017](https://blogs.igalia.com/mrego/2017/12/28/web-engines-hackfest-2017/)** by *Manuel Rego* (28 Dec 2017)
 * ..
 
 ### Attendees
