@@ -1,6 +1,6 @@
 # Web Engines Hackfest 2018
 
-**URL**: http://www.webengineshackfest.org
+**URL**: http://www.webengineshackfest.org/2018
 
 **Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
@@ -24,4 +24,4 @@ TBD
 
 ## Sponsors
 
-[![Web Engines Hackfest 2018 Sponsors](http://www.webengineshackfest.org/img/sponsors.png "Web Engines Hackfest 2018 Sponsors")](http://www.webengineshackfest.org/#sponsors)
+[![Web Engines Hackfest 2018 Sponsors](http://www.webengineshackfest.org/2018/img/sponsors.png "Web Engines Hackfest 2018 Sponsors")](http://www.webengineshackfest.org/#sponsors)
