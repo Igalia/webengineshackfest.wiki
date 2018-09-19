@@ -16,7 +16,7 @@
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
 15:00 - 15:30 | Accessibility <br> by _Martin Robinson_ | Chromium Wayland <br> by _Antonio Gomes_ & _Jeongeun Kim_ | 
 15:30 - 20:30 | **Hacking** | **Hacking** | **Hacking**
-20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28 | Free time <br> [Suggested restaurants for dinner](TODO)
+20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> Fernando Macías, 28 | Free time <br> [Recommended restaurants for dinner](Recommended-resturants-in-A-Coruña)
 
 ### Breakout sessions/Workshops
 
