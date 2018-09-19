@@ -35,7 +35,7 @@
 * Date & Time: TBD
 * People: 
 
-#### Web Platform Tests
+#### Web Platform Tests (WPT)
 * Date & Time: TBD
 * People: 
 
@@ -48,10 +48,6 @@
 * People: 
 
 #### Graphics
-* Date & Time: TBD
-* People: 
-
-#### Fonts
 * Date & Time: TBD
 * People: 
 
