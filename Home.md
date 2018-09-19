@@ -8,7 +8,6 @@
 
 ## Scheduling
 
-
 |              | Mon 1st | Tue 2nd | Wed 3rd|
 |--------------|---------|---------|--------|
 10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> Variable fonts talk <br> by _Behdad Esfahbod_ & _Dominik Röttsches_ | Chromium's servicification project <br> by _Camille Lamy_ & _Colin Blundell_ | WPE <br> by _Philippe Normand_ & _Žan Doberšek_
@@ -20,11 +19,53 @@
 
 ### Breakout sessions/Workshops
 
-TBD
+#### WebKit Ports
+* Date & Time: TBD
+* People: 
 
-### Attendees
+#### Chromium
+* Date & Time: TBD
+* People: 
 
-TBD
+#### Firefox/Servo
+* Date & Time: TBD
+* People: 
+
+#### JavaScript
+* Date & Time: TBD
+* People: 
+
+#### Web Platform Tests
+* Date & Time: TBD
+* People: 
+
+#### Layout
+* Date & Time: TBD
+* People: 
+
+#### MathML
+* Date & Time: TBD
+* People: 
+
+#### Graphics
+* Date & Time: TBD
+* People: 
+
+#### Fonts
+* Date & Time: TBD
+* People: 
+
+#### Multimedia
+* Date & Time: TBD
+* People: 
+
+#### Accessibility
+* Date & Time: TBD
+* People: 
+
+#### TBD
+* Date & Time: TBD
+* People: 
 
 ## IRC channel
 
