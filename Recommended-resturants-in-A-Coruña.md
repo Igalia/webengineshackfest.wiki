@@ -6,6 +6,7 @@
 * [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html)
 * [Kyoto Galicia](https://www.tripadvisor.es/Restaurant_Review-g187507-d3616887-Reviews-Kyoto_Galicia_Coruna-La_Coruna_Province_of_A_Coruna_Galicia.html)
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html)
+* [Maricastaña](https://www.tripadvisor.es/Restaurant_Review-g187507-d5788957-Reviews-Maricastana-La_Coruna_Province_of_A_Coruna_Galicia.html)
 * [Taberna Black Dog](https://www.tripadvisor.es/Restaurant_Review-g187507-d11638862-Reviews-The_Black_Dog_Tavern-La_Coruna_Province_of_A_Coruna_Galicia.html)
 * [Taj Mahal](https://www.tripadvisor.es/Restaurant_Review-g187507-d5776179-Reviews-Taj_Mahal-La_Coruna_Province_of_A_Coruna_Galicia.html)
 * [Thai Market](https://www.tripadvisor.es/Restaurant_Review-g187507-d9751026-Reviews-Thai_Market-La_Coruna_Province_of_A_Coruna_Galicia.html)
