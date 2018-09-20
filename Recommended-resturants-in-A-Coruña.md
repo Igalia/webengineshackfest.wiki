@@ -1,6 +1,6 @@
 # Recommended restaurants in A Coruña
 
-* [A Factoría Verde](https://www.tripadvisor.es/Restaurant_Review-g187507-d9711728-Reviews-A_Factoria_Verde-La_Coruna_Province_of_A_Coruna_Galicia.html): Delicious, creative vegan food and desserts with Galician and Argentinian influence.
+* [A Factoría Verde](https://www.tripadvisor.es/Restaurant_Review-g187507-d9711728-Reviews-A_Factoria_Verde-La_Coruna_Province_of_A_Coruna_Galicia.html): Delicious, creative, and very high-quality vegan food and desserts with Galician and Argentinian influence.
 * [Lovely Food Cafetería Vitale](https://www.tripadvisor.com/Restaurant_Review-g187507-d13343101-Reviews-Vitale-La_Coruna_Province_of_A_Coruna_Galicia.html): Organic restaurant with many vegan and vegetarian options.
 * [Bio Bania](https://www.tripadvisor.es/Restaurant_Review-g187507-d992593-Reviews-Bio_Bania-La_Coruna_Province_of_A_Coruna_Galicia.html)
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html): Tapas bar with a good selection of vegetarian (and a few vegan options).
