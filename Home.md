@@ -37,15 +37,15 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: 
+* People: rego
 
 #### Layout
 * Date & Time: TBD
-* People: 
+* People: rego
 
 #### MathML
 * Date & Time: TBD
-* People: 
+* People: rego
 
 #### Graphics
 * Date & Time: TBD
