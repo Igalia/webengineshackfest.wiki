@@ -13,7 +13,7 @@
 10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"Variable Font Technology and Chromium Hybrid Font Stack"** <br> by _Behdad Esfahbod_ & _Dominik Röttsches_ | **"WPE, current status and future"** <br> by _Philippe Normand_ & _Žan Doberšek_ | **"The Chromium/Wayland project"** <br> by _Antonio Gomes_ & _Jeongeun Kim_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
-15:00 - 15:30 | **"Servicification: Rebuilding Chrome's Foundation for the Next Decade"** <br> by _Camille Lamy_ & _Colin Blundell_ | **"GStreamer and libwebrtc based implementation of WebRTC in WPE/WebKitGTK+"** <br> by _Thibault Saunier_ | **"WebKit Service Workers"** <br> by _Youenn Fablet_
+15:00 - 15:30 | **"Servicification: Rebuilding Chrome's Foundation for the Next Decade"** <br> by _Camille Lamy_ & _Colin Blundell_ | **"WebRTC in WPE and WebKitGTK+"** <br> by _Thibault Saunier_ | **"WebKit Service Workers"** <br> by _Youenn Fablet_
 15:30 - 20:30 | **Hacking** | **Hacking** | **Hacking**
 20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> _Fernando Macías, 28_ | _Free time_ <br> [_Recommended restaurants for dinner_](Recommended-resturants-in-A-Coruña)
 
