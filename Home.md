@@ -37,7 +37,8 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego
+* People: rego, zcorpan
+* Details: zcorpan will give an introductory talk about WPT
 
 #### Layout
 * Date & Time: TBD
