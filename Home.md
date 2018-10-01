@@ -33,11 +33,7 @@
 
 #### Firefox/Servo
 * Date & Time: TBD
-* People: 
-
-#### JavaScript
-* Date & Time: TBD
-* People: 
+* People:  
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
@@ -89,6 +85,10 @@
 * People: 
 
 #### WebAssembly
+* Date & Time: TBD
+* People: 
+
+#### WebRTC
 * Date & Time: TBD
 * People: 
 
