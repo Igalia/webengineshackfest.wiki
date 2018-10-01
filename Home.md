@@ -69,13 +69,13 @@
 * Date & Time: Wednesday, 11:00
 * People: zcorpan, eric_carlson, calvaris, yacine
 
-#### Accessibility
-* Date & Time: Wednesday, 12:00
-* People: Martin, boaz, zcorpan, eric_carlson, littledan, Fred
-
 #### WebVR / Mixed Reality
-* Date & Time: Wednesday, 16:00
+* Date & Time: Wednesday, 12:00
 * People: boaz, zcorpan, eric_carlson, Fred
+
+#### Accessibility
+* Date & Time: Wednesday, 16:00
+* People: Martin, boaz, zcorpan, eric_carlson, littledan, Fred
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: Wednesday, 17:00
