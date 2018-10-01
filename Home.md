@@ -42,7 +42,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson, littledan
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson, littledan, calvaris
 * Details: zcorpan will give an introductory talk about WPT
 
 #### Graphics / WebGL
@@ -51,7 +51,7 @@
 
 #### WebRTC
 * Date & Time: Tuesday, 16:00
-* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio
+* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio, calvaris
 
 #### Firefox/Servo
 * Date & Time: Tuesday, 17:00
@@ -67,7 +67,7 @@
 
 #### Multimedia
 * Date & Time: Wednesday, 11:00
-* People: zcorpan, eric_carlson
+* People: zcorpan, eric_carlson, calvaris
 
 #### Accessibility
 * Date & Time: Wednesday, 12:00
