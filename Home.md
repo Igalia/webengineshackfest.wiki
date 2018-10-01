@@ -29,7 +29,7 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: Monday, 17:00
-* People: Dape, boaz, Jani, SKipet, Yuri
+* People: Dape, boaz, Jani, SKipet, Yuri, littledan
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Monday, 18:00
@@ -42,7 +42,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson, littledan
 * Details: zcorpan will give an introductory talk about WPT
 
 #### Graphics / WebGL
@@ -71,7 +71,7 @@
 
 #### Accessibility
 * Date & Time: Wednesday, 12:00
-* People: Martin, boaz, zcorpan, eric_carlson
+* People: Martin, boaz, zcorpan, eric_carlson, littledan
 
 #### WebVR / Mixed Reality
 * Date & Time: Wednesday, 16:00
@@ -79,15 +79,15 @@
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: Wednesday, 17:00
-* People: boaz, zcorpan
+* People: boaz, zcorpan, littledan
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan
+* People: boaz, zcorpan, littledan
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
-* People: zcorpan
+* People: zcorpan, littledan
 
 
 ## IRC channel
