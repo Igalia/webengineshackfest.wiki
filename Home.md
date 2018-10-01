@@ -83,7 +83,7 @@
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan, Fred, xan
+* People: boaz, zcorpan, littledan, Fred, xan, Robin
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
