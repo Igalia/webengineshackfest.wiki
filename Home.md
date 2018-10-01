@@ -35,21 +35,19 @@
 * Date & Time: Monday, 18:00
 * People: Antonio, Julie, Dape, Jani, SKipet, Yuri, Fred
 
-#### CSS / Layout / LayoutNG in Chromium
+#### Graphics / WebGL
 * Date & Time: Monday, 19:00
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming
-* Details: cbiesinger will give an introductory talk about LayoutNG
+* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan, Joone
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
 * People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet
 * Details: zcorpan will give an introductory talk about WPT
 
-#### Graphics / WebGL
+#### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
-* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan, Joone
-
-
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming
+* Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
 * Date & Time: Tuesday, 12:30
