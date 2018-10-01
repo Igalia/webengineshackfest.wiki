@@ -25,7 +25,7 @@
 
 #### WebKitGTK 4
  * Date & Time: Monday after lunch please :)
- * People: Benjamin, Michael, Adrian, Zan, magomez...
+ * People: Benjamin, Michael, Adrian, Zan, magomez, rwlbuis...
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
@@ -46,12 +46,12 @@
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: TBD
-* People: rego, cbiesinger, zcorpan, emilio
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### MathML
 * Date & Time: TBD
-* People: rego, Martin, emilio, cbiesinger, alexg__
+* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
 
 #### Graphics
 * Date & Time: TBD
