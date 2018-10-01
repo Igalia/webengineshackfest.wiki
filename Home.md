@@ -41,12 +41,12 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava)
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava), Oriol
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava)
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava), Oriol
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
@@ -60,11 +60,11 @@
 
 #### Firefox/Servo
 * Date & Time: Tuesday, 17:00
-* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone, Bill Ming
+* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone, Bill Ming, Oriol
 
 #### MathML
 * Date & Time: Tuesday, 18:00
-* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis, Fred
+* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis, Fred, Oriol
 
 #### Ozone-gbm for Linux Desktop / Testing WebGL with headless shell on GPU hardwares
 * Date & Time: Tuesday, 19:00
@@ -88,7 +88,7 @@
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet
+* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet, Oriol
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
