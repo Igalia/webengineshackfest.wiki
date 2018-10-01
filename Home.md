@@ -29,7 +29,7 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
-* People: Dape
+* People: Dape, boaz
 
 #### Chromium on Wayland
 * Date & Time: TBD
@@ -37,25 +37,25 @@
 
 #### Firefox/Servo
 * Date & Time: TBD
-* People: dpino, Martin 
+* People: dpino, Martin, boaz
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego, zcorpan, dpino, Martin, Javi (jfernandez/lajava)
+* People: rego, zcorpan, dpino, Martin, boaz
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: TBD
-* People: rego, cbiesinger, zcorpan, Javi (jfernandez/lajava)
+* People: rego, cbiesinger, zcorpan
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### MathML
 * Date & Time: TBD
-* People: rego, Martin, Javi (jfernandez/lajava)
+* People: rego, Martin
 
 #### Graphics
 * Date & Time: TBD
-* People: dape, Martin
+* People: dape, Martin, boaz
 
 #### Multimedia
 * Date & Time: TBD
@@ -63,7 +63,7 @@
 
 #### Accessibility
 * Date & Time: TBD
-* People: Martin
+* People: Martin, boaz
 
 #### WebGL
 * Date & Time: TBD
@@ -71,7 +71,7 @@
 
 #### WebVR / Mixed Reality
 * Date & Time: TBD
-* People: 
+* People: boaz
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
@@ -79,15 +79,15 @@
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: TBD
-* People: 
+* People: boaz
 
 #### JavaScript Language Evolution
 * Date & Time: TBD
-* People: 
+* People: boaz
 
 #### Internationalization
 * Date & Time: TBD
-* People: 
+* People: boaz
 
 #### WebAssembly
 * Date & Time: TBD
