@@ -41,17 +41,17 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego, zcorpan, dpino, Martin
+* People: rego, zcorpan, dpino, Martin, Javi (jfernandez/lajava)
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: TBD
-* People: rego, cbiesinger, zcorpan
+* People: rego, cbiesinger, zcorpan, Javi (jfernandez/lajava)
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### MathML
 * Date & Time: TBD
-* People: rego, Martin
+* People: rego, Martin, Javi (jfernandez/lajava)
 
 #### Graphics
 * Date & Time: TBD
