@@ -42,7 +42,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson, littledan, calvaris, yacine, Fred, rwlbuis
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis
 * Details: zcorpan will give an introductory talk about WPT
 
 #### Graphics / WebGL
