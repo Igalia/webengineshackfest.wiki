@@ -31,14 +31,14 @@
 * Date & Time: Monday, 17:00
 * People: Dape, boaz, Jani, SKipet, Yuri, littledan
 
+#### Chromium on Wayland
+* Date & Time: Tuesday, 18:00
+* People: Antonio, Julie, Dape, Jani, SKipet, Yuri
+
 #### CSS / Layout / LayoutNG in Chromium
-* Date & Time: Monday, 18:00
+* Date & Time: Monday, 19:00
 * People: rego, cbiesinger, zcorpan, emilio, rwlbuis
 * Details: cbiesinger will give an introductory talk about LayoutNG
-
-#### MathML
-* Date & Time: Monday, 19:00
-* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
@@ -57,9 +57,9 @@
 * Date & Time: Tuesday, 17:00
 * People: dpino, Martin, boaz, emilio, cbiesinger
 
-#### Chromium on Wayland
-* Date & Time: Tuesday, 18:00
-* People: Antonio, Julie, Dape, Jani, SKipet, Yuri
+#### MathML
+* Date & Time: Monday, 18:00
+* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: Tuesday, 19:00
