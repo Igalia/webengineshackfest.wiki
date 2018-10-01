@@ -50,7 +50,7 @@
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
-* Date & Time: Tuesday, 12:30
+* Date & Time: Tuesday, 12:00
 * People: guijemont, dinfuehr, xan
 
 
