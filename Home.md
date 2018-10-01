@@ -53,7 +53,7 @@
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
 * Date & Time: Tuesday, 12:30
-* People: guijemont, dinfuehr
+* People: guijemont, dinfuehr, xan
 
 
 #### WebRTC
