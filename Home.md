@@ -41,12 +41,12 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava)
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava)
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
