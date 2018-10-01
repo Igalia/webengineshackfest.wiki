@@ -55,7 +55,7 @@
 
 #### Graphics
 * Date & Time: TBD
-* People: dape, Martin, boaz, Jani, emilio
+* People: dape, Martin, boaz, Jani, emilio, Jitsu
 
 #### Multimedia
 * Date & Time: TBD
