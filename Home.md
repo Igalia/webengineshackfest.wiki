@@ -29,7 +29,7 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: Monday, 17:00
-* People: Dape, boaz, Jani, SKipet, Yuri, littledan, Antonio, Bill Ming
+* People: Dape, boaz, Jani, SKipet, Yuri, littledan, Antonio, Bill Ming, Jitsu
 
 #### Chromium on Wayland
 * Date & Time: Monday, 18:00
