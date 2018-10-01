@@ -79,11 +79,11 @@
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: Wednesday, 17:00
-* People: boaz, zcorpan, littledan
+* People: boaz, zcorpan, littledan, xan
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan, Fred
+* People: boaz, zcorpan, littledan, Fred, xan
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
