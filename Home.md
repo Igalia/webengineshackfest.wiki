@@ -37,25 +37,25 @@
 
 #### Firefox/Servo
 * Date & Time: TBD
-* People: dpino, Martin, boaz
+* People: dpino, Martin, boaz, emilio
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego, zcorpan, dpino, Martin, boaz
+* People: rego, zcorpan, dpino, Martin, boaz, emilio
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: TBD
-* People: rego, cbiesinger, zcorpan
+* People: rego, cbiesinger, zcorpan, emilio
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### MathML
 * Date & Time: TBD
-* People: rego, Martin
+* People: rego, Martin, emilio
 
 #### Graphics
 * Date & Time: TBD
-* People: dape, Martin, boaz, Jani
+* People: dape, Martin, boaz, Jani, emilio
 
 #### Multimedia
 * Date & Time: TBD
