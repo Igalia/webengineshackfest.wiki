@@ -63,7 +63,7 @@
 
 #### Ozone-gbm for Linux Desktop / Testing WebGL
 * Date & Time: Tuesday, 19:00
-* People: dape, Jani, SKipet, Yuri
+* People: dape, Jani, SKipet, Yuri, Antonio
 
 #### Multimedia
 * Date & Time: Wednesday, 11:00
