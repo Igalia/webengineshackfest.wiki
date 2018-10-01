@@ -73,7 +73,7 @@
 * Date & Time: TBD
 * People: boaz
 
-#### Ozone for Linux Desktop / Testing WebGL
+#### Ozone-gbm for Linux Desktop / Testing WebGL with headless chrome on GPU hardwares
 * Date & Time: TBD
 * People: dape, Jani, Sergey, Yury
 
