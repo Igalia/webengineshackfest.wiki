@@ -51,11 +51,11 @@
 
 #### MathML
 * Date & Time: TBD
-* People: rego, Martin, emilio, cbiesinger
+* People: rego, Martin, emilio, cbiesinger, alexg__
 
 #### Graphics
 * Date & Time: TBD
-* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez
+* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__
 
 #### Multimedia
 * Date & Time: TBD
@@ -95,7 +95,7 @@
 
 #### WebRTC
 * Date & Time: TBD
-* People: zcorpan, eric_carlson
+* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio
 
 ## IRC channel
 
