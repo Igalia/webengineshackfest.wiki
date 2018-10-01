@@ -40,14 +40,10 @@
 * People: rego, zcorpan
 * Details: zcorpan will give an introductory talk about WPT
 
-#### Layout
+#### CSS / Layout / LayoutNG in Chromium
 * Date & Time: TBD
-* People: rego
-
-#### LayoutNG in Chromium
-* Date & Time: TBD
-* People: rego, zcorpan
-* Details: cbiesinger will give an introductory talk
+* People: rego, cbiesinger, zcorpan
+* Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### MathML
 * Date & Time: TBD
