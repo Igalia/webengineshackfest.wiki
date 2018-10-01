@@ -32,7 +32,7 @@
 * People: Dape, boaz, Jani, SKipet, Yuri, littledan
 
 #### Chromium on Wayland
-* Date & Time: Tuesday, 18:00
+* Date & Time: Monday, 18:00
 * People: Antonio, Julie, Dape, Jani, SKipet, Yuri, Fred
 
 #### CSS / Layout / LayoutNG in Chromium
