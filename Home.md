@@ -33,16 +33,16 @@
 
 #### Chromium on Wayland
 * Date & Time: Tuesday, 18:00
-* People: Antonio, Julie, Dape, Jani, SKipet, Yuri
+* People: Antonio, Julie, Dape, Jani, SKipet, Yuri, Fred
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Monday, 19:00
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson, littledan, calvaris, yacine
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson, littledan, calvaris, yacine, Fred
 * Details: zcorpan will give an introductory talk about WPT
 
 #### Graphics / WebGL
@@ -55,11 +55,11 @@
 
 #### Firefox/Servo
 * Date & Time: Tuesday, 17:00
-* People: dpino, Martin, boaz, emilio, cbiesinger
+* People: dpino, Martin, boaz, emilio, cbiesinger, Fred
 
 #### MathML
 * Date & Time: Monday, 18:00
-* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
+* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis, Fred
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: Tuesday, 19:00
@@ -71,11 +71,11 @@
 
 #### Accessibility
 * Date & Time: Wednesday, 12:00
-* People: Martin, boaz, zcorpan, eric_carlson, littledan
+* People: Martin, boaz, zcorpan, eric_carlson, littledan, Fred
 
 #### WebVR / Mixed Reality
 * Date & Time: Wednesday, 16:00
-* People: boaz, zcorpan, eric_carlson
+* People: boaz, zcorpan, eric_carlson, Fred
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: Wednesday, 17:00
@@ -83,7 +83,7 @@
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan
+* People: boaz, zcorpan, littledan, Fred
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
