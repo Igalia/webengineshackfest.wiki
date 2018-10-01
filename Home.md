@@ -59,19 +59,19 @@
 
 #### Multimedia
 * Date & Time: TBD
-* People: 
+* People: zcorpan
 
 #### Accessibility
 * Date & Time: TBD
-* People: Martin, boaz
+* People: Martin, boaz, zcorpan
 
 #### WebGL
 * Date & Time: TBD
-* People: 
+* People: zcorpan
 
 #### WebVR / Mixed Reality
 * Date & Time: TBD
-* People: boaz
+* People: boaz, zcorpan
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
@@ -79,23 +79,23 @@
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: TBD
-* People: boaz
+* People: boaz, zcorpan
 
 #### JavaScript Language Evolution
 * Date & Time: TBD
-* People: boaz
+* People: boaz, zcorpan
 
 #### Internationalization
 * Date & Time: TBD
-* People: boaz
+* People: boaz, zcorpan
 
 #### WebAssembly
 * Date & Time: TBD
-* People: 
+* People: zcorpan
 
 #### WebRTC
 * Date & Time: TBD
-* People: 
+* People: zcorpan
 
 ## IRC channel
 
