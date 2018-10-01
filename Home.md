@@ -41,7 +41,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
@@ -59,7 +59,7 @@
 
 #### Multimedia
 * Date & Time: TBD
-* People: zcorpan
+* People: zcorpan, eric_carlson
 
 #### Accessibility
 * Date & Time: TBD
