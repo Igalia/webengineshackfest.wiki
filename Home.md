@@ -77,7 +77,7 @@
 * Date & Time: Wednesday, 16:00
 * People: Martin, boaz, zcorpan, eric_carlson, littledan, Fred
 
-#### JavaScript / embedded platforms / node.js
+#### Unifying the JavaScript ecosystem across Web, embedded, Node.js, etc
 * Date & Time: Wednesday, 17:00
 * People: boaz, zcorpan, littledan, xan, joyee, Bill Ming
 
