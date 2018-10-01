@@ -65,7 +65,7 @@
 * People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone, Bill Ming
 
 #### MathML
-* Date & Time: Monday, 18:00
+* Date & Time: Tuesday, 18:00
 * People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis, Fred
 
 #### Ozone-gbm for Linux Desktop / Testing WebGL with headless shell on GPU hardwares
