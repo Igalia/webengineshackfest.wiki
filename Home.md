@@ -29,7 +29,7 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: Monday, 17:00
-* People: Dape, boaz, Jani, SKipet, Yuri, littledan, Antonio
+* People: Dape, boaz, Jani, SKipet, Yuri, littledan, Antonio, Bill Ming
 
 #### Chromium on Wayland
 * Date & Time: Monday, 18:00
@@ -37,7 +37,7 @@
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Monday, 19:00
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Web Platform Tests (WPT)
@@ -55,7 +55,7 @@
 
 #### Firefox/Servo
 * Date & Time: Tuesday, 17:00
-* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone
+* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone, Bill Ming
 
 #### MathML
 * Date & Time: Monday, 18:00
@@ -67,7 +67,7 @@
 
 #### Multimedia
 * Date & Time: Wednesday, 11:00
-* People: zcorpan, eric_carlson, calvaris, yacine
+* People: zcorpan, eric_carlson, calvaris, yacine, Bill Ming
 
 #### WebVR / Mixed Reality
 * Date & Time: Wednesday, 12:00
@@ -79,7 +79,7 @@
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: Wednesday, 17:00
-* People: boaz, zcorpan, littledan, xan, joyee
+* People: boaz, zcorpan, littledan, xan, joyee, Bill Ming
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
@@ -87,7 +87,7 @@
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
-* People: zcorpan, littledan, Joone
+* People: zcorpan, littledan, Joone, Bill Ming
 
 
 ## IRC channel
