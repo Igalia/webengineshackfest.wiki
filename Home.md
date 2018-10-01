@@ -29,11 +29,11 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
-* People: Dape, boaz, Jani, Sergey, Yuri
+* People: Dape, boaz, Jani, SKipet, Yuri
 
 #### Chromium on Wayland
 * Date & Time: TBD
-* People: Antonio, Julie, Dape, Jani, Sergey, Yuri
+* People: Antonio, Julie, Dape, Jani, SKipet, Yuri
 
 #### Firefox/Servo
 * Date & Time: TBD
@@ -41,7 +41,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego, zcorpan, dpino, Martin, boaz, emilio
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
@@ -75,7 +75,7 @@
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
-* People: dape, Jani, Sergey, Yuri
+* People: dape, Jani, SKipet, Yuri
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: TBD
