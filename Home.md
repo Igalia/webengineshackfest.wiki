@@ -31,6 +31,10 @@
 * Date & Time: TBD
 * People: 
 
+#### Chromium on Wayland
+* Date & Time: TBD
+* People: Antonio, Julie
+
 #### Firefox/Servo
 * Date & Time: TBD
 * People:  
