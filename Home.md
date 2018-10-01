@@ -63,7 +63,7 @@
 
 #### Accessibility
 * Date & Time: TBD
-* People: Martin, boaz, zcorpan
+* People: Martin, boaz, zcorpan, eric_carlson
 
 #### WebGL
 * Date & Time: TBD
@@ -71,7 +71,7 @@
 
 #### WebVR / Mixed Reality
 * Date & Time: TBD
-* People: boaz, zcorpan
+* People: boaz, zcorpan, eric_carlson
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
@@ -95,7 +95,7 @@
 
 #### WebRTC
 * Date & Time: TBD
-* People: zcorpan
+* People: zcorpan, eric_carlson
 
 ## IRC channel
 
