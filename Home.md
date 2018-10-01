@@ -29,11 +29,11 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
-* People: 
+* People: Dape
 
 #### Chromium on Wayland
 * Date & Time: TBD
-* People: Antonio, Julie
+* People: Antonio, Julie, Dape
 
 #### Firefox/Servo
 * Date & Time: TBD
@@ -55,7 +55,7 @@
 
 #### Graphics
 * Date & Time: TBD
-* People: 
+* People: dape
 
 #### Multimedia
 * Date & Time: TBD
@@ -75,7 +75,7 @@
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
-* People: 
+* People: dape
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: TBD
