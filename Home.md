@@ -61,7 +61,7 @@
 * Date & Time: Monday, 18:00
 * People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis, Fred
 
-#### Ozone for Linux Desktop / Testing WebGL
+#### Ozone-gbm for Linux Desktop / Testing WebGL
 * Date & Time: Tuesday, 19:00
 * People: dape, Jani, SKipet, Yuri
 
