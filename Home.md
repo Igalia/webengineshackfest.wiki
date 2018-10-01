@@ -44,6 +44,11 @@
 * Date & Time: TBD
 * People: rego
 
+#### LayoutNG in Chromium
+* Date & Time: TBD
+* People: rego, zcorpan
+* Details: cbiesinger will give an introductory talk
+
 #### MathML
 * Date & Time: TBD
 * People: rego
