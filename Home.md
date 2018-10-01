@@ -25,7 +25,7 @@
 
 #### WebKitGTK 4
  * Date & Time: Monday after lunch please :)
- * People: Benjamin, Michael, Adrian, Zan, ...
+ * People: Benjamin, Michael, Adrian, Zan, magomez...
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
@@ -55,7 +55,7 @@
 
 #### Graphics
 * Date & Time: TBD
-* People: dape, Martin, boaz, Jani, emilio, Jitsu
+* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez
 
 #### Multimedia
 * Date & Time: TBD
