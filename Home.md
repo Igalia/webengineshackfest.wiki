@@ -29,7 +29,7 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
-* People: Dape, boaz, Jani
+* People: Dape, boaz, Jani, Sergey, Yury
 
 #### Chromium on Wayland
 * Date & Time: TBD
@@ -73,7 +73,7 @@
 * Date & Time: TBD
 * People: boaz
 
-#### Ozone-gbm for Linux Desktop / Testing WebGL with headless chrome on GPU hardwares
+#### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
 * People: dape, Jani, Sergey, Yury
 
