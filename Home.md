@@ -29,7 +29,7 @@
 
 #### Embedded Chromium / Maintaining a downstream port
 * Date & Time: Monday, 17:00
-* People: Dape, boaz, Jani, SKipet, Yuri, littledan, Antonio, Bill Ming, Jitsu
+* People: Dape, boaz, Jani, SKipet, Yuri, littledan, Antonio, Bill Ming, Jitsu, Abhijeet
 
 #### Chromium on Wayland
 * Date & Time: Monday, 18:00
@@ -42,7 +42,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet
 * Details: zcorpan will give an introductory talk about WPT
 
 #### Graphics / WebGL
@@ -83,7 +83,7 @@
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan, Fred, xan, Robin
+* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
