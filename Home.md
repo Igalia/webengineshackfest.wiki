@@ -72,7 +72,7 @@
 
 #### Multimedia
 * Date & Time: Wednesday, 11:00
-* People: zcorpan, eric_carlson, calvaris, yacine, Bill Ming
+* People: zcorpan, eric_carlson, calvaris, yacine, Bill Ming, eocanha, aboya
 
 #### WebVR / Mixed Reality
 * Date & Time: Wednesday, 12:00
