@@ -46,7 +46,7 @@
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava), Oriol
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava), Oriol, Abhijeet
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
