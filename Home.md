@@ -23,6 +23,10 @@
 * Date & Time: TBD
 * People: 
 
+#### WebKitGTK 4
+ * Date & Time: Monday after lunch please :)
+ * People: Benjamin, Michael, Adrian, Zan, ...
+
 #### Chromium
 * Date & Time: TBD
 * People: 
