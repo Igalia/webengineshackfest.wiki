@@ -33,7 +33,7 @@
 
 #### Chromium on Wayland
 * Date & Time: TBD
-* People: Antonio, Julie, Dape, Jani
+* People: Antonio, Julie, Dape, Jani, Sergey, Yury
 
 #### Firefox/Servo
 * Date & Time: TBD
@@ -75,7 +75,7 @@
 
 #### Ozone for Linux Desktop / Testing WebGL
 * Date & Time: TBD
-* People: dape, Jani
+* People: dape, Jani, Sergey, Yury
 
 #### JavaScript / embedded platforms / node.js
 * Date & Time: TBD
