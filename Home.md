@@ -27,7 +27,7 @@
  * Date & Time: Monday after lunch please :)
  * People: Benjamin, Michael, Adrian, Zan, ...
 
-#### Chromium
+#### Embedded Chromium / Maintaining a downstream port
 * Date & Time: TBD
 * People: 
 
