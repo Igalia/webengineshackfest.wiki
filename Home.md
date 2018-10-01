@@ -90,6 +90,11 @@
 * People: zcorpan, littledan, Joone, Bill Ming
 
 
+#### Porting and maintaining JavaScript Engines on embedded platforms 
+* Date & Time: TBD
+* People: guijemont, dinfuehr
+
+
 ## IRC channel
 
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
