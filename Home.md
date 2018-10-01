@@ -37,7 +37,7 @@
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Monday, 19:00
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Web Platform Tests (WPT)
@@ -47,7 +47,7 @@
 
 #### Graphics / WebGL
 * Date & Time: Tuesday, 12:30
-* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan
+* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan, Joone
 
 #### WebRTC
 * Date & Time: Tuesday, 16:00
@@ -55,7 +55,7 @@
 
 #### Firefox/Servo
 * Date & Time: Tuesday, 17:00
-* People: dpino, Martin, boaz, emilio, cbiesinger, Fred
+* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone
 
 #### MathML
 * Date & Time: Monday, 18:00
@@ -71,7 +71,7 @@
 
 #### WebVR / Mixed Reality
 * Date & Time: Wednesday, 12:00
-* People: boaz, zcorpan, eric_carlson, Fred
+* People: boaz, zcorpan, eric_carlson, Fred, Joone
 
 #### Accessibility
 * Date & Time: Wednesday, 16:00
@@ -87,7 +87,7 @@
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
-* People: zcorpan, littledan
+* People: zcorpan, littledan, Joone
 
 
 ## IRC channel
