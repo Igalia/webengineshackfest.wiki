@@ -49,6 +49,13 @@
 * Date & Time: Tuesday, 12:30
 * People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan, Joone
 
+
+
+#### Porting and maintaining JavaScript Engines on embedded platforms 
+* Date & Time: Tuesday, 12:30
+* People: guijemont, dinfuehr
+
+
 #### WebRTC
 * Date & Time: Tuesday, 16:00
 * People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio, calvaris, yacine
@@ -89,10 +96,6 @@
 * Date & Time: Wednesday, 19:00
 * People: zcorpan, littledan, Joone, Bill Ming
 
-
-#### Porting and maintaining JavaScript Engines on embedded platforms 
-* Date & Time: TBD
-* People: guijemont, dinfuehr
 
 
 ## IRC channel
