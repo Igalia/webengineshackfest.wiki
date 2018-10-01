@@ -19,17 +19,31 @@
 
 ### Breakout sessions/Workshops
 
-#### WebKit Ports
-* Date & Time: TBD
+#### WebKit Ports (GTK+/WPE)
+* Date & Time: Monday, 12:30
 * People: 
 
 #### WebKitGTK 4
- * Date & Time: Monday after lunch please :)
+ * Date & Time: Monday, 16:00
  * People: Benjamin, Michael, Adrian, Zan, magomez, rwlbuis...
 
 #### Embedded Chromium / Maintaining a downstream port
-* Date & Time: TBD
+* Date & Time: Monday, 17:30
 * People: Dape, boaz, Jani, SKipet, Yuri
+
+#### CSS / Layout / LayoutNG in Chromium
+* Date & Time: Monday, 19:00
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis
+* Details: cbiesinger will give an introductory talk about LayoutNG
+
+#### Web Platform Tests (WPT)
+* Date & Time: Tuesday, 11:00
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson
+* Details: zcorpan will give an introductory talk about WPT
+
+#### Graphics
+* Date & Time: Tuesday, 12:30
+* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__
 
 #### Chromium on Wayland
 * Date & Time: TBD
@@ -39,23 +53,9 @@
 * Date & Time: TBD
 * People: dpino, Martin, boaz, emilio, cbiesinger
 
-#### Web Platform Tests (WPT)
-* Date & Time: TBD
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson
-* Details: zcorpan will give an introductory talk about WPT
-
-#### CSS / Layout / LayoutNG in Chromium
-* Date & Time: TBD
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis
-* Details: cbiesinger will give an introductory talk about LayoutNG
-
 #### MathML
 * Date & Time: TBD
 * People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
-
-#### Graphics
-* Date & Time: TBD
-* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__
 
 #### Multimedia
 * Date & Time: TBD
