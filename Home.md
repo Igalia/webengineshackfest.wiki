@@ -28,74 +28,67 @@
  * People: Benjamin, Michael, Adrian, Zan, magomez, rwlbuis...
 
 #### Embedded Chromium / Maintaining a downstream port
-* Date & Time: Monday, 17:30
+* Date & Time: Monday, 17:00
 * People: Dape, boaz, Jani, SKipet, Yuri
 
 #### CSS / Layout / LayoutNG in Chromium
-* Date & Time: Monday, 19:00
+* Date & Time: Monday, 18:00
 * People: rego, cbiesinger, zcorpan, emilio, rwlbuis
 * Details: cbiesinger will give an introductory talk about LayoutNG
+
+#### MathML
+* Date & Time: Monday, 19:00
+* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
 * People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, eric_carlson
 * Details: zcorpan will give an introductory talk about WPT
 
-#### Graphics
+#### Graphics / WebGL
 * Date & Time: Tuesday, 12:30
-* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__
+* People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan
 
-#### Chromium on Wayland
-* Date & Time: TBD
-* People: Antonio, Julie, Dape, Jani, SKipet, Yuri
+#### WebRTC
+* Date & Time: Tuesday, 16:00
+* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio
 
 #### Firefox/Servo
-* Date & Time: TBD
+* Date & Time: Tuesday, 17:00
 * People: dpino, Martin, boaz, emilio, cbiesinger
 
-#### MathML
-* Date & Time: TBD
-* People: rego, Martin, emilio, cbiesinger, alexg__, rwlbuis
+#### Chromium on Wayland
+* Date & Time: Tuesday, 18:00
+* People: Antonio, Julie, Dape, Jani, SKipet, Yuri
+
+#### Ozone for Linux Desktop / Testing WebGL
+* Date & Time: Tuesday, 19:00
+* People: dape, Jani, SKipet, Yuri
 
 #### Multimedia
-* Date & Time: TBD
+* Date & Time: Wednesday, 11:00
 * People: zcorpan, eric_carlson
 
 #### Accessibility
-* Date & Time: TBD
+* Date & Time: Wednesday, 12:00
 * People: Martin, boaz, zcorpan, eric_carlson
 
-#### WebGL
-* Date & Time: TBD
-* People: zcorpan
-
 #### WebVR / Mixed Reality
-* Date & Time: TBD
+* Date & Time: Wednesday, 16:00
 * People: boaz, zcorpan, eric_carlson
 
-#### Ozone for Linux Desktop / Testing WebGL
-* Date & Time: TBD
-* People: dape, Jani, SKipet, Yuri
-
 #### JavaScript / embedded platforms / node.js
-* Date & Time: TBD
+* Date & Time: Wednesday, 17:00
 * People: boaz, zcorpan
 
-#### JavaScript Language Evolution
-* Date & Time: TBD
-* People: boaz, zcorpan
-
-#### Internationalization
-* Date & Time: TBD
+#### JavaScript Language Evolution / Internationalization
+* Date & Time: Wednesday, 18:00
 * People: boaz, zcorpan
 
 #### WebAssembly
-* Date & Time: TBD
+* Date & Time: Wednesday, 19:00
 * People: zcorpan
 
-#### WebRTC
-* Date & Time: TBD
-* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio
 
 ## IRC channel
 
