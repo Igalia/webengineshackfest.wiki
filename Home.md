@@ -37,11 +37,11 @@
 
 #### Firefox/Servo
 * Date & Time: TBD
-* People: dpino 
+* People: dpino, Martin 
 
 #### Web Platform Tests (WPT)
 * Date & Time: TBD
-* People: rego, zcorpan, dpino
+* People: rego, zcorpan, dpino, Martin
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
@@ -51,11 +51,11 @@
 
 #### MathML
 * Date & Time: TBD
-* People: rego
+* People: rego, Martin
 
 #### Graphics
 * Date & Time: TBD
-* People: dape
+* People: dape, Martin
 
 #### Multimedia
 * Date & Time: TBD
@@ -63,7 +63,7 @@
 
 #### Accessibility
 * Date & Time: TBD
-* People: 
+* People: Martin
 
 #### WebGL
 * Date & Time: TBD
