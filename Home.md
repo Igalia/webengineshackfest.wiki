@@ -96,7 +96,7 @@
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
-* People: zcorpan, littledan, Joone, Bill Ming, joyee
+* People: zcorpan, littledan, Joone, joyee
 
 
 
