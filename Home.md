@@ -41,7 +41,7 @@
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
-* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava), Oriol
+* People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava), Oriol, joyee
 * Details: zcorpan will give an introductory talk about WPT
 
 #### CSS / Layout / LayoutNG in Chromium
@@ -88,11 +88,11 @@
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet, Oriol
+* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet, Oriol, joyee
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
-* People: zcorpan, littledan, Joone, Bill Ming
+* People: zcorpan, littledan, Joone, Bill Ming, joyee
 
 
 
