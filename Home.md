@@ -70,7 +70,7 @@
 
 #### Ozone-gbm for Linux Desktop / Testing WebGL with headless shell on GPU hardwares
 * Date & Time: Tuesday, 19:00
-* People: dape, Jani, SKipet, Yuri
+* People: dape, Jani, SKipet, Yuri, Antonio
 
 ### Wednesday Breakouts
 
