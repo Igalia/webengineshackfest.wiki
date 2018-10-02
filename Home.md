@@ -44,7 +44,7 @@
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
 * People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava), Oriol, joyee
-* Details: zcorpan will give an introductory talk about WPT
+* Details: zcorpan will give an introductory talk about WPT: [web-platform-tests Introduction](https://zcorpan.github.io/wpt-intro/)
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
