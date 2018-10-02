@@ -46,7 +46,7 @@
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
-* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava), Oriol, Abhijeet
+* People: rego, cbiesinger, zcorpan, emilio, rwlbuis, Fred, Joone, Bill Ming, jfernandez (lajava), Oriol, Abhijeet, Gyuyoung
 * Details: cbiesinger will give an introductory talk about LayoutNG
 
 #### Porting and maintaining JavaScript Engines on embedded platforms 
@@ -88,7 +88,7 @@
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
-* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet, Oriol, joyee
+* People: boaz, zcorpan, littledan, Fred, xan, Robin, Abhijeet, Oriol, joyee, Gyuyoung
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
