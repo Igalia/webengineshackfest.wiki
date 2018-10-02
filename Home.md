@@ -10,7 +10,7 @@
 
 |              | Mon 1st | Tue 2nd | Wed 3rd|
 |--------------|---------|---------|--------|
-10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"Variable Font Technology and Chromium Hybrid Font Stack"** [[Slides](https://goo.gl/kKq1nF)] <br> by _Behdad Esfahbod_ & _Dominik Röttsches_ | **"WPE, current status and future"** <br> by _Philippe Normand_ & _Žan Doberšek_ | **"The Chromium/Wayland project"** <br> by _Antonio Gomes_ & _Jeongeun Kim_
+10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"Variable Font Technology and Chromium Hybrid Font Stack"** [[Slides](https://goo.gl/kKq1nF)] <br> by _Behdad Esfahbod_ & _Dominik Röttsches_ | **"WPE, current status and future"** <br> by _Žan Doberšek_ | **"The Chromium/Wayland project"** <br> by _Antonio Gomes_ & _Jeongeun Kim_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
 15:00 - 15:30 | **"Servicification: Rebuilding Chrome's Foundation for the Next Decade"** <br> by _Camille Lamy_ & _Colin Blundell_ | **"WebRTC in WPE and WebKitGTK+"** <br> by _Thibault Saunier_ | **"WebKit Service Workers"** <br> by _Youenn Fablet_
@@ -56,11 +56,11 @@
 
 #### WebRTC
 * Date & Time: Tuesday, 16:00
-* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio, calvaris, yacine
+* People: zcorpan, eric_carlson, alexg__, thibaulte, youenn, sergio, calvaris, yacine, philn
 
 #### Firefox/Servo
 * Date & Time: Tuesday, 17:00
-* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone, Bill Ming, Oriol
+* People: dpino, Martin, boaz, emilio, cbiesinger, Fred, Joone, Bill Ming, Oriol, philn
 
 #### MathML
 * Date & Time: Tuesday, 18:00
@@ -72,7 +72,7 @@
 
 #### Multimedia
 * Date & Time: Wednesday, 11:00
-* People: zcorpan, eric_carlson, calvaris, yacine, Bill Ming, eocanha, aboya
+* People: zcorpan, eric_carlson, calvaris, yacine, Bill Ming, eocanha, aboya, philn
 
 #### WebVR / Mixed Reality
 * Date & Time: Wednesday, 12:00
