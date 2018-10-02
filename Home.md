@@ -17,7 +17,7 @@
 15:30 - 20:30 | **Hacking** | **Hacking** | **Hacking**
 20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> _Fernando Macías, 28_ | _Free time_ <br> [_Recommended restaurants for dinner_](Recommended-restaurants-in-A-Coruña)
 
-### Breakout sessions/Workshops
+### Monday Breakouts
 
 #### WebKit Ports (GTK+/WPE)
 * Date & Time: Monday, 12:30
@@ -38,6 +38,8 @@
 #### Graphics / WebGL
 * Date & Time: Monday, 19:00
 * People: dape, Martin, boaz, Jani, emilio, Jitsu, magomez, alexg__, zcorpan, Joone
+
+### Tuesday Breakouts
 
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
@@ -69,6 +71,8 @@
 #### Ozone-gbm for Linux Desktop / Testing WebGL with headless shell on GPU hardwares
 * Date & Time: Tuesday, 19:00
 * People: dape, Jani, SKipet, Yuri
+
+### Wednesday Breakouts
 
 #### Multimedia
 * Date & Time: Wednesday, 11:00
