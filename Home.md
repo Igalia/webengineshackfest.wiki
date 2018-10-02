@@ -88,7 +88,7 @@
 
 #### Unifying the JavaScript ecosystem across Web, embedded, Node.js, etc
 * Date & Time: Wednesday, 17:00
-* People: boaz, zcorpan, littledan, xan, joyee, Bill Ming
+* People: boaz, zcorpan, littledan, xan, joyee
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
