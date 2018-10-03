@@ -89,7 +89,7 @@
 
 #### Unifying the JavaScript ecosystem across Web, embedded, Node.js, etc
 * Date & Time: Wednesday, 17:00
-* People: boaz, zcorpan, littledan, xan, joyee
+* People: boaz, zcorpan, littledan, xan, joyee, Abhijeet
 
 #### JavaScript Language Evolution / Internationalization
 * Date & Time: Wednesday, 18:00
@@ -97,7 +97,7 @@
 
 #### WebAssembly
 * Date & Time: Wednesday, 19:00
-* People: zcorpan, littledan, Joone, joyee
+* People: zcorpan, littledan, Joone, joyee, Abhijeet
 
 
 
