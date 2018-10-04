@@ -101,7 +101,7 @@
 
 ## Reports
 
-* **[Post title](#)]** by *author* (date)
+* **[Post title](#)** by *author* (date)
 * ...
 
 ## IRC channel
