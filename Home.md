@@ -99,7 +99,10 @@
 * Date & Time: Wednesday, 19:00
 * People: zcorpan, littledan, Joone, joyee, Abhijeet
 
+## Reports
 
+* **[Post title](#)]** by *author* (date)
+* ...
 
 ## IRC channel
 
