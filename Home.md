@@ -101,6 +101,7 @@
 
 ## Reports
 
+* **[Web Engines Hackfest 2018](https://blogs.igalia.com/mrego/2018/10/10/web-engines-hackfest-2018/)** by *Manuel Rego* (2018/10/10)
 * **[Post title](#)** by *author* (date)
 * ...
 
