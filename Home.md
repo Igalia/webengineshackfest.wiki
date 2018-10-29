@@ -44,7 +44,9 @@
 #### Web Platform Tests (WPT)
 * Date & Time: Tuesday, 11:00
 * People: rego, zcorpan, dpino, Martin, boaz, emilio, SKipet, cbiesinger, littledan, calvaris, yacine, Fred, rwlbuis, Abhijeet, jfernandez (lajava), Oriol, joyee
-* Details: zcorpan will give an introductory talk about WPT: [web-platform-tests Introduction](https://webengineshackfest.org/2018/slides/web-platform-tests-introduction-by-simon-pieters/)
+* Details: zcorpan will give an introductory talk about WPT
+
+  [**"web-platform-tests Introduction"**](https://youtu.be/XnfE3MfH5hQ?list=PL4sEzdAGvRgBzXAE-sl1m_I4f6us92_GU) [[Slides](https://webengineshackfest.org/2018/slides/web-platform-tests-introduction-by-simon-pieters/)] by _Simon Pieters_
 
 #### CSS / Layout / LayoutNG in Chromium
 * Date & Time: Tuesday, 12:30
