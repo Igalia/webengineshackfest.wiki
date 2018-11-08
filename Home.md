@@ -105,6 +105,7 @@
 
 * **[Web Engines Hackfest 2018](https://blogs.igalia.com/mrego/2018/10/10/web-engines-hackfest-2018/)** by *Manuel Rego* (2018/10/10)
 * **[3 events in a month](https://blogs.igalia.com/dape/2018/10/25/3-events-in-a-month/)** by *José Dapena* (2018/10/25)
+* **[CSS Grid on LayoutNG: a Web Engines Hackfest story](https://blogs.igalia.com/jfernandez/2018/11/07/css-grid-on-layoutng-a-web-engines-hackfest-story/)** by *Javier Fernández* (2018/11/07)
 * **[Post title](#)** by *author* (date)
 * ...
 
