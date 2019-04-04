@@ -15,5 +15,3 @@ TBD
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
 
 ## Sponsors
-
-[![Web Engines Hackfest 2019 Sponsors](http://www.webengineshackfest.org/2019/img/sponsors.png "Web Engines Hackfest 2019 Sponsors")](http://www.webengineshackfest.org/#sponsors)
