@@ -8,7 +8,14 @@
 
 ## Scheduling
 
-TBD
+|              | Mon 14th | Tue 15th | Wed 16th |
+|--------------|----------|----------|----------|
+10:00 - 10:30 | TBD | TBD | TBD
+10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
+13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
+15:00 - 15:30 | TBD | TBD | TBD
+15:30 - 20:30 | **Hacking** | **Hacking**<br>Optional City Tour (18:00-20:00) | **Hacking**
+20:30 - 22:30 | _Pizza_ | _Dinner [Artabria](http://restauranteartabria.com/)_ <br> _Fernando Macías, 28_ | _Free time_ <br> [_Recommended restaurants for dinner_](Recommended-restaurants-in-A-Coruña)
 
 ## IRC channel
 
