@@ -2,10 +2,8 @@
 
 * [A Factoría Verde](https://www.tripadvisor.es/Restaurant_Review-g187507-d9711728-Reviews-A_Factoria_Verde-La_Coruna_Province_of_A_Coruna_Galicia.html): Delicious, creative, and very high-quality vegan food and desserts with Galician and Argentinian influence.
 * [A Nova Lanchiña](https://www.tripadvisor.com/Restaurant_Review-g187507-d3410301-Reviews-A_Nova_Lanchina-La_Coruna_Province_of_A_Coruna_Galicia.html): Galician cuisine (with the famous octopus *á feira*). They have a couple of vegetarian options.
-* [Bio Bania](https://www.tripadvisor.es/Restaurant_Review-g187507-d992593-Reviews-Bio_Bania-La_Coruna_Province_of_A_Coruna_Galicia.html). Organic food restaurant, quite nice selection of dishes. Vegetarian and vegan food.
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html): Tapas bar with a good selection of vegetarian (and a few vegan options).
 * [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html): Thai street food restaurant which can prepare several of their dishes to vegan standards.
-* [Kyoto Galicia](https://www.tripadvisor.es/Restaurant_Review-g187507-d3616887-Reviews-Kyoto_Galicia_Coruna-La_Coruna_Province_of_A_Coruna_Galicia.html): Sushi bar and Japanese style cuisine, with a couple of vegan and vegetarian options.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html): Italian restaurant, vegan pizza avialable.
 * [Lovely Food Cafetería Vitale](https://www.tripadvisor.com/Restaurant_Review-g187507-d13343101-Reviews-Vitale-La_Coruna_Province_of_A_Coruna_Galicia.html): Organic restaurant with many vegan and vegetarian options.
 * [The Black Dog Tavern](https://www.tripadvisor.es/Restaurant_Review-g187507-d11638862-Reviews-The_Black_Dog_Tavern-La_Coruna_Province_of_A_Coruna_Galicia.html): Nice place for beers and food in the old town. They serve dishes with meat and a nice set of vegan ones as well (even some dessert). Just ask the waiter/waitress.
