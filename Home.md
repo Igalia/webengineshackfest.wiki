@@ -79,6 +79,12 @@
 * People: ...
 * Notes: ...
 
+## Sharing taxi from/to A Coruña ariport
+
+| Name | Arrival date & time | Departure date & time |
+|------|---------------------|-----------------------|
+| ... | ... | ... |
+
 ## IRC channel
 
 [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
