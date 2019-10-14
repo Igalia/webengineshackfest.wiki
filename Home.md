@@ -31,7 +31,7 @@
 
 ### WPE
 * Date & Time: TBD
-* People: clopez
+* People: clopez, clord
 * Notes: ...
 
 ### Chromium
