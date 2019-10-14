@@ -27,7 +27,7 @@
 
 ### WPT
 * Date & Time: Mon, 14th - 11:30-12:30
-* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger
+* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger, Oriol
 * Place: Break room
 * Notes: ...
 
