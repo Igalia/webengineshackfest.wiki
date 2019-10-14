@@ -51,7 +51,7 @@
 
 ### CSS/Layout
 * Date & Time: TBD
-* People: mrobinson
+* People: mrobinson, rego
 * Notes: ...
 
 ### Multimedia
@@ -61,22 +61,22 @@
 
 ### WPT
 * Date & Time: TBD
-* People: clopez
+* People: clopez, rego
 * Notes: ...
 
 ### MathML
 * Date & Time: TBD
-* People: ...
+* People: rego
 * Notes: ...
 
 ### LayoutNG
 * Date & Time: TBD
-* People: cbiesinger, mrobinson
+* People: cbiesinger, mrobinson, rego
 * Notes: ...
 
 ### JsDbg
 * Date & Time: TBD
-* People: cbiesinger
+* People: cbiesinger, rego
 * Notes: ...
 
 ## Sharing taxi from/to A Coruña ariport
