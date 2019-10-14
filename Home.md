@@ -71,12 +71,12 @@
 
 ### LayoutNG
 * Date & Time: TBD
-* People: ...
+* People: cbiesinger
 * Notes: ...
 
 ### JsDbg
 * Date & Time: TBD
-* People: ...
+* People: cbiesinger
 * Notes: ...
 
 ## Sharing taxi from/to A Coruña ariport
