@@ -31,16 +31,16 @@
 * Place: Leisure room
 * Notes: ...
 
-### Chromium
-* Date & Time: Mon, 14th - 12:15-13:15
-* People: ...
-* Place: Leisure room
-* Notes: ...
-
 ### WPT
 * Date & Time: Mon, 14th - 11:15-12:15
 * People: clopez, rego
 * Place: Window room
+* Notes: ...
+
+### Chromium
+* Date & Time: Mon, 14th - 12:15-13:15
+* People: ...
+* Place: Leisure room
 * Notes: ...
 
 ### CSS/Layout
@@ -50,7 +50,7 @@
 * Notes: ...
 
 ### WPE
-* Date & Time: TBD
+* Date & Time: Mon, 14th - 15:30-16:30
 * People: clopez, clord
 * Place: Leisure room
 * Notes: ...
