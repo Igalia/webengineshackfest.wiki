@@ -27,7 +27,7 @@
 
 ### WebKitGTK+
 * Date & Time: Mon, 14th - 11:30-12:30
-* People: mrobinson, clopez
+* People: mrobinson, clopez, alex
 * Place: Break room
 * Notes: ...
 
@@ -39,13 +39,13 @@
 
 ### WPE
 * Date & Time: Mon, 14th - 12:30-13:30
-* People: clopez, clord
+* People: clopez, clord, alex
 * Place: Break room
 * Notes: ...
 
 ### WPT
 * Date & Time: Mon, 14th - 12:30-13:30
-* People: clopez, rego
+* People: clopez, rego, alex
 * Place: Window room
 * Notes: ...
 
@@ -71,12 +71,12 @@
 
 ### MathML
 * Date & Time: TBD
-* People: rego
+* People: rego, alex
 * Notes: ...
 
 ### LayoutNG
 * Date & Time: TBD
-* People: cbiesinger, mrobinson, rego
+* People: cbiesinger, mrobinson, rego, alex
 * Notes: ...
 
 ### JsDbg
