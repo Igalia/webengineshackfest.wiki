@@ -38,15 +38,9 @@
 * Notes: ...
 
 ### CSS/Layout
-* Date & Time: Monday 14th, 16:30-17:30
+* Date & Time: Monday 14th, 17:00-18:00
 * People: 
 * Place: Beak room
-* Notes: ...
-
-### Gecko/Servo
-* Date & Time: Monday 14th, 17:30-18:30
-* People: fred, mrobinson
-* Place: Break room
 * Notes: ...
 
 ### WPE
@@ -64,6 +58,12 @@
 ### JavaScript
 * Date & Time: Tuesday 15th, 16:00-17:00
 * People: rkirsling, joyee, ...
+* Place: Break room
+* Notes: ...
+
+### Gecko/Servo
+* Date & Time: Tuesday 15th, 17:00-18:00
+* People: fred, mrobinson
 * Place: Break room
 * Notes: ...
 
