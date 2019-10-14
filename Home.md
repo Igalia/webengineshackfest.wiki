@@ -26,15 +26,21 @@
 * Notes: ...
 
 ### WebKitGTK+
-* Date & Time: Mon, 14th - 11:30-12:30
+* Date & Time: TBD
 * People: mrobinson, clopez, alex
 * Place: Break room
 * Notes: ...
 
 ### Chromium
-* Date & Time: Mon, 14th - 11:30-12:30
+* Date & Time: TBD
 * People: ...
 * Place: Window room
+* Notes: ...
+
+### WPT
+* Date & Time: Mon, 14th - 11:30-12:30
+* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger
+* Place: Break room
 * Notes: ...
 
 ### WPE
@@ -46,12 +52,6 @@
 ### CSS/Layout
 * Date & Time: Mon, 14th - 12:30-13:30
 * People: 
-* Place: Window room
-* Notes: ...
-
-### WPT
-* Date & Time: TBD
-* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger
 * Place: Window room
 * Notes: ...
 
