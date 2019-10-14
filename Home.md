@@ -51,7 +51,7 @@
 
 ### WPT
 * Date & Time: TBD
-* People: clopez, rego, alex, fred, rob, neil(?)
+* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger
 * Place: Window room
 * Notes: ...
 
