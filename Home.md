@@ -26,12 +26,12 @@
 
 ### WebKitGTK+
 * Date & Time: TBD
-* People: mrobinson
+* People: mrobinson, clopez
 * Notes: ...
 
 ### WPE
 * Date & Time: TBD
-* People: ...
+* People: clopez
 * Notes: ...
 
 ### Chromium
@@ -61,7 +61,7 @@
 
 ### WPT
 * Date & Time: TBD
-* People: ...
+* People: clopez
 * Notes: ...
 
 ### MathML
