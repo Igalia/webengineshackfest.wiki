@@ -80,7 +80,8 @@
 * People: cbiesinger, mrobinson, rego, alex, fred
 * Notes: ...
 
-### JsDbg
+### JsDbg (a debugger plugin for GDB/WinDbg/Visual Studio to let you interactively explore data structures such as the DOM tree, layout tree, a11y tree, etc)
+* See screenshots at https://github.com/MicrosoftEdge/JsDbg/blob/master/docs/FEATURES.md
 * Date & Time: TBD
 * People: cbiesinger, rego
 * Notes: ...
