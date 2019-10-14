@@ -44,13 +44,13 @@
 * Notes: ...
 
 ### WPE
-* Date & Time: Mon, 14th - 12:30-13:30
+* Date & Time: TBD
 * People: clopez, clord, alex
 * Place: Break room
 * Notes: ...
 
 ### CSS/Layout
-* Date & Time: Mon, 14th - 12:30-13:30
+* Date & Time: TBD
 * People: 
 * Place: Window room
 * Notes: ...
