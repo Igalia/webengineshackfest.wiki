@@ -45,18 +45,19 @@
 
 ### WPT
 * Date & Time: Mon, 14th - 12:30-13:30
-* People: clopez, rego, alex
+* People: clopez, rego, alex, fred
 * Place: Window room
 * Notes: ...
 
 ### CSS/Layout
 * Date & Time: TBD
+* People: 
 * Place: Window room
 * Notes: ...
 
 ### Gecko/Servo
 * Date & Time: TBD
-* People: ...
+* People: fred 
 * Notes: ...
 
 ### JavaScript
@@ -71,12 +72,12 @@
 
 ### MathML
 * Date & Time: TBD
-* People: rego, alex
+* People: rego, alex, fred
 * Notes: ...
 
 ### LayoutNG
 * Date & Time: TBD
-* People: cbiesinger, mrobinson, rego, alex
+* People: cbiesinger, mrobinson, rego, alex, fred
 * Notes: ...
 
 ### JsDbg
