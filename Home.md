@@ -25,6 +25,17 @@
 * Place: Break room / Window room
 * Notes: ...
 
+### WPT
+* Date & Time: Mon, 14th - 11:30-12:30
+* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger
+* Place: Break room
+* Notes: ...
+
+### MathML
+* Date & Time: Monday 14th, 15:30-16:30
+* People: rego, alex, fred
+* Notes: ...
+
 ### WebKitGTK+
 * Date & Time: TBD
 * People: mrobinson, clopez, alex
@@ -35,12 +46,6 @@
 * Date & Time: TBD
 * People: ...
 * Place: Window room
-* Notes: ...
-
-### WPT
-* Date & Time: Mon, 14th - 11:30-12:30
-* People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger
-* Place: Break room
 * Notes: ...
 
 ### WPE
@@ -68,11 +73,6 @@
 ### Multimedia
 * Date & Time: TBD
 * People: ...
-* Notes: ...
-
-### MathML
-* Date & Time: Monday 14, 15:30-16:00
-* People: rego, alex, fred
 * Notes: ...
 
 ### LayoutNG
