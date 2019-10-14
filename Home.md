@@ -22,37 +22,36 @@
 ### Breakout Template
 * Date & Time: TBD
 * People: ...
-* Place: Leisure room / Window room
+* Place: Break room / Window room
 * Notes: ...
 
 ### WebKitGTK+
-* Date & Time: Mon, 14th - 11:15-12:15
+* Date & Time: Mon, 14th - 11:30-12:30
 * People: mrobinson, clopez
-* Place: Leisure room
-* Notes: ...
-
-### WPT
-* Date & Time: Mon, 14th - 11:15-12:15
-* People: clopez, rego
-* Place: Window room
+* Place: Break room
 * Notes: ...
 
 ### Chromium
-* Date & Time: Mon, 14th - 12:15-13:15
+* Date & Time: Mon, 14th - 11:30-12:30
 * People: ...
-* Place: Leisure room
-* Notes: ...
-
-### CSS/Layout
-* Date & Time: TBD
-* Date & Time: Mon, 14th - 12:15-13:15
 * Place: Window room
 * Notes: ...
 
 ### WPE
-* Date & Time: Mon, 14th - 15:30-16:30
+* Date & Time: Mon, 14th - 12:30-13:30
 * People: clopez, clord
-* Place: Leisure room
+* Place: Break room
+* Notes: ...
+
+### WPT
+* Date & Time: Mon, 14th - 12:30-13:30
+* People: clopez, rego
+* Place: Window room
+* Notes: ...
+
+### CSS/Layout
+* Date & Time: TBD
+* Place: Window room
 * Notes: ...
 
 ### Gecko/Servo
@@ -69,7 +68,6 @@
 * Date & Time: TBD
 * People: ...
 * Notes: ...
-
 
 ### MathML
 * Date & Time: TBD
