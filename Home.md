@@ -73,7 +73,7 @@
 * Notes: ...
 
 ### JsDbg
-* Date & Time: Wednesday 15th, 16:00-17:00
+* Date & Time: Wednesday 16th, 16:00-17:00
 * People: cbiesinger, rego
 * Description: A debugger plugin for GDB/WinDbg/Visual Studio to let you interactively explore data structures such as the DOM tree, layout tree, a11y tree, etc)
 * See screenshots at https://github.com/MicrosoftEdge/JsDbg/blob/master/docs/FEATURES.md
