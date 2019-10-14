@@ -26,7 +26,7 @@
 
 ### WebKitGTK+
 * Date & Time: TBD
-* People: ...
+* People: mrobinson
 * Notes: ...
 
 ### WPE
@@ -51,7 +51,7 @@
 
 ### CSS/Layout
 * Date & Time: TBD
-* People: ...
+* People: mrobinson
 * Notes: ...
 
 ### Multimedia
@@ -71,7 +71,7 @@
 
 ### LayoutNG
 * Date & Time: TBD
-* People: cbiesinger
+* People: cbiesinger, mrobinson
 * Notes: ...
 
 ### JsDbg
