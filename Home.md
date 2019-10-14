@@ -43,15 +43,15 @@
 * Place: Break room
 * Notes: ...
 
-### WPT
+### CSS/Layout
 * Date & Time: Mon, 14th - 12:30-13:30
-* People: clopez, rego, alex, fred
+* People: 
 * Place: Window room
 * Notes: ...
 
-### CSS/Layout
+### WPT
 * Date & Time: TBD
-* People: 
+* People: clopez, rego, alex, fred
 * Place: Window room
 * Notes: ...
 
