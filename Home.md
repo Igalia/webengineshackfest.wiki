@@ -71,7 +71,7 @@
 * Notes: ...
 
 ### MathML
-* Date & Time: TBD
+* Date & Time: Monday 14, 15:30-16:00
 * People: rego, alex, fred
 * Notes: ...
 
