@@ -34,56 +34,54 @@
 ### MathML
 * Date & Time: Monday 14th, 15:30-16:30
 * People: rego, alex, fred
+* Place: Beak room
 * Notes: ...
 
-### WebKitGTK+
-* Date & Time: TBD
-* People: mrobinson, clopez, alex
+### CSS/Layout
+* Date & Time: Monday 14th, 16:30-17:30
+* People: 
+* Place: Beak room
+* Notes: ...
+
+### Gecko/Servo
+* Date & Time: Monday 14th, 17:30-18:30
+* People: fred, mrobinson
 * Place: Break room
 * Notes: ...
 
-### Chromium
-* Date & Time: TBD
-* People: ...
-* Place: Window room
-* Notes: ...
-
 ### WPE
-* Date & Time: TBD
+* Date & Time: Tuesday 15th, 11:00-12:00
 * People: clopez, clord, alex
 * Place: Break room
 * Notes: ...
 
-### CSS/Layout
-* Date & Time: TBD
-* People: 
-* Place: Window room
-* Notes: ...
-
-### Gecko/Servo
-* Date & Time: TBD
-* People: fred 
+### Chromium
+* Date & Time: Tuesday 15th, 12:90-13:00
+* People: ...
+* Place: Break room
 * Notes: ...
 
 ### JavaScript
-* Date & Time: TBD
+* Date & Time: Tuesday 15th, 16:00-17:00
 * People: rkirsling, joyee, ...
+* Place: Break room
+* Notes: ...
+
+### LayoutNG
+* Date & Time: Tuesday 15th, 17:00-18:00
+* People: cbiesinger, mrobinson, rego, alex, fred
+* Notes: ...
+
+### JsDbg
+* Date & Time: Wednesday 15th, 16:00-17:00
+* People: cbiesinger, rego
+* Description: A debugger plugin for GDB/WinDbg/Visual Studio to let you interactively explore data structures such as the DOM tree, layout tree, a11y tree, etc)
+* See screenshots at https://github.com/MicrosoftEdge/JsDbg/blob/master/docs/FEATURES.md
 * Notes: ...
 
 ### Multimedia
 * Date & Time: TBD
 * People: ...
-* Notes: ...
-
-### LayoutNG
-* Date & Time: TBD
-* People: cbiesinger, mrobinson, rego, alex, fred
-* Notes: ...
-
-### JsDbg (a debugger plugin for GDB/WinDbg/Visual Studio to let you interactively explore data structures such as the DOM tree, layout tree, a11y tree, etc)
-* See screenshots at https://github.com/MicrosoftEdge/JsDbg/blob/master/docs/FEATURES.md
-* Date & Time: TBD
-* People: cbiesinger, rego
 * Notes: ...
 
 ## Sharing taxi from/to A Coruña ariport
