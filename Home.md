@@ -43,7 +43,7 @@
 * Place: Beak room
 * Notes: ...
 
-### WPE
+### WebKit (WPE, GTK+, ...)
 * Date & Time: Tuesday 15th, 11:00-12:00
 * People: clopez, clord, alex
 * Place: Break room
