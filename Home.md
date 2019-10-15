@@ -10,7 +10,7 @@
 
 |              | Mon 14th | Tue 15th | Wed 16th |
 |--------------|----------|----------|----------|
-10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"MathML in Browsers"** [[Slides](https://people.igalia.com/fwang/mathml-in-browsers-web-engines-hackfest-2019/slides)] by _Frédéric Wang_ | **"Chromium on Arm:<br>faster, higher and safer"** <br> by _Adenilson Cavalcanti_ & _Dave Rodgman_ | **"about:standardization"** <br> by _Elika J. Etemad_
+10:00 - 10:30 | 10:00-10:15 <br>**"Kick-off Presentation"**<br>by _Martin Robinson_ <hr> 10:15 - 10:45<br> **"MathML in Browsers"** [[Slides](https://people.igalia.com/fwang/mathml-in-browsers-web-engines-hackfest-2019/slides)] by _Frédéric Wang_ | **"Chromium on Arm:<br>faster, higher and safer"** [[Slides](https://webengineshackfest.org/2019/slides/chromium-updates-from-arm-higher-faster-stronger-by-dave-rodgman-and-adenilson-cavalcanti.pdf)]<br> by _Adenilson Cavalcanti_ & _Dave Rodgman_ | **"about:standardization"** <br> by _Elika J. Etemad_
 10:30 - 13:30 | **Hacking** | **Hacking** | **Hacking**
 13:30 - 15:00 | _Lunch_ | _Lunch_ | _Lunch_
 15:00 - 15:30 | **"Implementing Accessibility for Chromium"** [[Slides](https://webengineshackfest.org/2019/slides/implementing-accessibility-for-the-web-platform-by-martin-robinson.pdf)] <br> by _Martin Robinson_ | **"Implementing one feature set<br>in two JavaScript engines"** <br> by _Caio Lima_ & _Joyee Cheung_ | **"Finding browser bugs the easy way"** <br> by _Emilio Cobos Álvarez_
