@@ -68,8 +68,13 @@
 * Notes: ...
 
 ### LayoutNG
-* Date & Time: Tuesday 15th, 17:00-18:00
+* Date & Time: Wednesday 16th, 11:00-12:00
 * People: cbiesinger, mrobinson, rego, alex, fred
+* Notes: ...
+
+### Multimedia
+* Date & Time: Wednesday 16th, 12:00-13:00
+* People: ...
 * Notes: ...
 
 ### JsDbg
@@ -79,9 +84,10 @@
 * See screenshots at https://github.com/MicrosoftEdge/JsDbg/blob/master/docs/FEATURES.md
 * Notes: ...
 
-### Multimedia
-* Date & Time: TBD
-* People: ...
+### rr
+* Date & Time: Wednesday 16th, 17:00-18:00
+* People: rego
+* Description: Lightweight recording & deterministic debugging
 * Notes: ...
 
 ## Sharing taxi from/to A Coruña ariport
