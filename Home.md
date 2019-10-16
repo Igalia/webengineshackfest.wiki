@@ -45,7 +45,7 @@
 
 ### WebKit (WPE, GTK+, ...)
 * Date & Time: Tuesday 15th, 11:00-12:00
-* People: clopez, clord, alex
+* People: clopez, clord, alex, billming
 * Place: Break room
 * Notes: ...
 
@@ -57,7 +57,7 @@
 
 ### JavaScript
 * Date & Time: Tuesday 15th, 16:00-17:00
-* People: rkirsling, joyee, fred, ...
+* People: rkirsling, joyee, fred, billming
 * Place: Break room
 * Notes: ...
 
@@ -74,7 +74,7 @@
 
 ### Multimedia
 * Date & Time: Wednesday 16th, 12:00-13:00
-* People: ...
+* People: billming
 * Notes: ...
 
 ### JsDbg
