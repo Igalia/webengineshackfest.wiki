@@ -61,12 +61,6 @@
 * Place: Break room
 * Notes: ...
 
-### Gecko/Servo
-* Date & Time: Tuesday 15th, 17:00-18:00
-* People: fred, mrobinson
-* Place: Break room
-* Notes: ...
-
 ### LayoutNG
 * Date & Time: Wednesday 16th, 11:00-12:00
 * People: cbiesinger, mrobinson, rego, alex, fred
@@ -75,6 +69,12 @@
 ### Multimedia
 * Date & Time: Wednesday 16th, 12:00-13:00
 * People: billming
+* Notes: ...
+
+### Gecko/Servo
+* Date & Time: Wednesday 16th, 13:00-13:30
+* People: fred, mrobinson
+* Place: Break room
 * Notes: ...
 
 ### JsDbg
