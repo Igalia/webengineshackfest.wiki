@@ -23,72 +23,64 @@
 * Date & Time: TBD
 * People: ...
 * Place: Break room / Window room
-* Notes: ...
 
 ### WPT
 * Date & Time: Mon, 14th - 11:30-12:30
 * People: clopez, rego, alex, fred, rob, neil(?), jgraham, gsnedders, Ms2ger, Oriol
 * Place: Break room
-* Notes: ...
 
 ### MathML
 * Date & Time: Monday 14th, 15:30-16:30
 * People: rego, alex, fred
 * Place: Beak room
-* Notes: ...
 
 ### CSS/Layout
 * Date & Time: Monday 14th, 17:00-18:00
 * People: 
 * Place: Beak room
-* Notes: ...
 
 ### WebKit (WPE, GTK+, ...)
 * Date & Time: Tuesday 15th, 11:00-12:00
 * People: clopez, clord, alex, billming
 * Place: Break room
-* Notes: ...
 
 ### Chromium
 * Date & Time: Tuesday 15th, 12:00-13:00
 * People: ...
 * Place: Break room
-* Notes: ...
 
 ### JavaScript
 * Date & Time: Tuesday 15th, 16:00-17:00
 * People: rkirsling, joyee, fred, billming
 * Place: Break room
-* Notes: ...
 
 ### LayoutNG
 * Date & Time: Wednesday 16th, 11:00-12:00
 * People: cbiesinger, mrobinson, rego, alex, fred
-* Notes: ...
 
 ### Multimedia
 * Date & Time: Wednesday 16th, 12:00-13:00
 * People: billming
-* Notes: ...
 
 ### Gecko/Servo
 * Date & Time: Wednesday 16th, 13:00-13:30
 * People: fred, mrobinson
 * Place: Break room
-* Notes: ...
 
 ### JsDbg
 * Date & Time: Wednesday 16th, 16:00-17:00
 * People: cbiesinger, rego
 * Description: A debugger plugin for GDB/WinDbg/Visual Studio to let you interactively explore data structures such as the DOM tree, layout tree, a11y tree, etc)
 * See screenshots at https://github.com/MicrosoftEdge/JsDbg/blob/master/docs/FEATURES.md
-* Notes: ...
 
 ### rr
 * Date & Time: Wednesday 16th, 17:00-18:00
 * People: rego
 * Description: Lightweight recording & deterministic debugging
-* Notes: ...
+
+## Reports
+
+* **Title** by *name* (date)
 
 ## IRC channel
 
