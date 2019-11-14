@@ -80,6 +80,7 @@
 
 ## Reports
 
+* **[Web Engines Hackfest 2019](https://blogs.igalia.com/mrego/2019/11/14/web-engines-hackfest-2019/)** by *Manuel Rego* (2019/11/14)
 * **Title** by *name* (date)
 
 ## IRC channel
