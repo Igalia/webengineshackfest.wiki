@@ -6,11 +6,11 @@
 * [A Nova Lanchiña](https://www.tripadvisor.com/Restaurant_Review-g187507-d3410301-Reviews-A_Nova_Lanchina-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.2km): Galician cuisine (with the famous octopus *á feira*). They have a couple of vegetarian options.
 * [Breen's Tavern](https://www.tripadvisor.es/Restaurant_Review-g187507-d4995488-Reviews-The_Breen_s_Tavern-La_Coruna_Province_of_A_Coruna_Galicia.html) (3.4km): The tavern has a good offering of drinks (beer, wine, soft-drinks) and tapas.
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html) (2.9km): Tapas bar with a good selection of vegetarian (and a few vegan options).
-* [Comarea](https://www.tripadvisor.es/Restaurant_Review-g187507-d3166462-Reviews-Comarea-La_Coruna_Province_of_A_Coruna_Galicia.html) (800m): Galician food.
+* [Comarea](https://www.tripadvisor.es/Restaurant_Review-g187507-d3166462-Reviews-Comarea-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Galician food.
 * [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html) (2.7km): Thai street food restaurant which can prepare several of their dishes to vegan standards.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html) (3.3km): Italian restaurant, vegan pizza avialable.
 * [Lovely Food Cafetería Vitale](https://www.tripadvisor.com/Restaurant_Review-g187507-d13343101-Reviews-Vitale-La_Coruna_Province_of_A_Coruna_Galicia.html) (2km): Organic restaurant with many vegan and vegetarian options.
-* [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (800m): Indian food.
+* [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Indian food.
 * [Nakama Sushi Fusion](https://www.tripadvisor.es/Restaurant_Review-g187507-d15244623-Reviews-Nakama_Sushi_Fusion-La_Coruna_Province_of_A_Coruna_Galicia.html): Japanese food.
 * [O Fieital](https://www.tripadvisor.es/Restaurant_Review-g187507-d4606650-Reviews-O_Fieital-La_Coruna_Province_of_A_Coruna_Galicia.html) (1km): Galician food.
 * [O Lagar da Estrella](https://www.tripadvisor.es/Restaurant_Review-g187507-d8556465-Reviews-O_Lagar_da_Estrella-La_Coruna_Province_of_A_Coruna_Galicia.html) (2.8km): Informal and tasty cuisine in the lively Rúa Estrella with indoor and outdoor terrace.
