@@ -16,4 +16,4 @@ TBD
 
 ## Sponsors
 
-TBD
+[![Web Engines Hackfest 2020 Sponsors](http://www.webengineshackfest.org/2020/img/sponsors.png "Web Engines Hackfest 2020 Sponsors")](http://www.webengineshackfest.org/2020/#sponsors)
