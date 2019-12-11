@@ -19,5 +19,3 @@
 * [Taj Mahal](https://www.tripadvisor.es/Restaurant_Review-g187507-d5776179-Reviews-Taj_Mahal-La_Coruna_Province_of_A_Coruna_Galicia.html) (3km): Indian cuisine. They serve meat but have vegan options (confirm with the waiter/waitress). Near the promenade and close to the soccer stadium.
 * [Thai Market](https://www.tripadvisor.es/Restaurant_Review-g187507-d9751026-Reviews-Thai_Market-La_Coruna_Province_of_A_Coruna_Galicia.html) (2.9km): Thai restaurant serving meat and some vegan options available or things that can be made vegan (sometimes you need to insist the waiter/waitress to confirm you're not getting animal products).
 * [Valentín](https://www.tripadvisor.es/Restaurant_Review-g1768740-d7215332-Reviews-Valentin-Province_of_A_Coruna_Galicia.html) (3.3km): Trendy cafe with sandwiches, salads, spreads and a few other dishes. There are several vegan options in the menu.
-
-*Note: All of them have vegan food options.*
