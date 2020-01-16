@@ -1,5 +1,3 @@
-# MathML Conference 2020
-
 ## Introduction
 
 The [Web Engines Hackfest](https://webengineshackfest.org) brings together people working on the different browsers and related standards. This year, the event will take place from May 18th to May 20th and be hosted in A Coruña, Spain. The first day will consist primarily of presentations and lightning talks while the rest of the event will have an unconference format.
