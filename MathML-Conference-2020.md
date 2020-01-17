@@ -85,3 +85,16 @@ TODO
 ### May 20
 
 TODO
+
+## Former events
+
+### June 28-30, 2002 (Illinois)
+
+[W3C announcement](https://www.w3.org/blog/news/archives/2113)
+[report by Max Froumentin](https://www.w3.org/People/maxf/papers/mathmlconf.html)
+
+### October 30, 2000 (Illinois)
+
+[report by Wolfram](https://company.wolfram.com/announcements/2000/first-mathml-conference-signifies-coming-of-age/)
+[report by Roger B. Sidje](https://developer.mozilla.org/en-US/docs/Mozilla/MathML_Project/Updates/The_First_International_MathML_Conference_(October_2000))
+[report by Pam Bishop](https://www.advance-he.ac.uk/knowledge-hub/report-mathml-conference)
