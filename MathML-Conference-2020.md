@@ -31,7 +31,7 @@ Below are some ideas. Feel free to add more ideas so that we can organize the sc
 #### Standards
 
 * Introduction speech by Brenna -- welcome, review of Igalia's activities and status of MathML fundraising. 
-* MathML Community Group by ??? -- presentation of the achievements, current activities and future plans. 
+* MathML Community Group by Neil -- presentation of the achievements, current activities and future plans. 
 * MathML and HTML by Brian -- review of web technologies and their relation with MathML.
 * ARIA WG?
 * Publishing Working Group?
@@ -66,6 +66,7 @@ Below are some ideas. Feel free to add more ideas so that we can organize the sc
 
 ### Collaboration
 
+* Charter for a WG
 * Polyfills and extensions for MathML (elementary math, removed features, etc)
 * WPTs for MathML Core - [ideas](https://github.com/mathml-refresh/mathml-refresh.github.io/wiki/Web-Platform-Tests)
 * Browser development (Blink, WebKit, Gecko) 
