@@ -9,6 +9,7 @@
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html) (2.9km): Tapas bar with a good selection of vegetarian (and a few vegan options).
 * [Comarea](https://www.tripadvisor.es/Restaurant_Review-g187507-d3166462-Reviews-Comarea-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Galician food.
 * [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html) (2.7km): Thai street food restaurant which can prepare several of their dishes to vegan standards.
+* [El de Alberto](https://www.tripadvisor.es/Restaurant_Review-g187507-d2187063-Reviews-El_De_Alberto-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Contemporaneous Galician food.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html) (3.3km): Italian restaurant, vegan pizza avialable.
 * [Lovely Food Cafetería Vitale](https://www.tripadvisor.com/Restaurant_Review-g187507-d13343101-Reviews-Vitale-La_Coruna_Province_of_A_Coruna_Galicia.html) (2km): Organic restaurant with many vegan and vegetarian options.
 * [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Indian food.
