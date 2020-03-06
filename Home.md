@@ -4,7 +4,7 @@
 
 **Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
-**Dates**: 18-20 May 2020
+**Dates**: ~~18-20 May 2020~~
 
 ## Scheduling
 
