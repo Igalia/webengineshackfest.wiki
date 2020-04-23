@@ -1,3 +1,13 @@
+**Web Engines Hackfest 2020 Cancellation**
+
+**Unfortunately, given the uncertainty surrounding coronavirus (COVID-19), we're sad to announce that we have to cancel the event in May.**
+
+**We don't know yet if we're going to re-schedule the hackfest to fall, skip 2020 altogether, or find some creative solution. But we plan to make a public announcement about the final resolution regarding this year's hackfest as soon as we have a better understanding of the situation.**
+
+**Sorry for the bad news.**
+
+-----------------------
+
 ## Introduction
 
 The [Web Engines Hackfest](https://webengineshackfest.org) brings together people working on the different browsers and related standards. This year, the event will take place from May 18th to May 20th and be hosted in A Coruña, Spain. The first day will consist primarily of presentations and lightning talks while the rest of the event will have an unconference format.
