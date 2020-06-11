@@ -1,4 +1,4 @@
-# Web Engines Hackfest 2020
+# Web Engines Hackfest ~~2020~~
 
 **URL**: http://www.webengineshackfest.org/2020
 
