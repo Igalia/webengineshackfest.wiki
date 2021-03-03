@@ -76,20 +76,49 @@ This breakout session will cover the following topics:
 * **32-bits JSC**: Discussion of current support of 32-bits on JSC, including new features to be delivered, optimizations like PIC support for LLInt, and Fuzzing.
 
 
-### WebAssembly ([registration form]())
+### WebAssembly ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WebAssembly))
 
 *WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
 
 * Date: TBD
 * Time: TBD
 
+You're encouraged to attend this session if:
+* You are involved in the development of **WebAssembly devtools**.
+* You are participant or interested in participating in **implementation of WebAssembly runtimes**.
+* Interested in the **design and future of WebAssembly proposals**.
+* Interested in using WebAssembly as a **target compilation language**.
+* Interested in using WebAssembly as an **embedding language**.
 
-### WPE WebKit ([registration form]())
+This breakout session will cover the following topics:
+* Wasm **proposal implementations** in Web engines.
+* Wasm **tool ecosystem** (wabt/wasp, binaryen, AssemblyScript, ...).
+* Wasm **proposals in the pipeline** (interface types, GC, typed function references, etc.).
+
+
+### WPE WebKit ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WPE+WebKit))
 
 *Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
 
 * Date: TBD
 * Time: TBD
+
+You're encouraged to attend this session if:
+* You are a **WebKit developer** working on WPE.
+* You are interested in WebKit, **IoT** and **embedded** systems.
+* You need to **port WPE** to a new architecture.
+* You need to run a **web application** as a kiosk.
+
+This breakout session will cover the following topics:
+* Review the **state of the union** and Technical Roadmap for 2021.
+* **Test Automation and WebDriver**: Review latest achievements regarding functional testing within WPE (Selenium and WebDriver).
+* **Quality Assurance**: What are we doing regarding test coverage, continuous integration and metrics.
+* **JSC support**: Review of JSC state in different embedded architectures (ARMv7, MIPS) and future plans.
+* **Embedded**: Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios.
+* **Graphics**: Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization.
+* **Networking**: Discussion about networking layer (libsoup3.0, HTTP2.0) and future goals (HTTP3.0, other IETF standards).
+* Discussion of other **mid** and **long term goals**.
+* Wrap up and **conclusions**.
 
 
 ## IRC channel
