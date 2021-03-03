@@ -57,12 +57,23 @@ You're encouraged to attend this session if you're interested in:
 In this session we'll design a testsuite to create **automated web accessibility tests (ARIA/HTML)** which can be run in any browser on all major platforms (windows:ia2-uia/macos/linux:at-spi).
 
 
-### JavaScript ([registration form]())
+### JavaScript ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=JavaScript))
 
 *Discussion forum about new features for JavaScript and future state of 32-bits support on JSC.*
 
 * Date: TBD
 * Time: TBD
+
+You're encouraged to attend this session if:
+* You are a **JavaScript developer**.
+* You are a **JavaScript Engine developer**.
+* You are interested in the **future of JavaScript**.
+* You are interested into **JSC 32-bits support**.
+
+This breakout session will cover the following topics:
+* **JavaScript proposals**: Discussion about current JS proposals being worked by TC39 delegates. This list includes, but not limited to: TypedObjects, Decimal, Temporal, Modules, Class features, Record and Tuples.
+* **Node.js**: Discussion of optimizations on startup time and memory improvements for the runtime. In addition, open discussion about directions the platform.
+* **32-bits JSC**: Discussion of current support of 32-bits on JSC, including new features to be delivered, optimizations like PIC support for LLInt, and Fuzzing.
 
 
 ### WebAssembly ([registration form]())
