@@ -11,46 +11,74 @@
 
 ## Scheduling - Breakout Sessions
 
-### Chromium Embedders
+### Chromium Embedders ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Chromium+Embedders))
 
-Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.
+*Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.*
 
-Date & Time: TBD.
+* Date: TBD
+* Time: TBD
 
+You're encouraged to attend this session if:
+* You are a **Chromium developer** working on embedders like CEF, Electron, and others.
+* You are interested in **browsers development**, **Chromium**, or **web engines development**.
+* You need to use **Chromium** or its **embedders** in your project.
 
-### Chromium Ozone
-
-Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.
-
-Date & Time: TBD.
-
-
-### Crossbrowser Accessibility Platform Testsuite
-
-Discussion and brainstorming to find a solution.
-
-Date & Time: TBD.
+This breakout session will cover the following topics:
+* How Chromium can improve to ease maintenance of **CEF**, **Electron** and **other embedders**.
+* Possible future directions Chromium should take from embedders' point of view.
 
 
-### JavaScript
+### Chromium Ozone ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Chromium+Ozone))
 
-Discussion forum about new features for JavaScript and future state of 32-bits support on JSC.
+*Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.*
 
-Date & Time: TBD.
+* Date: TBD
+* Time: TBD
+
+You're encouraged to attend this session if:
+* You **port Chromium** to some new architecture.
+* You need to improve the existing **Ozone** platform implementations.
+
+In this session we'll discuss the minimal **Ozone implementation**: what is absolutely needed when porting Chromium to a completely new platform. We will use the existing implementations for reference.
 
 
-### WebAssembly
+### Crossbrowser Accessibility Platform Testsuite ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Crossbrowser+Accessibility+Platform+Testsuite))
 
-WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.
+*Discussion and brainstorming to find a solution.*
 
-Date & Time: TBD.
+* Date: TBD
+* Time: TBD
+
+You're encouraged to attend this session if you're interested in:
+* **Preventing accessibility regressions** in your browsers.
+* Verifying accessibility spec implementations (**standards testing**).
+* **Ensuring interoperability** by comparing presentation by assistive technologies on a variety of operating systems, screen readers, and browsers.
+
+In this session we'll design a testsuite to create **automated web accessibility tests (ARIA/HTML)** which can be run in any browser on all major platforms (windows:ia2-uia/macos/linux:at-spi).
 
 
-### WPE WebKit
+### JavaScript ([registration form]())
 
-Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.
+*Discussion forum about new features for JavaScript and future state of 32-bits support on JSC.*
 
-Date & Time: TBD.
+* Date: TBD
+* Time: TBD
+
+
+### WebAssembly ([registration form]())
+
+*WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
+
+* Date: TBD
+* Time: TBD
+
+
+### WPE WebKit ([registration form]())
+
+*Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
+
+* Date: TBD
+* Time: TBD
 
 
 ## IRC channel
