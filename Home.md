@@ -6,6 +6,8 @@
 
 **Dates**: Weeks 18 & 19 May 2021
 
+**Registration form**: https://forms.gle/CLAjEVEWouTdAFux6
+
 
 ## Scheduling - Breakout Sessions
 
