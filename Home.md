@@ -42,7 +42,7 @@ You're encouraged to attend this session if:
 In this session we'll discuss the minimal **Ozone implementation**: what is absolutely needed when porting Chromium to a completely new platform. We will use the existing implementations for reference.
 
 
-### Crossbrowser Accessibility Platform Testsuite ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Crossbrowser+Accessibility+Platform+Testsuite))
+### Cross-browser Accessibility Platform Testsuite ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Cross-browser+Accessibility+Platform+Testsuite))
 
 *Discussion and brainstorming to find a solution.*
 
