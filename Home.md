@@ -8,6 +8,10 @@
 
 **Registration form**: https://forms.gle/CLAjEVEWouTdAFux6
 
+**IRC channel**: [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
+
+**Matrix room**: `webengineshackfest:org`
+
 
 ## Scheduling - Breakout Sessions
 
@@ -120,10 +124,6 @@ This breakout session will cover the following topics:
 * Discussion of other **mid** and **long term goals**.
 * Wrap up and **conclusions**.
 
-
-## IRC channel
-
-[`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
 
 ## Sponsors
 
