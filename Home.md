@@ -10,7 +10,7 @@
 
 **IRC channel**: [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
 
-**Matrix room**: `webengineshackfest:matrix.org`
+**Matrix room**: [`webengineshackfest:matrix.org`](https://matrix.to/#/#webengineshackfest:matrix.org)
 
 
 ## Scheduling - Breakout Sessions
