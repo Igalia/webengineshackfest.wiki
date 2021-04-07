@@ -4,7 +4,7 @@
 
 **Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
-**Dates**: Weeks 18 & 19 May 2021
+**Dates**: 3-14 May 2021
 
 **Registration form**: https://forms.gle/CLAjEVEWouTdAFux6
 
