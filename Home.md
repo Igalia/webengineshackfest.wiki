@@ -4,7 +4,7 @@
 
 **Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
-**Dates**: 3-14 May 2021
+**Dates**: 3-11 May 2021
 
 **Registration form**: https://forms.gle/CLAjEVEWouTdAFux6
 
@@ -13,7 +13,22 @@
 **Matrix room**: [`webengineshackfest:matrix.org`](https://matrix.to/#/#webengineshackfest:matrix.org)
 
 
-## Scheduling - Breakout Sessions
+## Scheduling
+
+### Week 18
+
+|              | Mon 3rd | Tue 4th | Wed 5th | Thu 6th |
+|--------------|---------|---------|---------|---------|
+| 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone-registration-form) | | |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form) | | [JavaScript](#javascript-registration-form) | [WebAssembly](#webassembly-registration-form) |
+
+### Week 19
+
+|              | Mon 10th | Tue 11th |
+|--------------|----------|----------|
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form) | [WPE WebKit](#wpe-webkit-registration-form) |
+
+## Breakout Sessions
 
 ### Chromium Embedders ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Chromium+Embedders))
 
