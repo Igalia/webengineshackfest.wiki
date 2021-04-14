@@ -34,8 +34,7 @@
 
 *Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.*
 
-* Date: TBD
-* Time: TBD
+* Date & Time: [May 3rd 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210503T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are a **Chromium developer** working on embedders like CEF, Electron, and others.
@@ -51,8 +50,7 @@ This breakout session will cover the following topics:
 
 *Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.*
 
-* Date: TBD
-* Time: TBD
+* Date & Time: [May 4th 13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210504T1300) (06:00 PDT, 15:00 CEST, 22:00 JST)
 
 You're encouraged to attend this session if:
 * You **port Chromium** to some new architecture.
@@ -65,8 +63,7 @@ In this session we'll discuss the minimal **Ozone implementation**: what is abso
 
 *Discussion and brainstorming to find a solution.*
 
-* Date: TBD
-* Time: TBD
+* Date & Time: [May 10th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210510T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if you're interested in:
 * **Preventing accessibility regressions** in your browsers.
@@ -80,8 +77,7 @@ In this session we'll design a testsuite to create **automated web accessibility
 
 *Discussion forum about new features for JavaScript and future state of 32-bits support on JSC.*
 
-* Date: TBD
-* Time: TBD
+* Date & Time: [May 5th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210505T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are a **JavaScript developer**.
@@ -99,8 +95,7 @@ This breakout session will cover the following topics:
 
 *WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
 
-* Date: TBD
-* Time: TBD
+* Date & Time: [May 6th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210506T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are involved in the development of **WebAssembly devtools**.
@@ -119,8 +114,7 @@ This breakout session will cover the following topics:
 
 *Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
 
-* Date: TBD
-* Time: TBD
+* Date & Time: [May 11th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210511T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are a **WebKit developer** working on WPE.
