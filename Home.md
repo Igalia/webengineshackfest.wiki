@@ -20,7 +20,7 @@
 |              | Mon 3rd | Tue 4th | Wed 5th | Thu 6th |
 |--------------|---------|---------|---------|---------|
 | 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone-registration-form) | | |
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form) | | [JavaScript](#javascript-registration-form) | [WebAssembly](#webassembly-registration-form) |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form) | | [WebAssembly](#webassembly-registration-form) | [JavaScript](#javascript-registration-form) |
 
 ### Week 19
 
@@ -77,7 +77,7 @@ In this session we'll design a testsuite to create **automated web accessibility
 
 *Discussion forum about new features for JavaScript and future state of 32-bits support on JSC.*
 
-* Date & Time: [May 5th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210505T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Date & Time: [May 6th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210506T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are a **JavaScript developer**.
@@ -95,7 +95,7 @@ This breakout session will cover the following topics:
 
 *WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
 
-* Date & Time: [May 6th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210506T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Date & Time: [May 5th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210505T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are involved in the development of **WebAssembly devtools**.
