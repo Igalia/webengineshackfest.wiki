@@ -126,7 +126,6 @@ This breakout session will cover the following topics:
 * Review the **state of the union** and Technical Roadmap for 2021.
 * **Test Automation and WebDriver**: Review latest achievements regarding functional testing within WPE (Selenium and WebDriver).
 * **Quality Assurance**: What are we doing regarding test coverage, continuous integration and metrics.
-* **JSC support**: Review of JSC state in different embedded architectures (ARMv7, MIPS) and future plans.
 * **Embedded**: Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios.
 * **Graphics**: Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization.
 * **Networking**: Discussion about networking layer (libsoup3.0, HTTP2.0) and future goals (HTTP3.0, other IETF standards).
