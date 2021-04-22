@@ -75,7 +75,7 @@ In this session we'll design a testsuite to create **automated web accessibility
 
 ### JavaScript ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=JavaScript))
 
-*Discussion forum about new features for JavaScript and future state of 32-bits support on JSC.*
+*Discussion forum about new features for JavaScript.*
 
 * Date & Time: [May 6th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210506T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
@@ -83,13 +83,17 @@ You're encouraged to attend this session if:
 * You are a **JavaScript developer**.
 * You are a **JavaScript Engine developer**.
 * You are interested in the **future of JavaScript**.
-* You are interested into **JSC 32-bits support**.
 
-This breakout session will cover the following topics:
-* **JavaScript proposals**: Discussion about current JS proposals being worked by TC39 delegates. This list includes, but not limited to: TypedObjects, Decimal, Temporal, Modules, Class features, Record and Tuples.
-* **Node.js**: Discussion of optimizations on startup time and memory improvements for the runtime. In addition, open discussion about directions the platform.
-* **32-bits JSC**: Discussion of current support of 32-bits on JSC, including new features to be delivered, optimizations like PIC support for LLInt, and Fuzzing.
+Agenda for this breakout session (all times are UTC):
 
+* 16:00 - 16:10 Introduction to the breakout session
+* 16:10 - 17:00 JavaScript Intl features BoF
+* 17:00 - 17:10 Break
+* 17:10 - 18:00 Record and Tuples discussion
+* 18:00 - 18:10 Break
+* 18:10 - 19:00 Realms discussion
+* 19:00 - 19:10 Break
+* 19:10 - 20:00 Decimal discussion
 
 ### WebAssembly ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WebAssembly))
 
