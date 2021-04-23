@@ -19,14 +19,14 @@
 
 |              | Mon 3rd | Tue 4th | Wed 5th | Thu 6th |
 |--------------|---------|---------|---------|---------|
-| 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone-registration-form) | | |
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form) | | [WebAssembly](#webassembly-registration-form)<br>3 hours | [JavaScript](#javascript-registration-form)<br>4 hours |
+| 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone-registration-form)<br>2 hours | | |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form)<br>2 hours | | [WebAssembly](#webassembly-registration-form)<br>3 hours | [JavaScript](#javascript-registration-form)<br>4 hours |
 
 ### Week 19
 
 |              | Mon 10th | Tue 11th |
 |--------------|----------|----------|
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form)<br>1.5 hours | [WPE WebKit](#wpe-webkit-registration-form) |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form)<br>1.5 hours | [WPE WebKit](#wpe-webkit-registration-form)<br>4 hours |
 
 ## Breakout Sessions
 
@@ -34,7 +34,7 @@
 
 *Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.*
 
-* Date & Time: [May 3rd 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210503T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Date & Time: [May 3rd 16:00-18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210503T1600) (09:00-11:00 PDT, 18:00-20:00 CEST, 01:00-03:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are a **Chromium developer** working on embedders like CEF, Electron, and others.
@@ -50,7 +50,7 @@ This breakout session will cover the following topics:
 
 *Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.*
 
-* Date & Time: [May 4th 13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210504T1300) (06:00 PDT, 15:00 CEST, 22:00 JST)
+* Date & Time: [May 4th 13:00-15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210504T1300) (06:00-08:00 PDT, 15:00-17:00 CEST, 22:00-00:00 JST)
 
 You're encouraged to attend this session if:
 * You **port Chromium** to some new architecture.
@@ -131,7 +131,7 @@ Good WebAssembly unconference session topics include:
 
 *Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
 
-* Date & Time: [May 11th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210511T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Date & Time: [May 11th 16:00-20:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210511T1600) (09:00-13:00 PDT, 18:00-22:00 CEST, 01:00-05:00 JST next day)
 
 You're encouraged to attend this session if:
 * You are a **WebKit developer** working on WPE.
