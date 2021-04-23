@@ -101,18 +101,23 @@ Agenda for this breakout session (all times are UTC):
 
 * Date & Time: [May 5th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210505T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
 
-You're encouraged to attend this session if:
-* You are involved in the development of **WebAssembly devtools**.
-* You are participant or interested in participating in **implementation of WebAssembly runtimes**.
-* Interested in the **design and future of WebAssembly proposals**.
-* Interested in using WebAssembly as a **target compilation language**.
-* Interested in using WebAssembly as an **embedding language**.
+This year's WebAssembly session of the Web Engines hackfest is new!  Participants to the previous hackfest editions have really appreciated the implementor-focused opportunity to move forward cross-cutting concerns such as in-development standards, or feature implementation in subsystems requiring coordination between many people.  We hope to bring this collaborative experience to people working in the WebAssembly domain.
 
-This breakout session will cover the following topics:
+We currently have about 30 people signed up to attend from a dozen organizations, including implementors, embedders, standards people, and researchers: a good mix that should provoke fruitful conversations.  If you produce or consume WebAssembly, join us at the event by filling out the [registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WebAssembly).
+
+The WebAssembly day will start with two invited talks:
+
+ * **Ryan Hunt** from Mozilla will briefly present SpiderMonkey's wasm implementation and then do a deep dive into optimizing calls across the Wasm/JS boundary.
+ * **Conrad Watt** from Peterhouse, University of Cambridge will present the "multiloop" proposal, which aims to make WebAssembly more amenable to conventional code generators.
+
+Talk times are still TBD but will be between 16h and 17h UTC.
+
+We'll then follow with a two-hour attendee-driven unconference between 17h and 19h UTC, as in previous hackfest editions.  After starting with a quick round of introductions where attendees mention areas they would like to discuss, we'll splat those sessions across the available time, assigning leaders and scribes for those sessions.  Two hours from the start, we'll regroup for summary presentations.
+
+Good WebAssembly unconference session topics include:
 * Wasm **proposal implementations** in Web engines.
 * Wasm **tool ecosystem** (wabt/wasp, binaryen, AssemblyScript, ...).
 * Wasm **proposals in the pipeline** (interface types, GC, typed function references, etc.).
-
 
 ### WPE WebKit ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WPE+WebKit))
 
