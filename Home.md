@@ -141,7 +141,7 @@ You're encouraged to attend this session if:
 
 This breakout session will cover the following topics:
 
-| Time  | Talk                          | Description |
+| Time  | Topic                         | Description |
 | ----- | ----------------------------- | ----------- |         
 | 18:00 | State of the Union            | Review WPE status & Technical Roadmap 2021 |
 | 18:30 | Test Automation and WebDriver | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
