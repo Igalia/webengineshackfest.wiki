@@ -20,13 +20,13 @@
 |              | Mon 3rd | Tue 4th | Wed 5th | Thu 6th |
 |--------------|---------|---------|---------|---------|
 | 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone-registration-form) | | |
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form) | | [WebAssembly](#webassembly-registration-form) | [JavaScript](#javascript-registration-form) |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form) | | [WebAssembly](#webassembly-registration-form)<br>3 hours | [JavaScript](#javascript-registration-form)<br>4 hours |
 
 ### Week 19
 
 |              | Mon 10th | Tue 11th |
 |--------------|----------|----------|
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form) | [WPE WebKit](#wpe-webkit-registration-form) |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form)<br>1.5 hours | [WPE WebKit](#wpe-webkit-registration-form) |
 
 ## Breakout Sessions
 
