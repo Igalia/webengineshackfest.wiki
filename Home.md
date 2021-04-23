@@ -144,7 +144,7 @@ This breakout session will cover the following topics:
 | Time  | Topic                         | Description |
 | ----- | ----------------------------- | ----------- |         
 | 18:00 | State of the Union            | Review WPE status & Technical Roadmap 2021 |
-| 18:30 | Test Automation and WebDriver | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
+| 18:45 | Test Automation and WebDriver | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
 | 19:00 | Quality Assurance             | What are we doing regarding test coverage, continuous integration and metrics |
 | 19:30 | Break                         | Break |
 | 19:45 | Embedded                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
