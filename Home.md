@@ -26,7 +26,7 @@
 
 |              | Mon 10th | Tue 11th |
 |--------------|----------|----------|
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form)<br>1.5 hours | [WPE WebKit](#wpe-webkit-registration-form)<br>4 hours |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form)<br>1.5 hours | [WPE WebKit](#wpe-webkit-registration-form)<br>3 hours |
 
 ## Breakout Sessions
 
