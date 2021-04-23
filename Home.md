@@ -149,9 +149,8 @@ This breakout session will cover the following topics:
 | 19:30 | Break                         | Break |
 | 19:45 | Embedded                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
 | 20:15 | Graphics                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
-| 20:45 | Networking                    | Discussion about networking layer (libsoup3.0, HTTP2.0) and future goals (HTTP3.0, other IETF standards) |
-| 21:15 | Break                         | Break |
-| 21:30 | Conclusions                   | Discussion of other topics, summary & conclussions |
+| 20:45 | Break                         | Break |
+| 21:00 | Conclusions                   | Discussion of other topics, summary & conclussions |
 
 ## Sponsors
 
