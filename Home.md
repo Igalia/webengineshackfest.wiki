@@ -63,7 +63,7 @@ In this session we'll discuss the minimal **Ozone implementation**: what is abso
 
 *Discussion and brainstorming to find a solution.*
 
-* Date & Time: [May 10th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210510T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Date & Time: [May 10th 16:00-17:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210510T1600) (09:00-10:30 PDT, 18:00-19:30 CEST, 01:00-02:30 JST next day)
 
 You're encouraged to attend this session if you're interested in:
 * **Preventing accessibility regressions** in your browsers.
@@ -71,6 +71,8 @@ You're encouraged to attend this session if you're interested in:
 * **Ensuring interoperability** by comparing presentation by assistive technologies on a variety of operating systems, screen readers, and browsers.
 
 In this session we'll design a testsuite to create **automated web accessibility tests (ARIA/HTML)** which can be run in any browser on all major platforms (windows:ia2-uia/macos/linux:at-spi).
+
+The session will start with a talk from **Alex Surkov** on the topic, and then will move into a brainstorming informal discussion.
 
 
 ### JavaScript ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=JavaScript))
