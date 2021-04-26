@@ -61,9 +61,11 @@ In this session we'll discuss the minimal **Ozone implementation**: what is abso
 Provisional agenda for this breakout session (all times are UTC):
 
 * 13:00 - 13:10 Introduction
-* 13:10 - ??:?? Alex and Maksim from Igalia will tell (at very high level) what is Ozone, what benefits it gives, and what were the major challenges that we had while implementing Wayland and X11 platforms.
-* ??:?? - ??:?? Alex and Maksim from Igalia will tell what are the essential parts of the implementation.
-* Rest of the time: discussion?
+* 13:10 - 13:40 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland
+* 13:40 - 13:50 Break
+* 13:50 - 14:10 Essential parts to implement own Ozone backend.
+* 14:10 - 14:20 Break
+* 14:20 - 15:00 Open discussion about Ozone.
 
 ### Cross-browser Accessibility Platform Testsuite ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Cross-browser+Accessibility+Platform+Testsuite))
 
