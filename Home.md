@@ -45,7 +45,7 @@ This breakout session will cover the following topics:
 * How Chromium can improve to ease maintenance of **CEF**, **Electron** and **other embedders**.
 * Possible future directions Chromium should take from embedders' point of view.
 
-Provisional agenda for Chromium Embedders breakout session (all times are UTC):
+Agenda for Chromium Embedders breakout session (all times are UTC):
 - 16:00 - 16:10 - Introduction
 - 16:10 - 16:30 - Kiosk-mode browser using Chromium Embedded Framework (CEF)
 - 16:30 - 16:50 - Open discussion: CEF
