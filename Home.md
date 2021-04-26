@@ -139,18 +139,18 @@ You're encouraged to attend this session if:
 * You need to **port WPE** to a new architecture.
 * You need to run a **web application** as a kiosk.
 
-This breakout session will cover the following topics:
+This breakout session will cover the following topics (all times are UTC):
 
 | Time  | Topic                         | Description |
 | ----- | ----------------------------- | ----------- |         
-| 18:00 | State of the Union            | Review WPE status & Technical Roadmap 2021 |
-| 18:45 | Test Automation and WebDriver | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
-| 19:00 | Quality Assurance             | What are we doing regarding test coverage, continuous integration and metrics |
-| 19:30 | Break                         | Break |
-| 19:45 | Embedded                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
-| 20:15 | Graphics                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
-| 20:45 | Break                         | Break |
-| 21:00 | Conclusions                   | Discussion of other topics, summary & conclussions |
+| 16:00 | State of the Union            | Review WPE status & Technical Roadmap 2021 |
+| 16:45 | Test Automation and WebDriver | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
+| 17:00 | Quality Assurance             | What are we doing regarding test coverage, continuous integration and metrics |
+| 17:30 | Break                         | Break |
+| 17:45 | Embedded                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
+| 18:15 | Graphics                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
+| 18:45 | Break                         | Break |
+| 19:00 | Conclusions                   | Discussion of other topics, summary & conclussions |
 
 ## Sponsors
 
