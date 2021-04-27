@@ -68,11 +68,12 @@ In this session we'll discuss the minimal **Ozone implementation**: what is abso
 
 Provisional agenda for this breakout session (all times are UTC):
 
-* 13:00 - 13:10 Introduction
-* 13:10 - 13:40 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland
-* 13:40 - 13:50 Break
+* 13:00 - 13:10 Introduction.
+* 13:10 - 13:20 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland
+* 13:20 - 13:40 Open discussion about Ozone/X11/Wayland. 
+* 13:40 - 13:50 Break.
 * 13:50 - 14:10 Essential parts to implement own Ozone backend.
-* 14:10 - 14:20 Break
+* 14:10 - 14:20 Break.
 * 14:20 - 15:00 Open discussion about Ozone.
 
 ### Cross-browser Accessibility Platform Testsuite ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Cross-browser+Accessibility+Platform+Testsuite))
