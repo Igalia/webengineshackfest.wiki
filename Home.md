@@ -72,7 +72,7 @@ Provisional agenda for this breakout session (all times are UTC):
 * 13:10 - 13:20 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland (by [Alexander Dunaev](https://www.igalia.com/igalian/adunaev))
 * 13:20 - 13:40 Open discussion about Ozone/X11/Wayland. 
 * 13:40 - 13:50 Break.
-* 13:50 - 14:10 Essential parts to implement own Ozone backend. (by [Maksim Sisov] (https://www.igalia.com/igalian/msisov))
+* 13:50 - 14:10 Essential parts to implement own Ozone backend. (by [Maksim Sisov](https://www.igalia.com/igalian/msisov))
 * 14:10 - 14:20 Break.
 * 14:20 - 15:00 Open discussion about Ozone.
 
