@@ -47,10 +47,10 @@ This breakout session will cover the following topics:
 
 Agenda for Chromium Embedders breakout session (all times are UTC):
 - 16:00 - 16:10 - Introduction
-- 16:10 - 16:30 - Kiosk-mode browser using Chromium Embedded Framework (CEF)
+- 16:10 - 16:30 - Kiosk-mode browser using Chromium Embedded Framework (CEF) (by [Zakhar Voit](https://www.igalia.com/igalian/zvoit))
 - 16:30 - 16:50 - Open discussion: CEF
 - 16:50 - 17:00 - Break
-- 17:00 - 17:20 - Chromium-based runtime on the Automotive Grade Linux project (AGL)
+- 17:00 - 17:20 - Chromium-based runtime on the Automotive Grade Linux project (AGL) (by [Lorenzo Tilve](https://www.igalia.com/igalian/ltilve))
 - 17:20 - 17:30 - Questions about Chromium on AGL
 - 17:30 - 18:00 - Open discussion: keeping up with upstream
 
@@ -69,10 +69,10 @@ In this session we'll discuss the minimal **Ozone implementation**: what is abso
 Provisional agenda for this breakout session (all times are UTC):
 
 * 13:00 - 13:10 Introduction.
-* 13:10 - 13:20 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland
+* 13:10 - 13:20 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland (by [Alexander Dunaev](https://www.igalia.com/igalian/adunaev))
 * 13:20 - 13:40 Open discussion about Ozone/X11/Wayland. 
 * 13:40 - 13:50 Break.
-* 13:50 - 14:10 Essential parts to implement own Ozone backend.
+* 13:50 - 14:10 Essential parts to implement own Ozone backend. (by [Maksim Sisov] (https://www.igalia.com/igalian/msisov))
 * 14:10 - 14:20 Break.
 * 14:20 - 15:00 Open discussion about Ozone.
 
