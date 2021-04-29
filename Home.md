@@ -108,11 +108,11 @@ Agenda for this breakout session (all times are UTC):
 * 16:00 - 16:10 Introduction to the breakout session
 * 16:10 - 17:00 JavaScript Intl features BoF
 * 17:00 - 17:10 Break
-* 17:10 - 18:00 Record and Tuples discussion
+* 17:10 - 18:00 Decimal discussion
 * 18:00 - 18:10 Break
 * 18:10 - 19:00 Realms discussion
 * 19:00 - 19:10 Break
-* 19:10 - 20:00 Decimal discussion
+* 19:10 - 20:00 Record and Tuples discussion
 
 ### WebAssembly ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WebAssembly))
 
