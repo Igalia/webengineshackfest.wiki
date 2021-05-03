@@ -19,18 +19,18 @@
 
 |              | Mon 3rd | Tue 4th | Wed 5th | Thu 6th |
 |--------------|---------|---------|---------|---------|
-| 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone-registration-form)<br>2 hours | | |
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders-registration-form)<br>2 hours | | [WebAssembly](#webassembly-registration-form)<br>3 hours | [JavaScript](#javascript-registration-form)<br>4 hours |
+| 13:00 UTC (06:00 PDT, 15:00 CEST, 22:00 JST) | | [Chromium Ozone](#chromium-ozone)<br>2 hours | | |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Chromium Embedders](#chromium-embedders)<br>2 hours | | [WebAssembly](#webassembly)<br>3 hours | [JavaScript](#javascript)<br>4 hours |
 
 ### Week 19
 
 |              | Mon 10th | Tue 11th |
 |--------------|----------|----------|
-| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite-registration-form)<br>1.5 hours | [WPE WebKit](#wpe-webkit-registration-form)<br>3 hours |
+| 16:00 UTC (09:00 PDT, 18:00 CEST, 01:00 JST next day) | [Cross-browser Accessibility Platform Testsuite](#cross-browser-accessibility-platform-testsuite)<br>1.5 hours | [WPE WebKit](#wpe-webkit)<br>3 hours |
 
 ## Breakout Sessions
 
-### Chromium Embedders ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Chromium+Embedders))
+### Chromium Embedders
 
 *Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.*
 
@@ -54,7 +54,7 @@ Agenda for Chromium Embedders breakout session (all times are UTC):
 - 17:20 - 17:30 - Questions about Chromium on AGL
 - 17:30 - 18:00 - Open discussion: keeping up with upstream
 
-### Chromium Ozone ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Chromium+Ozone))
+### Chromium Ozone
 
 *Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.*
 
@@ -76,7 +76,7 @@ Provisional agenda for this breakout session (all times are UTC):
 * 14:10 - 14:20 Break.
 * 14:20 - 15:00 Open discussion about Ozone.
 
-### Cross-browser Accessibility Platform Testsuite ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=Cross-browser+Accessibility+Platform+Testsuite))
+### Cross-browser Accessibility Platform Testsuite
 
 *Discussion and brainstorming to find a solution.*
 
@@ -92,7 +92,7 @@ In this session we'll design a testsuite to create **automated web accessibility
 The session will start with a talk from **Alex Surkov** about accessibility automated testing, and then will move into a brainstorming informal discussion on the topic.
 
 
-### JavaScript ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=JavaScript))
+### JavaScript
 
 *Discussion forum about new features for JavaScript.*
 
@@ -114,7 +114,7 @@ Agenda for this breakout session (all times are UTC):
 * 19:00 - 19:10 Break
 * 19:10 - 20:00 Record and Tuples discussion
 
-### WebAssembly ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WebAssembly))
+### WebAssembly
 
 *WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
 
@@ -138,7 +138,7 @@ Good WebAssembly unconference session topics include:
 * Wasm **tool ecosystem** (wabt/wasp, binaryen, AssemblyScript, ...).
 * Wasm **proposals in the pipeline** (interface types, GC, typed function references, etc.).
 
-### WPE WebKit ([registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WPE+WebKit))
+### WPE WebKit
 
 *Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
 
