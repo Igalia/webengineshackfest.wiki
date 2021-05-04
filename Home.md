@@ -6,8 +6,6 @@
 
 **Dates**: 3-11 May 2021
 
-**Registration form**: https://forms.gle/CLAjEVEWouTdAFux6
-
 **IRC channel**: [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
 
 **Matrix room**: [`webengineshackfest:matrix.org`](https://matrix.to/#/#webengineshackfest:matrix.org)
@@ -123,7 +121,7 @@ Agenda for this breakout session (all times are UTC):
 
 This year's WebAssembly session of the Web Engines hackfest is new!  Participants to the previous hackfest editions have really appreciated the implementor-focused opportunity to move forward cross-cutting concerns such as in-development standards, or feature implementation in subsystems requiring coordination between many people.  We hope to bring this collaborative experience to people working in the WebAssembly domain.
 
-We currently have about 30 people signed up to attend from a dozen organizations, including implementors, embedders, standards people, and researchers: a good mix that should provoke fruitful conversations.  If you produce or consume WebAssembly, join us at the event by filling out the [registration form](https://docs.google.com/forms/d/e/1FAIpQLSeLWm2Jt_xs1MYeZgoqUZ2guI8zCPN-TUHOWLO9H0uHKGx8EA/viewform?usp=pp_url&entry.1863415145=WebAssembly).
+We currently have about 30 people signed up to attend from a dozen organizations, including implementors, embedders, standards people, and researchers: a good mix that should provoke fruitful conversations.
 
 The WebAssembly day will start with two invited talks:
 
