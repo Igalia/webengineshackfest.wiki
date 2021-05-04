@@ -35,7 +35,7 @@
 *Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.*
 
 * Date & Time: [May 3rd 16:00-18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210503T1600) (09:00-11:00 PDT, 18:00-20:00 CEST, 01:00-03:00 JST next day)
-* Session Notes: https://hackmd.io/pvjNonW1TpGG3TM0pHyKjA
+* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/Chromium-Embedders---Web-Engines-Hackfest-2021
 
 You're encouraged to attend this session if:
 * You are a **Chromium developer** working on embedders like CEF, Electron, and others.
