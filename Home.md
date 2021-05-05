@@ -58,6 +58,7 @@ Agenda for Chromium Embedders breakout session (all times are UTC):
 *Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.*
 
 * Date & Time: [May 4th 13:00-15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210504T1300) (06:00-08:00 PDT, 15:00-17:00 CEST, 22:00-00:00 JST)
+* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/Chromium-Ozone---Web-Engines-Hackfest-2021
 
 You're encouraged to attend this session if:
 * You **port Chromium** to some new architecture.
