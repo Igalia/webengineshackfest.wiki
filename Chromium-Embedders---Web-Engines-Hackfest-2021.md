@@ -2,7 +2,8 @@
 # Chromium Embedders - Web Engines Hackfest 2021
 
 [zakhar presents]
-Slides: https://webengineshackfest.org/2021/slides/kiosk-mode-browser-using-chromium-embedded-framework-cef-by-zakhar-voit.pdf
+* Video: https://www.youtube.com/watch?v=M9EuTkViITQ&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
+* Slides: https://webengineshackfest.org/2021/slides/kiosk-mode-browser-using-chromium-embedded-framework-cef-by-zakhar-voit.pdf
 
 BK: I see a lot of similar-ish things with the way that web engines are deployed to solve problems that aren't a full "browser" - "the button for the internet" that people use on their desktop or mobile device 
 
@@ -85,7 +86,8 @@ Brian: We managed to fill the break, so let’s get restarted.
 Lorenzo: (briefly and smartly recaps above discussion for those who stepped away)
 
 [Lorenzo presents]
-Slides: https://webengineshackfest.org/2021/slides/embedding-chromium-into-agl-demo-platform-with-wam-by-lorenzo-tilve.pdf
+* Video: https://www.youtube.com/watch?v=lx6aXffPL0k&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
+* Slides: https://webengineshackfest.org/2021/slides/embedding-chromium-into-agl-demo-platform-with-wam-by-lorenzo-tilve.pdf
 
 Eric Meyer: Thanks!  Also, the idea of including a video game in an automotive embedded system kind of worries me.
 
