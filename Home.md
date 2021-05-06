@@ -46,7 +46,7 @@ This breakout session will cover the following topics:
 
 Agenda for Chromium Embedders breakout session (all times are UTC):
 - 16:00 - 16:10 - Introduction
-- 16:10 - 16:30 - Kiosk-mode browser using Chromium Embedded Framework (CEF) (by [Zakhar Voit](https://www.igalia.com/igalian/zvoit)) [[Slides](https://webengineshackfest.org/2021/slides/kiosk-mode-browser-using-chromium-embedded-framework-cef-by-zakhar-voit.pdf)]
+- 16:10 - 16:30 - Kiosk-mode browser using Chromium Embedded Framework (CEF) (by [Zakhar Voit](https://www.igalia.com/igalian/zvoit))  [[Video](https://www.youtube.com/watch?v=M9EuTkViITQ&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/kiosk-mode-browser-using-chromium-embedded-framework-cef-by-zakhar-voit.pdf)]
 - 16:30 - 16:50 - Open discussion: CEF
 - 16:50 - 17:00 - Break
 - 17:00 - 17:20 - Chromium-based runtime on the Automotive Grade Linux project (AGL) (by [Lorenzo Tilve](https://www.igalia.com/igalian/ltilve)) [[Slides](https://webengineshackfest.org/2021/slides/embedding-chromium-into-agl-demo-platform-with-wam-by-lorenzo-tilve.pdf)]
