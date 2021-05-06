@@ -126,8 +126,8 @@ We currently have about 30 people signed up to attend from a dozen organizations
 
 The WebAssembly day will start with two invited talks:
 
- * "A tour of SpiderMonkey's WebAssembly.Module compilation pipeline" by **Ryan Hunt** from Mozilla. He discuss how SpiderMonkey compiles a `WebAssembly.Module`, with emphasis on the logic outside of generating code for a specific function. Will cover compiler selection, streaming parallel compilation, background tier-up, lazy stubs, code caching and pitfalls.
- * "Irreducible Control Flow in WebAssembly" by **Conrad Watt** from Peterhouse, University of Cambridge. He will present the "multiloop" proposal, which aims to make WebAssembly more amenable to conventional code generators.
+ * "A tour of SpiderMonkey's WebAssembly.Module compilation pipeline" by **Ryan Hunt** from Mozilla [[Slides](https://webengineshackfest.org/2021/slides/a-tour-of-compiling-a-webassembly-module-by-ryan-hunt.pdf)]. He discuss how SpiderMonkey compiles a `WebAssembly.Module`, with emphasis on the logic outside of generating code for a specific function. Will cover compiler selection, streaming parallel compilation, background tier-up, lazy stubs, code caching and pitfalls.
+ * "Irreducible Control Flow in WebAssembly" by **Conrad Watt** from Peterhouse, University of Cambridge [[Slides](https://webengineshackfest.org/2021/slides/irreducible-control-flow-in-webassembly-by-conrad-watt.pdf)]. He will present the "multiloop" proposal, which aims to make WebAssembly more amenable to conventional code generators.
 
 Talk times are still TBD but will be between 16h and 17h UTC.
 
