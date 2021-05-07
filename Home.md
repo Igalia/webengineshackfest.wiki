@@ -111,7 +111,7 @@ Agenda for this breakout session (all times are UTC):
 * 17:00 - 17:10 Break
 * 17:10 - 18:00 Decimal discussion [[Slides](https://webengineshackfest.org/2021/slides/decimal-values-for-javascript-by-caio-lima.pdf)]
 * 18:00 - 18:10 Break
-* 18:10 - 19:00 Realms discussion
+* 18:10 - 19:00 Realms discussion [[Slides](https://webengineshackfest.org/2021/slides/realms-with-callable-boundary-api-overview-by-caridy-patinho-leo-balter-and-rick-waldron.pdf)]
 * 19:00 - 19:10 Break
 * 19:10 - 20:00 Record and Tuples discussion [[Slides](https://webengineshackfest.org/2021/slides/record-and-tuple-immutable-data-structures-in-js-by-rick-button.pdf)]
 
