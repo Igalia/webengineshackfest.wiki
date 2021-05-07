@@ -134,6 +134,7 @@ _(break)_
 ## Realms
 
 _(presentation by Leo Balter)_
+* Slides: https://webengineshackfest.org/2021/slides/realms-with-callable-boundary-api-overview-by-caridy-patinho-leo-balter-and-rick-waldron.pdf
 
 **[Dan E]** What do people think?
 
