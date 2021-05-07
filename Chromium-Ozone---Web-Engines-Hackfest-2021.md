@@ -2,7 +2,8 @@
 # Chromium Ozone - Web Engines Hackfest 2021
 
 [Alex Dunaev] Introduces himself: Igalia employee for a couple years, working on Ozone for Linux platforms. Starts presenting.
-Slides: https://webengineshackfest.org/2021/slides/chromium-ozone-by-alexander-dunaev.pdf
+* Video: https://www.youtube.com/watch?v=t2LSqa849Ng&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
+* Slides: https://webengineshackfest.org/2021/slides/chromium-ozone-by-alexander-dunaev.pdf
 
 [Eric] Was Ozone new to you when you started?
 
@@ -66,7 +67,8 @@ Slides: https://webengineshackfest.org/2021/slides/chromium-ozone-by-alexander-d
 
 
 [Maksim Presents]
-Slides: https://webengineshackfest.org/2021/slides/essential-parts-to-implement-own-ozone-backend-by-maksim-sisov.pdf
+* Video: https://www.youtube.com/watch?v=0FH7oeG8lY8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
+* Slides: https://webengineshackfest.org/2021/slides/essential-parts-to-implement-own-ozone-backend-by-maksim-sisov.pdf
 
 [Eric] How long did it take this implementation?
 
