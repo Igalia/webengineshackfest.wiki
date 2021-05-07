@@ -97,6 +97,7 @@ The session will start with a talk from **Alex Surkov** about accessibility auto
 *Discussion forum about new features for JavaScript.*
 
 * Date & Time: [May 6th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210506T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/JavaScript---Web-Engines-Hackfest-2021
 
 You're encouraged to attend this session if:
 * You are a **JavaScript developer**.
@@ -108,17 +109,18 @@ Agenda for this breakout session (all times are UTC):
 * 16:00 - 16:10 Introduction to the breakout session
 * 16:10 - 17:00 JavaScript Intl features BoF
 * 17:00 - 17:10 Break
-* 17:10 - 18:00 Decimal discussion
+* 17:10 - 18:00 Decimal discussion [[Slides](https://webengineshackfest.org/2021/slides/decimal-values-for-javascript-by-caio-lima.pdf)]
 * 18:00 - 18:10 Break
 * 18:10 - 19:00 Realms discussion
 * 19:00 - 19:10 Break
-* 19:10 - 20:00 Record and Tuples discussion
+* 19:10 - 20:00 Record and Tuples discussion [[Slides](https://webengineshackfest.org/2021/slides/record-and-tuple-immutable-data-structures-in-js-by-rick-button.pdf)]
 
 ### WebAssembly
 
 *WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
 
 * Date & Time: [May 5th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210505T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
+* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/WebAssembly---Web-Engines-Hackfest-2021
 
 This year's WebAssembly session of the Web Engines hackfest is new!  Participants to the previous hackfest editions have really appreciated the implementor-focused opportunity to move forward cross-cutting concerns such as in-development standards, or feature implementation in subsystems requiring coordination between many people.  We hope to bring this collaborative experience to people working in the WebAssembly domain.
 
