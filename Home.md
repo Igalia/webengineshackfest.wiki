@@ -69,10 +69,10 @@ In this session we'll discuss the minimal **Ozone implementation**: what is abso
 Provisional agenda for this breakout session (all times are UTC):
 
 * 13:00 - 13:10 Introduction.
-* 13:10 - 13:20 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland (by [Alexander Dunaev](https://www.igalia.com/igalian/adunaev)) [[Slides](https://webengineshackfest.org/2021/slides/chromium-ozone-by-alexander-dunaev.pdf)]
+* 13:10 - 13:20 What is Ozone and challenges to implement Ozone/X11 and Ozone/Wayland (by [Alexander Dunaev](https://www.igalia.com/igalian/adunaev)) [[Video](https://www.youtube.com/watch?v=t2LSqa849Ng&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/chromium-ozone-by-alexander-dunaev.pdf)]
 * 13:20 - 13:40 Open discussion about Ozone/X11/Wayland. 
 * 13:40 - 13:50 Break.
-* 13:50 - 14:10 Essential parts to implement own Ozone backend. (by [Maksim Sisov](https://www.igalia.com/igalian/msisov)) [[Slides](https://webengineshackfest.org/2021/slides/essential-parts-to-implement-own-ozone-backend-by-maksim-sisov.pdf)]
+* 13:50 - 14:10 Essential parts to implement own Ozone backend. (by [Maksim Sisov](https://www.igalia.com/igalian/msisov)) [[Video](https://www.youtube.com/watch?v=0FH7oeG8lY8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/essential-parts-to-implement-own-ozone-backend-by-maksim-sisov.pdf)]
 * 14:10 - 14:20 Break.
 * 14:20 - 15:00 Open discussion about Ozone.
 
