@@ -89,7 +89,7 @@ You're encouraged to attend this session if you're interested in:
 
 In this session we'll design a testsuite to create **automated web accessibility tests (ARIA/HTML)** which can be run in any browser on all major platforms (windows:ia2-uia/macos/linux:at-spi).
 
-The session will start with a talk from **Alex Surkov** about accessibility automated testing, and then will move into a brainstorming informal discussion on the topic.
+The session will start with a talk from **Alex Surkov** about accessibility automated testing, and then will move into a brainstorming informal discussion on the topic. [[Slides](https://webengineshackfest.org/2021/slides/accessibility-automated-testing-by-alexander-surkov.pdf)]
 
 
 ### JavaScript
