@@ -156,12 +156,12 @@ This breakout session will cover the following topics (all times are UTC):
 
 | Time  | Topic                         | Description |
 | ----- | ----------------------------- | ----------- |         
-| 16:00 | State of the Union            | Review WPE status & Technical Roadmap 2021 |
-| 16:45 | Test Automation and WebDriver | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
-| 17:00 | Quality Assurance             | What are we doing regarding test coverage, continuous integration and metrics |
+| 16:00 | [State of the Union](https://gitlab.igalia.com/teams/webkit/web-engines-hackfest-presentations/-/blob/main/2021/WPERoadmap/output/May%202021%20WPE%20Roadmap%20-%20Web%20Engines%20Hackfest.pdf)            | Review WPE status & Technical Roadmap 2021 |
+| 16:45 | [Test Automation and WebDriver]() | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
+| 17:00 | [Quality Assurance]()             | What are we doing regarding test coverage, continuous integration and metrics |
 | 17:30 | Break                         | Break |
-| 17:45 | Embedded                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
-| 18:15 | Graphics                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
+| 17:45 | [Embedded](https://people.igalia.com/psaavedra/slides/webengines-hackfest-2021-wpe-embedded/#/title-slide)                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
+| 18:15 | [Graphics](https://gitlab.igalia.com/teams/webkit/web-engines-hackfest-presentations/-/blob/main/2021/Graphics/output/2021%20WPE%20WebKit%20Graphics%20Report.pdf)                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
 | 18:45 | Break                         | Break |
 | 19:00 | Conclusions                   | Discussion of other topics, summary & conclussions |
 
