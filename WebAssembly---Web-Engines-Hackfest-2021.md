@@ -1,6 +1,7 @@
 # WebAssembly - Web Engines Hackfest 2021
 
 (conrad presents)
+* Video: https://www.youtube.com/watch?v=MN5DIuw6KsE&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 * Slides: https://webengineshackfest.org/2021/slides/irreducible-control-flow-in-webassembly-by-conrad-watt.pdf
 
 
@@ -18,7 +19,8 @@
 
 
 (ryan hunt presents)
-* https://webengineshackfest.org/2021/slides/a-tour-of-compiling-a-webassembly-module-by-ryan-hunt.pdf
+* Video: https://www.youtube.com/watch?v=lnGj_3E2yBs&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
+* Slides: https://webengineshackfest.org/2021/slides/a-tour-of-compiling-a-webassembly-module-by-ryan-hunt.pdf
 
 [Brian] Thank you.  Any questions for Ryan?
 
