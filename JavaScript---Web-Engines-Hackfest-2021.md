@@ -93,6 +93,7 @@ _(break)_
 ## Decimal
 
 _(presentation by Caio Lima)_
+* Video: https://www.youtube.com/watch?v=_PsqIK3Vcxg&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 * Slides: https://webengineshackfest.org/2021/slides/decimal-values-for-javascript-by-caio-lima.pdf
 
 **[Dan]** How do people feel about implementing `Decimal` in browsers?
