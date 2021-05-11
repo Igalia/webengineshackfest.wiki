@@ -110,7 +110,7 @@ Agenda for this breakout session (all times are UTC):
 * 16:00 - 16:10 Introduction to the breakout session
 * 16:10 - 17:00 JavaScript Intl features BoF
 * 17:00 - 17:10 Break
-* 17:10 - 18:00 Decimal discussion [[Slides](https://webengineshackfest.org/2021/slides/decimal-values-for-javascript-by-caio-lima.pdf)]
+* 17:10 - 18:00 Decimal discussion [[Video](https://www.youtube.com/watch?v=_PsqIK3Vcxg&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/decimal-values-for-javascript-by-caio-lima.pdf)]
 * 18:00 - 18:10 Break
 * 18:10 - 19:00 Realms discussion [[Slides](https://webengineshackfest.org/2021/slides/realms-with-callable-boundary-api-overview-by-caridy-patinho-leo-balter-and-rick-waldron.pdf)]
 * 19:00 - 19:10 Break
