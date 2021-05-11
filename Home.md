@@ -81,6 +81,7 @@ Provisional agenda for this breakout session (all times are UTC):
 *Discussion and brainstorming to find a solution.*
 
 * Date & Time: [May 10th 16:00-17:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210510T1600) (09:00-10:30 PDT, 18:00-19:30 CEST, 01:00-02:30 JST next day)
+* Session notes: https://github.com/Igalia/webengineshackfest/wiki/Cross-browser-Accessibility-Platform-Testsuite---Web-Engines-Hackfest-2021
 
 You're encouraged to attend this session if you're interested in:
 * **Preventing accessibility regressions** in your browsers.
