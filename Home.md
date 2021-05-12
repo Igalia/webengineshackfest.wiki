@@ -33,7 +33,7 @@
 *Discussion forum about Chromium embedders such as CEF, Electron and others, their implementation and future directions Chromium should take from the embedders' point of view.*
 
 * Date & Time: [May 3rd 16:00-18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210503T1600) (09:00-11:00 PDT, 18:00-20:00 CEST, 01:00-03:00 JST next day)
-* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/Chromium-Embedders---Web-Engines-Hackfest-2021
+* Session Notes: [[Chromium Embedders - Web Engines Hackfest 2021]]
 
 You're encouraged to attend this session if:
 * You are a **Chromium developer** working on embedders like CEF, Electron, and others.
@@ -58,7 +58,7 @@ Agenda for Chromium Embedders breakout session (all times are UTC):
 *Brief presentation of the essential parts of Ozone platform, and discussion about practical needs of certain implementations.*
 
 * Date & Time: [May 4th 13:00-15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210504T1300) (06:00-08:00 PDT, 15:00-17:00 CEST, 22:00-00:00 JST)
-* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/Chromium-Ozone---Web-Engines-Hackfest-2021
+* Session Notes: [[Chromium Ozone - Web Engines Hackfest 2021]]
 
 You're encouraged to attend this session if:
 * You **port Chromium** to some new architecture.
@@ -81,7 +81,7 @@ Provisional agenda for this breakout session (all times are UTC):
 *Discussion and brainstorming to find a solution.*
 
 * Date & Time: [May 10th 16:00-17:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210510T1600) (09:00-10:30 PDT, 18:00-19:30 CEST, 01:00-02:30 JST next day)
-* Session notes: https://github.com/Igalia/webengineshackfest/wiki/Cross-browser-Accessibility-Platform-Testsuite---Web-Engines-Hackfest-2021
+* Session Notes: [[Cross-browser Accessibility Platform Testsuite - Web Engines Hackfest 2021]] 
 
 You're encouraged to attend this session if you're interested in:
 * **Preventing accessibility regressions** in your browsers.
@@ -98,7 +98,7 @@ The session will start with a talk from **Alex Surkov** about accessibility auto
 *Discussion forum about new features for JavaScript.*
 
 * Date & Time: [May 6th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210506T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
-* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/JavaScript---Web-Engines-Hackfest-2021
+* Session Notes: [[JavaScript - Web Engines Hackfest 2021]] 
 
 You're encouraged to attend this session if:
 * You are a **JavaScript developer**.
@@ -121,7 +121,7 @@ Agenda for this breakout session (all times are UTC):
 *WebAssembly discussion forum. Topics related to WebAssembly tools, proposals and future directions.*
 
 * Date & Time: [May 5th 16:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210505T1600) (09:00 PDT, 18:00 CEST, 01:00 JST next day)
-* Session Notes: https://github.com/Igalia/webengineshackfest/wiki/WebAssembly---Web-Engines-Hackfest-2021
+* Session Notes: [[WebAssembly - Web Engines Hackfest 2021]]
 
 This year's WebAssembly session of the Web Engines hackfest is new!  Participants to the previous hackfest editions have really appreciated the implementor-focused opportunity to move forward cross-cutting concerns such as in-development standards, or feature implementation in subsystems requiring coordination between many people.  We hope to bring this collaborative experience to people working in the WebAssembly domain.
 
@@ -146,7 +146,7 @@ Good WebAssembly unconference session topics include:
 *Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
 
 * Date & Time: [May 11th 16:00-20:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210511T1600) (09:00-13:00 PDT, 18:00-22:00 CEST, 01:00-05:00 JST next day)
-* Session notes: https://github.com/Igalia/webengineshackfest/wiki/WPE-WebKit---Web-Engines-Hackfest-2021
+* Session Notes: [[WPE WebKit - Web Engines Hackfest 2021]]
 
 You're encouraged to attend this session if:
 * You are a **WebKit developer** working on WPE.
