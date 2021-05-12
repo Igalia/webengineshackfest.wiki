@@ -12,6 +12,7 @@
 
 _(Presentation by Alex Surkov)_
 * Slides: https://webengineshackfest.org/2021/slides/accessibility-automated-testing-by-alexander-surkov.pdf
+* Video: https://www.youtube.com/watch?v=IjFOgUC6flU&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 
 
 **[Brian]** We’ll try to let people weight in and speak.  Please try to mute yourself when not speaking.
