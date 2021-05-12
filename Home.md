@@ -159,11 +159,11 @@ This breakout session will cover the following topics (all times are UTC):
 | Time  | Topic                         | Description |
 | ----- | ----------------------------- | ----------- |         
 | 16:00 | State of the Union [[Video](https://www.youtube.com/watch?v=nlscaSjPEV8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/may-2021-wpe-roadmap-by-alejandro-garcia.pdf)]            | Review WPE status & Technical Roadmap 2021 |
-| 16:45 | [Test Automation and WebDriver](https://webengineshackfest.org/2021/slides/wpe-webdriver-by-lauro-moura.pdf) | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
-| 17:00 | [Quality Assurance](https://webengineshackfest.org/2021/slides/wpe-qa-by-lauro-moura.pdf)             | What are we doing regarding test coverage, continuous integration and metrics |
+| 16:45 | Test Automation and WebDriver [[Video](https://www.youtube.com/watch?v=ep5bVea8F6I&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/wpe-webdriver-by-lauro-moura.pdf) | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver)] |
+| 17:00 | Quality Assurance [[Video](https://www.youtube.com/watch?v=KBlGCMLMvro&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/wpe-qa-by-lauro-moura.pdf)]             | What are we doing regarding test coverage, continuous integration and metrics |
 | 17:30 | Break                         | Break |
-| 17:45 | [Embedded](https://webengineshackfest.org/2021/slides/building-wpe-for-an-embedded-device-by-carlos-lopez-and-pablo-saavedra.pdf)                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
-| 18:15 | [Graphics](https://webengineshackfest.org/2021/slides/2021-wpe-webkit-graphics-report-by-chris-lord.pdf)                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
+| 17:45 | Embedded [[Video](https://www.youtube.com/watch?v=8_okP1zv9dw&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/building-wpe-for-an-embedded-device-by-carlos-lopez-and-pablo-saavedra.pdf)]                      | Running WPE in embedded architectures with a focus on tooling, use cases and real-world scenarios |
+| 18:15 | Graphics [[Video](https://www.youtube.com/watch?v=d_I-7Z-G5Q8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/2021-wpe-webkit-graphics-report-by-chris-lord.pdf)]                      | Discussion about the new graphics pipeline (libyaa, Nicosia), new graphics proposals (Skia) and HW accelerated SVG renderization |
 | 18:45 | Break                         | Break |
 | 19:00 | Conclusions                   | Discussion of other topics, summary & conclussions |
 
