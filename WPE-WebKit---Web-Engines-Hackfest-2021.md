@@ -18,6 +18,7 @@ Start: 16:00 UTC
 
 _(presentation by Alejandro García)_
 * Slides: https://webengineshackfest.org/2021/slides/may-2021-wpe-roadmap-by-alejandro-garcia.pdf
+* Video: https://www.youtube.com/watch?v=nlscaSjPEV8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 
 Diego Pino adds a few comments on QA:
 
@@ -38,6 +39,7 @@ Start: 16:45 UTC
 
 _(presentation by Lauro Moura)_
 * Slides: https://webengineshackfest.org/2021/slides/wpe-webdriver-by-lauro-moura.pdf
+* Video: https://www.youtube.com/watch?v=ep5bVea8F6I&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 
 Diego Pino asks what's the level of support for WebDriver on other ports, as it looks like we are the only ones running WPT. Lauro replies that this is testing depends on the browser and due to that Apple needs to use Safari. We support some tests on MiniBrowser and some on Cog, it is enabled for each browser individually.
 
@@ -52,6 +54,7 @@ Start: 17:00 UTC
 
 _(presentation by Lauro Moura)_
 * Slides: https://webengineshackfest.org/2021/slides/wpe-qa-by-lauro-moura.pdf
+* Video: https://www.youtube.com/watch?v=KBlGCMLMvro&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 
 
 ## Break (17:30 UTC)
@@ -63,6 +66,7 @@ Start: 17:45 UTC
 
 _(presentation by Pablo Saavedra)_
 * Slides: https://webengineshackfest.org/2021/slides/building-wpe-for-an-embedded-device-by-carlos-lopez-and-pablo-saavedra.pdf
+* Video: https://www.youtube.com/watch?v=8_okP1zv9dw&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 
 Diego asks about the most recommended way to go today for somebody wanting to build WPE for the Raspberry Pi.
 
@@ -76,6 +80,7 @@ Start: 18:15 UTC
 
 _(presentation by Chris Lord)_
 * Slides: https://webengineshackfest.org/2021/slides/2021-wpe-webkit-graphics-report-by-chris-lord.pdf
+* Video: https://www.youtube.com/watch?v=d_I-7Z-G5Q8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX
 
 Daniel Kolesa is wary of seeing Skia around because it is painful to work with (e.g. no releases) and it's optimized only for Clang, and also very centered around what Chromium needs so for example does bit-fiddling which is dependent on x86/ARM and is hard or near impossible to get upstream to accept patches.
 
