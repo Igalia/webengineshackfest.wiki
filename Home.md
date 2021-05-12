@@ -158,7 +158,7 @@ This breakout session will cover the following topics (all times are UTC):
 
 | Time  | Topic                         | Description |
 | ----- | ----------------------------- | ----------- |         
-| 16:00 | [State of the Union](https://webengineshackfest.org/2021/slides/may-2021-wpe-roadmap-by-alejandro-garcia.pdf)            | Review WPE status & Technical Roadmap 2021 |
+| 16:00 | State of the Union [[Video](https://www.youtube.com/watch?v=nlscaSjPEV8&list=PL4sEzdAGvRgCTD9dJtGHTpeh9W6Wx7aLX)] [[Slides](https://webengineshackfest.org/2021/slides/may-2021-wpe-roadmap-by-alejandro-garcia.pdf)]            | Review WPE status & Technical Roadmap 2021 |
 | 16:45 | [Test Automation and WebDriver](https://webengineshackfest.org/2021/slides/wpe-webdriver-by-lauro-moura.pdf) | Review of latest achievements regarding functional testing within WPE (Selenium and WebDriver) |
 | 17:00 | [Quality Assurance](https://webengineshackfest.org/2021/slides/wpe-qa-by-lauro-moura.pdf)             | What are we doing regarding test coverage, continuous integration and metrics |
 | 17:30 | Break                         | Break |
