@@ -146,6 +146,7 @@ Good WebAssembly unconference session topics include:
 *Discussion forum about WPE WebKit. Topics related with all things WPE, WebKit and browsers targeting embedded devices.*
 
 * Date & Time: [May 11th 16:00-20:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20210511T1600) (09:00-13:00 PDT, 18:00-22:00 CEST, 01:00-05:00 JST next day)
+* Session notes: https://github.com/Igalia/webengineshackfest/wiki/WPE-WebKit---Web-Engines-Hackfest-2021
 
 You're encouraged to attend this session if:
 * You are a **WebKit developer** working on WPE.
