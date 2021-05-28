@@ -6,7 +6,7 @@
 
 **Dates**: 3-11 May 2021
 
-**IRC channel**: [`#webengineshackfest`](http://webchat.freenode.net/?channels=#webengineshackfest) on freenode.net
+**IRC channel**: [`#webengineshackfest`](http://webchat.oftc.net/?channels=#webengineshackfest) on [OFTC](https://www.oftc.net/)
 
 **Matrix room**: [`webengineshackfest:matrix.org`](https://matrix.to/#/#webengineshackfest:matrix.org)
 
