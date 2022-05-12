@@ -24,7 +24,38 @@
 
 ## Breakout Sessions
 
+### Ideas
+
 TBD
+
+### Monday Scheduling
+
+| Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
+| ------ | ------ | ------ | ------ | ------ |
+| **10:00-11:30** |   | **Kick-off introduction** (room 8)<br>Breakout rooms live-scheduling |   |    |
+| *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
+| **12:00-13:00** | Available slot | Available slot | Available slot | Available slot |
+| **13:00-14:00** | Available slot | Available slot | Available slot | Available slot |
+| *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
+| **15:30-17:00** | Available slot | **Talks** | Available slot | Available slot |
+| *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
+| **17:30-18:30** | Available slot | **Talks** | Available slot | Available slot |
+| **18:30-19:30** | Available slot | **Talks** | Available slot | Available slot |
+
+
+### Tuesday Scheduling
+
+| Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
+| ------ | ------ | ------ | ------ | ------ |
+| **10:00-11:30** | Available slot | Available slot | Available slot | Available slot |
+| *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
+| **12:00-13:00** | Available slot | Available slot | Available slot | Available slot |
+| **13:00-14:00** | Available slot | Available slot | Available slot | Available slot |
+| *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
+| **15:30-17:00** | Available slot | Available slot | Available slot | Available slot |
+| *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
+| **17:30-18:30** | Available slot | Available slot | Available slot | Available slot |
+| **18:30-19:30** | Available slot | Available slot | Available slot | Available slot |
 
 ## Sponsors
 
