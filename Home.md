@@ -14,7 +14,7 @@
 
 | Time | Monday 13th | Tuesday 14th |
 | ------ | ------ | ------ |
-| **10:00-11:30** | **Kick-off introduction** (room 8)<br>Breakout rooms live-scheduling | Breakout sessions (rooms 7, 8, 9, 10) |
+| **10:00-11:30** | **Kick-off introduction** (room 8)<br>Breakout sessions live-scheduling | Breakout sessions (rooms 7, 8, 9, 10) |
 | *11:30-12:00* | *Break* | *Break* |
 | **12:00-14:00** | Breakout sessions (rooms 7, 8, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10) |
 | *14:00-15:30* | *Lunch* | *Lunch* |
