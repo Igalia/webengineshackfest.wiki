@@ -20,7 +20,7 @@
 | *14:00-15:30* | *Lunch* | *Lunch* |
 | **15:30-17:00** | **Talks** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10) |
 | *17:00-17:30* | *Break* | *Break* |
-| **17:30-19:30** | **Talks** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10) |
+| **17:30-19:30** | **Talks** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10)<br>**Closing session** (room 8) |
 
 ## Breakout Sessions
 
@@ -32,7 +32,7 @@ TBD
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
 | ------ | ------ | ------ | ------ | ------ |
-| **10:00-11:30** |   | **Kick-off introduction** (room 8)<br>Breakout rooms live-scheduling |   |    |
+| **10:00-11:30** |   | **Kick-off introduction**<br>Breakout rooms live-scheduling |   |    |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
 | **12:00-13:00** | Available slot | Available slot | Available slot | Available slot |
 | **13:00-14:00** | Available slot | Available slot | Available slot | Available slot |
@@ -55,7 +55,7 @@ TBD
 | **15:30-17:00** | Available slot | Available slot | Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
 | **17:30-18:30** | Available slot | Available slot | Available slot | Available slot |
-| **18:30-19:30** | Available slot | Available slot | Available slot | Available slot |
+| **18:30-19:30** |  | **Closing session** |  |  |
 
 ## Sponsors
 
