@@ -22,6 +22,8 @@
 | *17:00-17:30* | *Break* | *Break* |
 | **17:30-19:30** | **Talks [Live Stremaing]** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10)<br>**Closing session** (room 8) |
 
+Optional: Walking city tour leaving from Palexco on Monday 13th at 19:30.
+
 ## Breakout Sessions
 
 ### Ideas
