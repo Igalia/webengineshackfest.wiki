@@ -18,9 +18,9 @@
 | *11:30-12:00* | *Break* | *Break* |
 | **12:00-14:00** | Breakout sessions (rooms 7, 8, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10) |
 | *14:00-15:30* | *Lunch* | *Lunch* |
-| **15:30-17:00** | **Talks [Live Stremaing]** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10) |
+| **15:30-17:00** | **Talks [Live Streaming]** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10) |
 | *17:00-17:30* | *Break* | *Break* |
-| **17:30-19:30** | **Talks [Live Stremaing]** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10)<br>**Closing session** (room 8) |
+| **17:30-19:30** | **Talks [Live Streaming]** (room 8)<br>Breakout sessions (rooms 7, 9, 10) | Breakout sessions (rooms 7, 8, 9, 10)<br>**Closing session** (room 8) |
 
 *Optional: Walking city tour leaving from Palexco on Monday 13th at 19:30.*
 
@@ -44,10 +44,10 @@
 | **12:00-13:00** | Available slot | Available slot | Available slot | Available slot |
 | **13:00-14:00** | Available slot | Available slot | Available slot | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
-| **15:30-17:00** | Available slot | **Talks [Live Stremaing]** | Available slot | Available slot |
+| **15:30-17:00** | Available slot | **Talks [Live Streaming]** | Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
-| **17:30-18:30** | Available slot | **Talks [Live Stremaing]** | Available slot | Available slot |
-| **18:30-19:30** | Available slot | **Talks [Live Stremaing]** | Available slot | Available slot |
+| **17:30-18:30** | Available slot | **Talks [Live Streaming]** | Available slot | Available slot |
+| **18:30-19:30** | Available slot | **Talks [Live Streaming]** | Available slot | Available slot |
 
 
 ### Tuesday Scheduling
