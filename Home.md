@@ -26,7 +26,12 @@
 
 ### Ideas
 
-TBD
+#### Breakout Session Template
+* Date & Time: TBD
+* Place: TBD
+* People: ...
+
+
 
 ### Monday Scheduling
 
