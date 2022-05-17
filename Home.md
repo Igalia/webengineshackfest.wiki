@@ -38,6 +38,12 @@
 * Place: TBD
 * People: Fred
 
+#### Custom Protocol Handlers
+* Date & Time: TBD
+* Place: TBD
+* People: Javi
+
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
