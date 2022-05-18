@@ -54,11 +54,6 @@
 * Place: TBD
 * People: 
 
-#### Layer Based SVG Engine (LBSE)
-* Date & Time: TBD
-* Place: TBD
-* People: 
-
 #### Accessibility Object Model (AOM)
 * Date & Time: TBD
 * Place: TBD
