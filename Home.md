@@ -28,21 +28,35 @@
 
 ### Ideas
 
-#### Breakout Session Template
-* Date & Time: TBD
-* Place: TBD
-* People: ...
+> #### Breakout Session Template
+> * Date & Time: TBD
+> * Place: TBD
+> * People: ...
 
 #### MathML
 * Date & Time: TBD
 * Place: TBD
-* People: Fred
+* People: Fred, Rego
 
 #### Custom Protocol Handlers
 * Date & Time: TBD
 * Place: TBD
 * People: Javi
 
+#### WPE
+* Date & Time: TBD
+* Place: TBD
+* People: 
+
+#### Layer Based SVG Engine (LBSE)
+* Date & Time: TBD
+* Place: TBD
+* People: 
+
+#### Accessibility Object Model (AOM)
+* Date & Time: TBD
+* Place: TBD
+* People: Rego
 
 ### Monday Scheduling
 
