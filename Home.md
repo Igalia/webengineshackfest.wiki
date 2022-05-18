@@ -10,7 +10,7 @@
 
 **IRC channel**: [`#webengineshackfest`](http://webchat.oftc.net/?channels=#webengineshackfest) on [OFTC](https://www.oftc.net/)
 
-> :warning: **REMOTE PARTICIPATION**: The **talks** on [Monday 13th June from 15:30 to 19:00 CEST (UTC +2)](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20220613T1530&p1=681) will be live streamed in the hackfest [YouTube channel](https://www.youtube.com/channel/UCPQ8NaRSfsGei1j1meO4pNg). Remote participants could follow the talks online and ask questions on the matrix room or IRC channel.
+> :warning: **REMOTE PARTICIPATION**: The **talks** on [Monday 13th June from 15:30 to 19:00 CEST (UTC +2)](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20220613T1530&p1=681) will be live streamed in the hackfest [YouTube channel](https://www.youtube.com/channel/UCPQ8NaRSfsGei1j1meO4pNg). Remote participants could follow the talks online and ask questions on the matrix room or IRC channel.  
 > For the rest of the event remote participation won't be possible.
 
 ## Scheduling
