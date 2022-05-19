@@ -62,7 +62,7 @@
 #### Deno
 * Date & Time: TBD
 * Place: TBD
-* People: Andreu, Luca Casonato, Leo Kettmeir
+* People: Andreu, Luca, crowlKats
 
 ### Monday Scheduling
 
