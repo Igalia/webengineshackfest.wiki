@@ -59,6 +59,11 @@
 * Place: TBD
 * People: Rego
 
+#### Deno
+* Date & Time: TBD
+* Place: TBD
+* People: Andreu, Luca Casonato, Leo Kettmeir
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
