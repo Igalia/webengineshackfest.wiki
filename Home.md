@@ -74,6 +74,11 @@
 * Place: TBD
 * People: Ujjwal, dminor
 
+#### Screen Capture
+* Date & Time: TBD
+* Place: TBD
+* People: alcooper
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
