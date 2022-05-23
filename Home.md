@@ -67,12 +67,12 @@
 #### JavaScript
 * Date & Time: TBD
 * Place: TBD
-* People: Ujjwal
+* People: Ujjwal, dminor
 
 #### Internationalization
 * Date & Time: TBD
 * Place: TBD
-* People: Ujjwal
+* People: Ujjwal, dminor
 
 ### Monday Scheduling
 
