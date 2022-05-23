@@ -77,7 +77,7 @@
 #### Screen Capture
 * Date & Time: TBD
 * Place: TBD
-* People: alcooper
+* People: alcooper, jgrulich
 
 ### Monday Scheduling
 
