@@ -64,6 +64,16 @@
 * Place: TBD
 * People: Andreu, Luca, crowlKats
 
+#### JavaScript
+* Date & Time: TBD
+* Place: TBD
+* People: Ujjwal
+
+#### Internationalization
+* Date & Time: TBD
+* Place: TBD
+* People: Ujjwal
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
