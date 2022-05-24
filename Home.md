@@ -79,6 +79,11 @@
 * Place: TBD
 * People: alcooper, jgrulich
 
+#### CSS
+* Date & Time: TBD
+* Place: TBD
+* People: Rego
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
