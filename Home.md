@@ -42,7 +42,7 @@
 #### MathML
 * Date & Time: TBD
 * Place: TBD
-* People: Fred, Rego
+* People: Fred, rego
 
 #### Custom Protocol Handlers
 * Date & Time: TBD
@@ -57,7 +57,7 @@
 #### Accessibility Object Model (AOM)
 * Date & Time: TBD
 * Place: TBD
-* People: Rego
+* People: rego
 
 #### Deno
 * Date & Time: TBD
@@ -82,7 +82,7 @@
 #### CSS
 * Date & Time: TBD
 * Place: TBD
-* People: Rego
+* People: rego
 
 ### Monday Scheduling
 
