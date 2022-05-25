@@ -84,6 +84,16 @@
 * Place: TBD
 * People: rego
 
+### (Remote) Web Inspector
+* Date & Time: TBD
+* Place: TBD
+* People: Adrián Pérez (@aperezdc)
+
+#### WPE on Android
+* Date & Time: TBD
+* Place: TBD
+* People: Adrián Pérez (@aperezdc)
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
