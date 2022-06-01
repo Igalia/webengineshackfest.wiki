@@ -54,7 +54,7 @@
 * Place: TBD
 * People: 
 
-#### Accessibility Object Model (AOM)
+#### Accessibility - Accessibility Object Model (AOM)
 * Date & Time: TBD
 * Place: TBD
 * People: rego
