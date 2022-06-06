@@ -47,7 +47,7 @@
 #### Custom Protocol Handlers
 * Date & Time: TBD
 * Place: TBD
-* People: Javi
+* People: Javi, fred
 
 #### WPE
 * Date & Time: TBD
@@ -82,7 +82,7 @@
 #### CSS
 * Date & Time: TBD
 * Place: TBD
-* People: rego
+* People: rego, fred
 
 #### (Remote) Web Inspector
 * Date & Time: TBD
