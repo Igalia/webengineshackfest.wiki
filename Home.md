@@ -59,6 +59,11 @@
 * Place: TBD
 * People: rego
 
+#### General discussion on Accessibility
+* Date & Time: TBD
+* Place: TBD
+* People: jacobo, spectranaut
+
 #### Deno
 * Date & Time: TBD
 * Place: TBD
