@@ -42,7 +42,7 @@
 #### MathML
 * Date & Time: TBD
 * Place: TBD
-* People: Fred, rego, Andreu
+* People: Fred, rego, Andreu, Javi
 
 #### Custom Protocol Handlers
 * Date & Time: TBD
@@ -87,7 +87,7 @@
 #### CSS
 * Date & Time: TBD
 * Place: TBD
-* People: rego, fred, Andreu
+* People: rego, fred, Andreu, Javi
 
 #### (Remote) Web Inspector
 * Date & Time: TBD
