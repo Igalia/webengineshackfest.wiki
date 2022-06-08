@@ -54,15 +54,15 @@
 * Place: TBD
 * People: 
 
-#### Accessibility - Accessibility Object Model (AOM)
-* Date & Time: TBD
-* Place: TBD
-* People: rego
-
-#### General discussion on Accessibility
+#### Accessibility
 * Date & Time: TBD
 * Place: TBD
 * People: jacobo, spectranaut
+
+#### Accessibility Object Model (AOM)
+* Date & Time: TBD
+* Place: TBD
+* People: rego
 
 #### Deno
 * Date & Time: TBD
