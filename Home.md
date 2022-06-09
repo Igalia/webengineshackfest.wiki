@@ -82,6 +82,7 @@
 #### Screen Capture
 * Date & Time: TBD
 * Place: TBD
+* Page: https://github.com/Igalia/webengineshackfest/wiki/Screen-Capture-Session
 * People: alcooper, jgrulich
 
 #### CSS
