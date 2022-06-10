@@ -42,7 +42,7 @@
 #### MathML
 * Date & Time: TBD
 * Place: TBD
-* People: Fred, rego, Andreu, Javi
+* People: fred, rego, Andreu, Javi
 
 #### Custom Protocol Handlers
 * Date & Time: TBD
@@ -57,12 +57,12 @@
 #### Accessibility
 * Date & Time: TBD
 * Place: TBD
-* People: jacobo, spectranaut
+* People: jacobo, spectranaut,fred
 
 #### Accessibility Object Model (AOM)
 * Date & Time: TBD
 * Place: TBD
-* People: rego
+* People: rego, fred
 
 #### Deno
 * Date & Time: TBD
@@ -72,12 +72,12 @@
 #### JavaScript
 * Date & Time: TBD
 * Place: TBD
-* People: Ujjwal, dminor, Andreu
+* People: Ujjwal, dminor, Andreu, fred
 
 #### Internationalization
 * Date & Time: TBD
 * Place: TBD
-* People: Ujjwal, dminor
+* People: Ujjwal, dminor, fred
 
 #### Screen Capture
 * Date & Time: TBD
@@ -99,6 +99,11 @@
 * Date & Time: TBD
 * Place: TBD
 * People: Adrián Pérez (@aperezdc)
+
+#### Fonts
+* Date & Time: TBD
+* Place: TBD
+* People: fred
 
 ### Monday Scheduling
 
