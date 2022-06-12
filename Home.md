@@ -72,12 +72,12 @@
 #### JavaScript
 * Date & Time: TBD
 * Place: TBD
-* People: Ujjwal, dminor, Andreu, fred
+* People: Ujjwal, dminor, Andreu, fred, Luca
 
 #### Internationalization
 * Date & Time: TBD
 * Place: TBD
-* People: Ujjwal, dminor, fred
+* People: Ujjwal, dminor, fred, Luca
 
 #### Screen Capture
 * Date & Time: TBD
