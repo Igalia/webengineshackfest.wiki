@@ -49,10 +49,10 @@
 * Place: TBD
 * People: Javi, fred
 
-#### WPE
+#### Status of the <del>WPE & GTK</del> GLib WebKit ports
 * Date & Time: TBD
 * Place: TBD
-* People: 
+* People: @aperezdc
 
 #### Accessibility
 * Date & Time: TBD
