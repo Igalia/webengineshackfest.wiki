@@ -49,6 +49,11 @@
 * Place: Room 9
 * People: Ujjwal, dminor, Andreu, fred, Luca
 
+#### LaCrOS (Linuix and Chrome OS)
+* Date & Time: Mon 13th, 12:00-13:00
+* Place: Room 7
+* People: tonikitoo
+
 #### WPE on Android
 * Date & Time: Mon 13th, 13:00-14:00
 * Place: Room 8
@@ -59,51 +64,46 @@
 * Place: Room 9
 * People: Andreu, Luca, crowlKats
 
-#### MathML
-* Date & Time: TBD
-* Place: Room 9
-* People: fred, rego, Andreu, Javi
-
-#### Custom Protocol Handlers
-* Date & Time: TBD
-* Place: TBD
-* People: Javi, fred
-
-#### Accessibility
-* Date & Time: TBD
-* Place: TBD
-* People: jacobo, spectranaut,fred,rego
-
-#### Accessibility Object Model (AOM)
-* Date & Time: TBD
-* Place: TBD
-* People: rego, fred
-
-#### Internationalization
-* Date & Time: TBD
-* Place: TBD
-* People: Ujjwal, dminor, fred, Luca
-
 #### Screen Capture
-* Date & Time: TBD
-* Place: TBD
+* Date & Time: Mon 13th, 13:00-14:00
+* Place: Room 7
 * Page: https://github.com/Igalia/webengineshackfest/wiki/Screen-Capture-Session
 * People: alcooper, jgrulich
 
-#### CSS
-* Date & Time: TBD
-* Place: TBD
-* People: rego, fred, Andreu, Javi
+#### Internationalization
+* Date & Time: Tue 14th, 10:00-11:30
+* Place: Room 8
+* People: Ujjwal, dminor, fred, Luca
 
 #### (Remote) Web Inspector
-* Date & Time: TBD
-* Place: TBD
+* Date & Time: Tue 14th, 10:00-11:30
+* Place: Room 9
 * People: Adrián Pérez (@aperezdc)
 
+#### Accessibility & AOM
+* Date & Time: Tue 14th, 12:00-13:00
+* Place: Room 8
+* People: jacobo, spectranaut,fred,rego
+
+#### CSS
+* Date & Time: Tue 14th, 13:00-14:00
+* Place: Room 8
+* People: rego, fred, Andreu, Javi
+
+#### MathML
+* Date & Time: Tue 14th, 15:30-17:00
+* Place: Room 8
+* People: fred, rego, Andreu, Javi
+
 #### Fonts
-* Date & Time: TBD
-* Place: TBD
+* Date & Time: Tue 14th, 17:30-18:30
+* Place: Room 7
 * People: fred
+
+#### Custom Protocol Handlers
+* Date & Time: Tue 14th, 17:30-18:30
+* Place: Room 9
+* People: Javi, fred
 
 ### Monday Scheduling
 
@@ -111,8 +111,8 @@
 | ------ | ------ | ------ | ------ | ------ |
 | **10:00-11:30** |   | **Kick-off introduction**<br>Breakout rooms live-scheduling |   |    |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
-| **12:00-13:00** | Available slot | **Status of the <del>WPE & GTK</del> GLib WebKit ports** | **JavaScript** | Available slot |
-| **13:00-14:00** | Available slot | **WPE on Android** | **Deno** | Available slot |
+| **12:00-13:00** | **LaCrOS (Linuix and Chrome OS)** | **Status of the <del>WPE & GTK</del> GLib WebKit ports** | **JavaScript** | Available slot |
+| **13:00-14:00** | **Screen Capture** | **WPE on Android** | **Deno** | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
 | **15:30-17:00** | Available slot | 15:30-16:00: **Working with browsers and Web Standards as partners** - Leo Balter<br>16:00-16:30: **Unsolved problems in the CSS highlight pseudos** - Delan Azabani<br>16:30-17:00: **COLRv1 color vector fonts in Chrome and OSS** - Dominik Röttsches | Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
@@ -125,14 +125,14 @@
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
 | ------ | ------ | ------ | ------ | ------ |
-| **10:00-11:30** | Available slot | Available slot | Available slot | Available slot |
+| **10:00-11:30** | Available slot | **Internationalization** | **(Remote) Web Inspector** | Available slot |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
-| **12:00-13:00** | Available slot | Available slot | Available slot | Available slot |
-| **13:00-14:00** | Available slot | Available slot | Available slot | Available slot |
+| **12:00-13:00** | Available slot | **Accessibility & AOM** | Available slot | Available slot |
+| **13:00-14:00** | Available slot | **CSS** | Available slot | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
-| **15:30-17:00** | Available slot | Available slot | Available slot | Available slot |
+| **15:30-17:00** | Available slot | **MathML** | Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
-| **17:30-18:30** | Available slot | Available slot | Available slot | Available slot |
+| **17:30-18:30** | **Fonts** | Available slot | **Custom Protocol Handlers** | Available slot |
 | **18:30-19:30** |  | **Closing session** |  |  |
 
 ## Sponsors
