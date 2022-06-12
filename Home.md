@@ -39,6 +39,26 @@
 > * Place: TBD
 > * People: ...
 
+#### Status of the <del>WPE & GTK</del> GLib WebKit ports
+* Date & Time: Mon 13th, 12:00-13:00
+* Place: Room 8
+* People: @aperezdc
+
+#### WPE on Android
+* Date & Time: Mon 13th, 13:00-14:00
+* Place: Room 8
+* People: Adrián Pérez (@aperezdc)
+
+#### JavaScript
+* Date & Time: Mon 13th, 12:00-13:00
+* Place: Room 9
+* People: Ujjwal, dminor, Andreu, fred, Luca
+
+#### Deno
+* Date & Time: Mon 13th, 13:00-14:00
+* Place: Room 9
+* People: Andreu, Luca, crowlKats
+
 #### MathML
 * Date & Time: TBD
 * Place: TBD
@@ -49,11 +69,6 @@
 * Place: TBD
 * People: Javi, fred
 
-#### Status of the <del>WPE & GTK</del> GLib WebKit ports
-* Date & Time: TBD
-* Place: TBD
-* People: @aperezdc
-
 #### Accessibility
 * Date & Time: TBD
 * Place: TBD
@@ -63,16 +78,6 @@
 * Date & Time: TBD
 * Place: TBD
 * People: rego, fred
-
-#### Deno
-* Date & Time: TBD
-* Place: TBD
-* People: Andreu, Luca, crowlKats
-
-#### JavaScript
-* Date & Time: TBD
-* Place: TBD
-* People: Ujjwal, dminor, Andreu, fred, Luca
 
 #### Internationalization
 * Date & Time: TBD
@@ -95,11 +100,6 @@
 * Place: TBD
 * People: Adrián Pérez (@aperezdc)
 
-#### WPE on Android
-* Date & Time: TBD
-* Place: TBD
-* People: Adrián Pérez (@aperezdc)
-
 #### Fonts
 * Date & Time: TBD
 * Place: TBD
@@ -111,8 +111,8 @@
 | ------ | ------ | ------ | ------ | ------ |
 | **10:00-11:30** |   | **Kick-off introduction**<br>Breakout rooms live-scheduling |   |    |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
-| **12:00-13:00** | Available slot | Available slot | Available slot | Available slot |
-| **13:00-14:00** | Available slot | Available slot | Available slot | Available slot |
+| **12:00-13:00** | Available slot | Status of the <del>WPE & GTK</del> GLib WebKit ports | JavaScript | Available slot |
+| **13:00-14:00** | Available slot | WPE on Android | Deno | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
 | **15:30-17:00** | Available slot | 15:30-16:00: **Working with browsers and Web Standards as partners** - Leo Balter<br>16:00-16:30: **Unsolved problems in the CSS highlight pseudos** - Delan Azabani<br>16:30-17:00: **COLRv1 color vector fonts in Chrome and OSS** - Dominik Röttsches | Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
