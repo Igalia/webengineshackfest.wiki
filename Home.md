@@ -44,15 +44,15 @@
 * Place: Room 8
 * People: @aperezdc
 
-#### WPE on Android
-* Date & Time: Mon 13th, 13:00-14:00
-* Place: Room 8
-* People: Adrián Pérez (@aperezdc)
-
 #### JavaScript
 * Date & Time: Mon 13th, 12:00-13:00
 * Place: Room 9
 * People: Ujjwal, dminor, Andreu, fred, Luca
+
+#### WPE on Android
+* Date & Time: Mon 13th, 13:00-14:00
+* Place: Room 8
+* People: Adrián Pérez (@aperezdc)
 
 #### Deno
 * Date & Time: Mon 13th, 13:00-14:00
@@ -61,7 +61,7 @@
 
 #### MathML
 * Date & Time: TBD
-* Place: TBD
+* Place: Room 9
 * People: fred, rego, Andreu, Javi
 
 #### Custom Protocol Handlers
@@ -72,7 +72,7 @@
 #### Accessibility
 * Date & Time: TBD
 * Place: TBD
-* People: jacobo, spectranaut,fred
+* People: jacobo, spectranaut,fred,rego
 
 #### Accessibility Object Model (AOM)
 * Date & Time: TBD
