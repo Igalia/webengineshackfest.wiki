@@ -108,7 +108,7 @@
 #### WinterCG
 * Date & Time:
 * Place:
-* People: Luca, Leo, Andreu, Ujjwal, Nicolo
+* People: Luca, Leo, Andreu, Ujjwal, Nicolò
 
 ### Monday Scheduling
 
