@@ -105,6 +105,11 @@
 * Place: Room 9
 * People: Javi, fred, Tim
 
+#### WinterCG
+* Date & Time:
+* Place:
+* People: Luca, Leo, Andreu, Ujjwal, Nicolo
+
 ### Monday Scheduling
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
