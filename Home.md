@@ -47,7 +47,7 @@
 #### JavaScript
 * Date & Time: Mon 13th, 12:00-13:00
 * Place: Room 9
-* People: Ujjwal, dminor, Andreu, fred, Luca
+* People: Ujjwal, dminor, Andreu, fred, Luca, Leo
 
 #### LaCrOS (Linuix and Chrome OS)
 * Date & Time: Mon 13th, 12:00-13:00
@@ -62,7 +62,7 @@
 #### Deno
 * Date & Time: Mon 13th, 13:00-14:00
 * Place: Room 9
-* People: Andreu, Luca, crowlKats
+* People: Andreu, Luca, Leo
 
 #### Screen Capture
 * Date & Time: Mon 13th, 13:00-14:00
