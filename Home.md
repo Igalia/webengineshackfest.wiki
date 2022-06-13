@@ -79,7 +79,7 @@
 * Place: Room 8
 * People: Ujjwal, dminor, fred, Luca, Emilio
 
-#### (Remote) Web Inspector
+#### (Remote) Web(Kit) Inspector
 * Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 9
 * People: Adrián Pérez (@aperezdc), Tim
@@ -134,7 +134,7 @@
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
 | ------ | ------ | ------ | ------ | ------ |
-| **10:00-11:30** | Available slot | **Internationalization** | **(Remote) Web Inspector** | Available slot |
+| **10:00-11:30** | Available slot | **Internationalization** | **(Remote) Web(Kit) Inspector** | Available slot |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
 | **12:00-13:00** | Available slot | **Accessibility & AOM** | Available slot | Available slot |
 | **13:00-14:00** | Available slot | **CSS** | Available slot | Available slot |
