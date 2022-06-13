@@ -47,7 +47,7 @@
 #### JavaScript
 * Date & Time: Mon 13th, 12:00-13:00
 * Place: Room 9
-* People: Ujjwal, dminor, Andreu, fred, Luca, Leo, guijemont
+* People: Ujjwal, dminor, Andreu, fred, Luca, Leo, guijemont, Tim
 
 #### LaCrOS (Linux and Chrome OS)
 * Date & Time: Mon 13th, 12:00-13:00
@@ -73,7 +73,7 @@
 #### Internationalization
 * Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 8
-* People: Ujjwal, dminor, fred, Luca, Emilio
+* People: Ujjwal, dminor, fred, Luca, Emilio, Tim
 
 #### (Remote) Web Inspector
 * Date & Time: Tue 14th, 10:00-11:30
