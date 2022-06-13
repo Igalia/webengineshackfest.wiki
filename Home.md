@@ -111,7 +111,7 @@
 | ------ | ------ | ------ | ------ | ------ |
 | **10:00-11:30** |   | **Kick-off introduction**<br>Breakout rooms live-scheduling |   |    |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
-| **12:00-13:00** | **LaCrOS (Linuix and Chrome OS)** | **Status of the <del>WPE & GTK</del> GLib WebKit ports** | **JavaScript** | Available slot |
+| **12:00-13:00** | **LaCrOS (Linux and Chrome OS)** | **Status of the <del>WPE & GTK</del> GLib WebKit ports** | **JavaScript** | Available slot |
 | **13:00-14:00** | **Screen Capture** | **WPE on Android** | **Deno** | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
 | **15:30-17:00** | Available slot | 15:30-16:00: **Working with browsers and Web Standards as partners** - Leo Balter<br>16:00-16:30: **Unsolved problems in the CSS highlight pseudos** - Delan Azabani<br>16:30-17:00: **COLRv1 color vector fonts in Chrome and OSS** - Dominik Röttsches | Available slot | Available slot |
