@@ -73,17 +73,17 @@
 #### Internationalization
 * Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 8
-* People: Ujjwal, dminor, fred, Luca, Emilio, Tim
+* People: Ujjwal, dminor, fred, Luca, Emilio
 
 #### (Remote) Web Inspector
 * Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 9
-* People: Adrián Pérez (@aperezdc)
+* People: Adrián Pérez (@aperezdc), Tim
 
 #### Accessibility & AOM
 * Date & Time: Tue 14th, 12:00-13:00
 * Place: Room 8
-* People: jacobo, spectranaut,fred,rego
+* People: jacobo, spectranaut,fred,rego, Tim
 
 #### CSS
 * Date & Time: Tue 14th, 13:00-14:00
@@ -103,7 +103,7 @@
 #### Custom Protocol Handlers
 * Date & Time: Tue 14th, 17:30-18:30
 * Place: Room 9
-* People: Javi, fred
+* People: Javi, fred, Tim
 
 ### Monday Scheduling
 
