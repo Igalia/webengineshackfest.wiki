@@ -47,7 +47,7 @@
 #### JavaScript
 * Date & Time: Mon 13th, 12:00-13:00
 * Place: Room 9
-* People: Ujjwal, dminor, Andreu, fred, Luca, Leo
+* People: Ujjwal, dminor, Andreu, fred, Luca, Leo, guijemont
 
 #### LaCrOS (Linux and Chrome OS)
 * Date & Time: Mon 13th, 12:00-13:00
@@ -57,7 +57,7 @@
 #### WPE on Android
 * Date & Time: Mon 13th, 13:00-14:00
 * Place: Room 8
-* People: Adrián Pérez (@aperezdc)
+* People: Adrián Pérez (@aperezdc), guijemont
 
 #### Deno
 * Date & Time: Mon 13th, 13:00-14:00
