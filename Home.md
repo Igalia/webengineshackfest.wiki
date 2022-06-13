@@ -144,6 +144,10 @@
 | **17:30-18:30** | **Fonts** | Available slot | **Custom Protocol Handlers** | Available slot |
 | **18:30-19:30** |  | **Closing session** |  |  |
 
+## Notes
+
+* [Notes document](https://hackmd.io/@tchevalier/HyoJsT4K5) (on hackmd.io) - includes all talks. Notes by Tim C.; signed-in users can edit to correct errors/omissions.
+
 ## Sponsors
 
 [![Web Engines Hackfest 2022 Sponsors](http://www.webengineshackfest.org/2022/img/sponsors.png "Web Engines Hackfest 2022 Sponsors")](http://www.webengineshackfest.org/2022/#sponsors)
