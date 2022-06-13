@@ -73,7 +73,7 @@
 #### Internationalization
 * Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 8
-* People: Ujjwal, dminor, fred, Luca
+* People: Ujjwal, dminor, fred, Luca, Emilio
 
 #### (Remote) Web Inspector
 * Date & Time: Tue 14th, 10:00-11:30
@@ -88,17 +88,17 @@
 #### CSS
 * Date & Time: Tue 14th, 13:00-14:00
 * Place: Room 8
-* People: rego, fred, Andreu, Javi
+* People: rego, fred, Andreu, Javi, Emilio
 
 #### MathML
 * Date & Time: Tue 14th, 15:30-17:00
 * Place: Room 8
-* People: fred, rego, Andreu, Javi
+* People: fred, rego, Andreu, Javi, Emilio
 
 #### Fonts
 * Date & Time: Tue 14th, 17:30-18:30
 * Place: Room 7
-* People: fred
+* People: fred, Emilio
 
 #### Custom Protocol Handlers
 * Date & Time: Tue 14th, 17:30-18:30
