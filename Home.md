@@ -96,7 +96,7 @@
 
 #### MathML
 * Date & Time: Tue 14th, 15:30-17:00
-* Place: Room 8
+* Place: Room 7
 * People: fred, rego, Andreu, Javi, Emilio
 
 #### Fonts
@@ -139,7 +139,7 @@
 | **12:00-13:00** | Available slot | **Accessibility & AOM** | Available slot | Available slot |
 | **13:00-14:00** | Available slot | **CSS** | Available slot | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
-| **15:30-17:00** | Available slot | **MathML** | Available slot | Available slot |
+| **15:30-17:00** | **MathML** | Available slot | Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
 | **17:30-18:30** | **Fonts** | Available slot | **Custom Protocol Handlers** | Available slot |
 | **18:30-19:30** |  | **Closing session** |  |  |
