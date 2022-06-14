@@ -107,7 +107,7 @@
 #### Custom Protocol Handlers
 * Date & Time: Tue 14th, 17:30-18:30
 * Place: Room 9
-* People: Javi, fred, Tim
+* People: Javi, fred
 
 #### WinterCG
 * Date & Time: Tue 14th, 15:30-17:00
