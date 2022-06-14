@@ -134,14 +134,14 @@
 
 | Time | Room 7 | Room 8 (bigger) | Room 9 | Room 10 |
 | ------ | ------ | ------ | ------ | ------ |
-| **10:00-11:30** | Available slot | **Internationalization** | **(Remote) Web(Kit) Inspector** | Available slot |
+| **10:00-11:30** | **Fonts** | Available slot | **(Remote) Web(Kit) Inspector** | Available slot |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
 | **12:00-13:00** | Available slot | **Accessibility & AOM** | Available slot | Available slot |
 | **13:00-14:00** | Available slot | **CSS** | Available slot | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
 | **15:30-17:00** | **MathML** | Available slot | **WinterCG** | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
-| **17:30-18:30** | **Fonts** | Available slot | **Custom Protocol Handlers** | Available slot |
+| **17:30-18:30** | Available slot | **Internationalization** | **Custom Protocol Handlers** | Available slot |
 | **18:30-19:30** |  | **Closing session** |  |  |
 
 ## Notes
