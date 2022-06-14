@@ -123,9 +123,9 @@
 | **12:00-13:00** | **LaCrOS (Linux and Chrome OS)** | **Status of the <del>WPE & GTK</del> GLib WebKit ports** | **JavaScript** | Available slot |
 | **13:00-14:00** | **Screen Capture** | **WPE on Android** | **Deno** | **IntersectionObserver WPT hacking** |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
-| **15:30-17:00** | Available slot | 15:30-16:15: **Working with browsers and Web Standards as partners** - Leo Balter<br>16:15-17:00: **COLRv1 color vector fonts in Chrome and OSS** - Dominik Röttsches | Available slot | Available slot |
+| **15:30-17:00** | Available slot | 15:30-16:15: **Working with browsers and Web Standards as partners** - Leo Balter ([Transcript](https://hackmd.io/L_EUmERuQfqlT_MyPPVZ-A?view#Monday-June-13-Talks))<br>16:15-17:00: **COLRv1 color vector fonts in Chrome and OSS** - Dominik Röttsches ([Transcript](https://hackmd.io/L_EUmERuQfqlT_MyPPVZ-A?view#%E2%80%9CCOLRv1-in-Chromium-amp-OSS%E2%80%9D-Dominik-R%C3%B6ttsches-drott-))| Available slot | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
-| **17:30-18:30** | Available slot | 17:30-18:00: **Modernizing Internationalization in Gecko and SpiderMonkey** - Daniel Minor<br>18:00-18:30: **Introduction to WebXR** - Ada Rose Cannon | Available slot | Available slot |
+| **17:30-18:30** | Available slot | 17:30-18:00: **Modernizing Internationalization in Gecko and SpiderMonkey** - Daniel Minor ([Transcript](https://hackmd.io/L_EUmERuQfqlT_MyPPVZ-A?view#Modernizing-Internationalization-in-Gecko-and-SpiderMonkey-Daniel-Minor))<br>18:00-18:30: **Introduction to WebXR** - Ada Rose Cannon | Available slot | Available slot |
 | **18:30-19:30** | Available slot | 18:30-19:00: **Expanding what's possible on the Web: Project Fugu 🐡** - Thomas Steiner | Available slot | Available slot |
 
 *Optional: Walking city tour leaving from Palexco at 19:30.*
