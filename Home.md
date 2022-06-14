@@ -86,7 +86,7 @@
 
 #### Accessibility & AOM
 * Date & Time: Tue 14th, 13:00-14:00
-* Place: Room 8
+* Place: Room 7
 * People: jacobo, spectranaut,fred,rego, Tim
 
 #### CSS
@@ -137,7 +137,7 @@
 | **10:00-11:30** | **Fonts** | Available slot | **(Remote) Web(Kit) Inspector** | Available slot |
 | *11:30-12:00* | *Break* | *Break* |*Break* |*Break* |
 | **12:00-13:00** | Available slot | **CSS** | Available slot | Available slot |
-| **13:00-14:00** | Available slot | **Accessibility & AOM** | Available slot | Available slot |
+| **13:00-14:00** | **Accessibility & AOM** | Available slot | Available slot | Available slot |
 | *14:00-15:30* | *Lunch* | *Lunch* | *Lunch* | *Lunch* |
 | **15:30-17:00** | **MathML** | Available slot | **WinterCG** | Available slot |
 | *17:00-17:30* | *Break* | *Break* |*Break* |*Break* |
