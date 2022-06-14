@@ -82,7 +82,7 @@
 #### (Remote) Web(Kit) Inspector
 * Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 9
-* People: Adrián Pérez (@aperezdc), Tim
+* People: Adrián Pérez (@aperezdc)
 
 #### Accessibility & AOM
 * Date & Time: Tue 14th, 12:00-13:00
