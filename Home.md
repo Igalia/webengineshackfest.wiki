@@ -75,7 +75,7 @@
 * People: alcooper, jgrulich
 
 #### Internationalization
-* Date & Time: Tue 14th, 10:00-11:30
+* Date & Time: Tue 14th, 17:30-18:30
 * Place: Room 8
 * People: Ujjwal, dminor, fred, Luca, Emilio
 
@@ -100,7 +100,7 @@
 * People: fred, rego, Andreu, Javi, Emilio
 
 #### Fonts
-* Date & Time: Tue 14th, 17:30-18:30
+* Date & Time: Tue 14th, 10:00-11:30
 * Place: Room 7
 * People: fred, Emilio
 
