@@ -98,6 +98,7 @@
 * Date & Time: Tue 14th, 15:30-17:00
 * Place: Room 7
 * People: fred, rego, Andreu, Javi, Emilio
+* Slides: [Shipping MathML in Chromium](https://people.igalia.com/fwang/2022-06-igalia-week-shipping-mathml-in-chromium/)
 
 #### Fonts
 * Date & Time: Tue 14th, 10:00-11:30
