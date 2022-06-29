@@ -6,10 +6,6 @@
 
 **Dates**: 13-14 June 2022
 
-**Wifi**:
-  * SSID: PALEXCO HOTSPOT
-  * Password: Palexco2022
-
 **Matrix room**: [`webengineshackfest:matrix.org`](https://matrix.to/#/#webengineshackfest:matrix.org)
 
 **IRC channel**: [`#webengineshackfest`](http://webchat.oftc.net/?channels=#webengineshackfest) on [OFTC](https://www.oftc.net/)
