@@ -143,7 +143,7 @@
 
 ## Notes
 
-* [2022 notes document] - includes all talks. Notes by Tim C.
+* [[2022 notes document]] - includes all talks. Notes by Tim C.
 
 ## Sponsors
 
