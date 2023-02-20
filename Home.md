@@ -143,7 +143,7 @@
 
 ## Notes
 
-* [Notes document](https://hackmd.io/@tchevalier/HyoJsT4K5) (on hackmd.io) - includes all talks. Notes by Tim C.; signed-in users can edit to correct errors/omissions.
+* [2022 notes document] - includes all talks. Notes by Tim C.
 
 ## Sponsors
 
