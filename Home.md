@@ -2,6 +2,8 @@
 
 **URL**: http://www.webengineshackfest.org/2023
 
+**Mastodon**: [@webhackfest@floss.social](https://floss.social/@webhackfest)
+
 **Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
 **Dates**: 5-7 June 2023
