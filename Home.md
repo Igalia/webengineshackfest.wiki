@@ -22,3 +22,4 @@ TODO
 
 ## Sponsors
 
+[![Web Engines Hackfest 2023 Sponsors](http://www.webengineshackfest.org/2023/img/sponsors.png "Web Engines Hackfest 2023 Sponsors")](http://www.webengineshackfest.org/2023/#sponsors)
