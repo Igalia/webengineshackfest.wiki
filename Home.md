@@ -16,9 +16,16 @@
 >
 > The Web Engines Hackfest 2023 will be fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
 
-## Scheduling
+# Scheduling
 
-TODO
+| Time | Monday 5th | Tuesday 6th | Wednesday 7th |
+| ------ | ------ | ------ | ------ |
+| **10:00-11:30** | **Kick-off introduction** | **Breakout Sessions** | **Breakout Sessions** |
+| *11:30-12:00* | *Break* | *Break* | *Break* |
+| **12:00-13:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
+| **15:00-16:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| **16:30-18:00** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
 
 ## Sponsors
 
