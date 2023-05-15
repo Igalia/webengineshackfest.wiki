@@ -26,7 +26,3 @@
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
 | **15:00-16:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
 | **16:30-18:00** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
-
-## Sponsors
-
-[![Web Engines Hackfest 2023 Sponsors](http://www.webengineshackfest.org/2023/img/sponsors.png "Web Engines Hackfest 2023 Sponsors")](http://www.webengineshackfest.org/2023/#sponsors)
