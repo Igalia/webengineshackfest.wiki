@@ -18,7 +18,7 @@
 
 # Scheduling
 
-| Time | Monday 5th | Tuesday 6th | Wednesday 7th |
+| Time CEST | Monday 5th | Tuesday 6th | Wednesday 7th |
 | ------ | ------ | ------ | ------ |
 | **10:00-11:30** | **Kick-off introduction** | **Breakout Sessions** | **Breakout Sessions** |
 | *11:30-12:00* | *Break* | *Break* | *Break* |
@@ -29,7 +29,7 @@
 
 ## Monday 5th
 
-| Time | Main Room | Side Room |
+| Time CEST | Main Room | Side Room |
 | ------ | ------ | ------ |
 | **10:00-10:30** | *Welcome* | |
 | **10:30-11:30** | **Kick-off introduction** | |
@@ -43,7 +43,7 @@
 
 ## Tuesday 6th
 
-| Time | Main Room | Side Room |
+| Time CEST | Main Room | Side Room |
 | ------ | ------ | ------ |
 | **10:00-11:30** | [**WinterCG**](https://github.com/Igalia/webengineshackfest/issues/14) | [**WebKit and Linux graphics**](https://github.com/Igalia/webengineshackfest/issues/15) |
 | *11:30-12:00* |  *Break* | *Break* |
@@ -54,7 +54,7 @@
 
 ## Wednesday 7th
 
-| Time | Main Room | Side Room |
+| Time CEST | Main Room | Side Room |
 | ------ | ------ | ------ |
 | **10:00-11:30** | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/16) | [**Maintenace of Chromium downstream**](https://github.com/Igalia/webengineshackfest/issues/9) |
 | *11:30-12:00* |  *Break* | *Break* |
