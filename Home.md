@@ -27,6 +27,38 @@
 | **15:00-16:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
 | **16:30-18:00** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
 
-## Sponsors
+## Monday 5th
 
-[![Web Engines Hackfest 2023 Sponsors](http://www.webengineshackfest.org/2023/img/sponsors.png "Web Engines Hackfest 2023 Sponsors")](http://www.webengineshackfest.org/2023/#sponsors)
+| Time | Main Room | Side Room |
+| ------ | ------ | ------ |
+| **10:00-10:30** | *Welcome* | |
+| **10:30-11:30** | **Kick-off introduction** | |
+| *11:30-12:00* | *Break* | *Break* | |
+| **12:00-12:45** | **Fallback Tab Dragging for Ozone/Wayland** by *Max Ihlenfeldt* | |
+| **12:45-13:30** | **Inside Kotlin/Wasm (or how your language could benefit from new proposals, like GC, EH, TFR)** by *Zalim Bashorov* | |
+| *13:30-15:00* | *Lunch* | *Lunch* |
+| **15:00-15:45** | **Status of the WPE & GTK WebKit ports** by *Žan Doberšek* | |
+| **15:45-16:30** | **Servo 2023** by *Delan Azabani* | |
+| **16:30-17:15** | **Ladybird: Building a new browser from scratch** by *Andreas Kling* | |
+
+## Tuesday 6th
+
+| Time | Main Room | Side Room |
+| ------ | ------ | ------ |
+| **10:00-11:30** | [**WinterCG**](https://github.com/Igalia/webengineshackfest/issues/14) | [**WebKit and Linux graphics**](https://github.com/Igalia/webengineshackfest/issues/15) |
+| *11:30-12:00* |  *Break* | *Break* |
+| **12:00-13:30** | [**Wasm GC in JavaScriptCore**](https://github.com/Igalia/webengineshackfest/issues/12) | [**Updates on accelerated compositing in WebKitGTK**](https://github.com/Igalia/webengineshackfest/issues/18) |
+| *13:30-15:00* |  *Lunch* | *Lunch* |
+| **15:00-16:30** | [**Standards and Web Performance**](https://github.com/Igalia/webengineshackfest/issues/8) | [**Wayland**](https://github.com/Igalia/webengineshackfest/issues/13) |
+| **16:30-18:00** | [**Cross-Shadow Root IDREF associations**](https://github.com/Igalia/webengineshackfest/issues/10) | [**Test262, Testing JavaScript Conformance**](https://github.com/Igalia/webengineshackfest/issues/19) |
+
+## Wednesday 7th
+
+| Time | Main Room | Side Room |
+| ------ | ------ | ------ |
+| **10:00-11:30** | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/16) | [**Maintenace of Chromium downstream**](https://github.com/Igalia/webengineshackfest/issues/9) |
+| *11:30-12:00* |  *Break* | *Break* |
+| **12:00-13:30** | [**WebViews and Apps**](https://github.com/Igalia/webengineshackfest/issues/11) | [**Getting into web engine contributing**](https://github.com/Igalia/webengineshackfest/issues/20) |
+| *13:30-15:00* |  *Lunch* | *Lunch* |
+| **15:00-16:30** | [**Wolvic: An open source XR browser**](https://github.com/Igalia/webengineshackfest/issues/17) |  |
+| **16:30-18:00** | |  |
