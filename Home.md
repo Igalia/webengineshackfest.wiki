@@ -62,3 +62,7 @@
 | *13:30-15:00* |  *Lunch* | *Lunch* |
 | **15:00-16:30** | [**Wolvic: An open source XR browser**](https://github.com/Igalia/webengineshackfest/issues/17) |  |
 | **16:30-18:00** | |  |
+
+## Sponsors
+
+[![Web Engines Hackfest 2023 Sponsors](http://www.webengineshackfest.org/2023/img/sponsors.png "Web Engines Hackfest 2023 Sponsors")](http://www.webengineshackfest.org/2023/#sponsors)
