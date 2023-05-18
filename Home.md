@@ -18,6 +18,8 @@
 
 # Scheduling
 
+Calendar: https://calendar.google.com/calendar/embed?src=8e9b5d95ff4913df740244fcf58cdbe4ecdd211036169a8dd8d24de6e7a6d769%40group.calendar.google.com
+
 | Time CEST | Monday 5th | Tuesday 6th | Wednesday 7th |
 | ------ | ------ | ------ | ------ |
 | **10:00-11:30** | **Kick-off introduction** | **Breakout Sessions** | **Breakout Sessions** |
