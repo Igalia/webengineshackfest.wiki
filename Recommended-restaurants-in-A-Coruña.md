@@ -3,7 +3,6 @@
 *The distance specified is the distance from Palexco.*
 
 * [A Factoría Verde](https://www.tripadvisor.es/Restaurant_Review-g187507-d9711728-Reviews-A_Factoria_Verde-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Delicious, creative, and very high-quality vegan food and desserts with Galician and Argentinian influence.
-* [Adega O Bebedeiro](https://www.tripadvisor.es/Restaurant_Review-g187507-d787830-Reviews-Adega_O_Bebedeiro-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.4km): Galician food.
 * [A Nova Lanchiña](https://www.tripadvisor.com/Restaurant_Review-g187507-d3410301-Reviews-A_Nova_Lanchina-La_Coruna_Province_of_A_Coruna_Galicia.html) (2km): Galician cuisine (with the famous octopus *á feira*). They have a couple of vegetarian options.
 * [Breen's Tavern](https://www.tripadvisor.es/Restaurant_Review-g187507-d4995488-Reviews-The_Breen_s_Tavern-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): The tavern has a good offering of drinks (beer, wine, soft-drinks) and tapas.
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Tapas bar with a good selection of vegetarian (and a few vegan options).
