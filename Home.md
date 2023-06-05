@@ -51,7 +51,7 @@ Calendar: https://calendar.google.com/calendar/embed?src=8e9b5d95ff4913df740244f
 | *11:30-12:00* |  *Break* | *Break* |
 | **12:00-13:30** | [**Wasm GC in JavaScriptCore**](https://github.com/Igalia/webengineshackfest/issues/12) | [**Updates on accelerated compositing in WebKitGTK**](https://github.com/Igalia/webengineshackfest/issues/18) |
 | *13:30-15:00* |  *Lunch* | *Lunch* |
-| **15:00-16:30** | [**Standards and Web Performance**](https://github.com/Igalia/webengineshackfest/issues/8) | [**Wayland**](https://github.com/Igalia/webengineshackfest/issues/13) |
+| **15:00-16:30** | [**Standards and Web Performance**](https://github.com/Igalia/webengineshackfest/issues/8) | [**Chromium/Wayland**](https://github.com/Igalia/webengineshackfest/issues/13) |
 | **16:30-18:00** | [**Cross-Shadow Root IDREF associations**](https://github.com/Igalia/webengineshackfest/issues/10) | [**Test262, Testing JavaScript Conformance**](https://github.com/Igalia/webengineshackfest/issues/19) |
 
 ## Wednesday 7th
