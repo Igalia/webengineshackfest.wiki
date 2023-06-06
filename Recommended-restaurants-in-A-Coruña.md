@@ -7,10 +7,9 @@
 * [Breen's Tavern](https://www.tripadvisor.es/Restaurant_Review-g187507-d4995488-Reviews-The_Breen_s_Tavern-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): The tavern has a good offering of drinks (beer, wine, soft-drinks) and tapas.
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Tapas bar with a good selection of vegetarian (and a few vegan options).
 * [Comarea](https://www.tripadvisor.es/Restaurant_Review-g187507-d3166462-Reviews-Comarea-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Galician food.
-* [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Thai street food restaurant which can prepare several of their dishes to vegan standards.
+* [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Asian street food restaurant which can prepare several of their dishes to vegan standards.
 * [El de Alberto](https://www.tripadvisor.es/Restaurant_Review-g187507-d2187063-Reviews-El_De_Alberto-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Modern Galician food.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): Italian restaurant, vegan pizza avialable.
-* [Lovely Food Cafetería Vitale](https://www.tripadvisor.com/Restaurant_Review-g187507-d13343101-Reviews-Vitale-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Organic restaurant with many vegan and vegetarian options.
 * [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Indian food.
 * [Nakama Sushi Fusion](https://www.tripadvisor.es/Restaurant_Review-g187507-d15244623-Reviews-Nakama_Sushi_Fusion-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Japanese food.
 * [O Fieital](https://www.tripadvisor.es/Restaurant_Review-g187507-d4606650-Reviews-O_Fieital-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Galician food.
