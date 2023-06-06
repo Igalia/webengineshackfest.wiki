@@ -63,7 +63,7 @@ Calendar: https://calendar.google.com/calendar/embed?src=8e9b5d95ff4913df740244f
 | **12:00-13:30** | [**WebViews and Apps**](https://github.com/Igalia/webengineshackfest/issues/11) | [**Getting into web engine contributing**](https://github.com/Igalia/webengineshackfest/issues/20) |
 | *13:30-15:00* |  *Lunch* | *Lunch* |
 | **15:00-16:30** | [**Wolvic: An open source XR browser**](https://github.com/Igalia/webengineshackfest/issues/17) | [**Improving developer experience through standards**](https://github.com/Igalia/webengineshackfest/issues/21) |
-| **16:30-18:00** | |  |
+| **16:30-18:00** | [**Cross-Shadow Root IDREF associations**](https://github.com/Igalia/webengineshackfest/issues/10) |  |
 
 ## Sponsors
 
