@@ -56,7 +56,7 @@ Calendar: https://calendar.google.com/calendar/embed?src=8e9b5d95ff4913df740244f
 
 ## Wednesday 7th
 
-| Time CEST | Main Room (room 9) | Side Room (room 8) |
+| Time CEST | Main Room (room 8) | Side Room (room 9) |
 | ------ | ------ | ------ |
 | **10:00-11:30** | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/16) | [**Maintenace of Chromium downstream**](https://github.com/Igalia/webengineshackfest/issues/9) |
 | *11:30-12:00* |  *Break* | *Break* |
