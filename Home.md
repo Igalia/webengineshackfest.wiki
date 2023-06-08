@@ -36,12 +36,12 @@ Calendar: https://calendar.google.com/calendar/embed?src=8e9b5d95ff4913df740244f
 | **10:00-10:30** | *Welcome* | |
 | **10:30-11:30** | **Kick-off introduction** | |
 | *11:30-12:00* | *Break* | *Break* | |
-| **12:00-12:45** | **JavaScript Modules: Past, Present, and Future** by *Nicolò Ribaudo* | |
-| **12:45-13:30** | **Inside Kotlin/Wasm (or how your language could benefit from new proposals, like GC, EH, TFR)** by *Zalim Bashorov* | |
+| **12:00-12:45** | [**JavaScript Modules: Past, Present, and Future** by *Nicolò Ribaudo*](https://youtu.be/USQ6MOEn0Go?list=PL4sEzdAGvRgD5vjhecZhBFEEqUV_a_rAD) | |
+| **12:45-13:30** | [**Inside Kotlin/Wasm (or how your language could benefit from new proposals, like GC, EH, TFR)** by *Zalim Bashorov*](https://youtu.be/r3Wad3fR8aQ?list=PL4sEzdAGvRgD5vjhecZhBFEEqUV_a_rAD) | |
 | *13:30-15:00* | *Lunch* | *Lunch* |
-| **15:00-15:45** | **Status of the WPE & GTK WebKit ports** by *Žan Doberšek* | |
-| **15:45-16:30** | **Servo 2023** by *Delan Azabani* | |
-| **16:30-17:15** | **Ladybird: Building a new browser from scratch** by *Andreas Kling* | |
+| **15:00-15:45** | [**Status of the WPE & GTK WebKit ports** by *Žan Doberšek*](https://youtu.be/ZyeSwZYQeDw?list=PL4sEzdAGvRgD5vjhecZhBFEEqUV_a_rAD) | |
+| **15:45-16:30** | [**Servo 2023** by *Delan Azabani*](https://youtu.be/pfk8s5OD99A?list=PL4sEzdAGvRgD5vjhecZhBFEEqUV_a_rAD) | |
+| **16:30-17:15** | [**Ladybird: Building a new browser from scratch** by *Andreas Kling*](https://youtu.be/De8N1zrQwRs?list=PL4sEzdAGvRgD5vjhecZhBFEEqUV_a_rAD) | |
 
 ## Tuesday 6th
 
