@@ -1,5 +1,8 @@
 # Maintenace of Chromium downstream
 
+* Date: 7th Jun 2023
+* Issue: https://github.com/Igalia/webengineshackfest/issues/9
+
 Dape starts the session.  Attendants introduces by themselves. Most of attendants are interested in managing the downstream project and have experiences to work on the downstream projects. (E.g. Ozone/Wayland, Gecko/Firefox, Never Whale, and so on)
 
 

@@ -1,5 +1,8 @@
 # Wolvic: An open source XR browser
 
+* Date: 7th June 2023
+* Issue: https://github.com/Igalia/webengineshackfest/issues/17
+
 Felipe: welcome, will start with the presentation. One of the people at Igalia working on Wolvic browser for VR. Today we will talk about Wolvic. (presents slides)
 
 alex: About the last slide you mentioned (eye tracking). How do you think this is integrated in browser?

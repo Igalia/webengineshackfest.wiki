@@ -1,5 +1,8 @@
 # Getting into web engine contributing
 
+* Date: 7th Jun 2023
+* Issue: https://github.com/Igalia/webengineshackfest/issues/20
+
 CanadaHonk: (presents slides)
 
 Emilio: I'm surprised to see you say that MozillaBuild is easy.

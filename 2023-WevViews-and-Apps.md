@@ -1,5 +1,8 @@
 # Apps Using Web Engines @ WEHF
 
+* Date: 7th June 2023
+* Issue: https://github.com/Igalia/webengineshackfest/issues/11
+
 log (correct inline as you see fit)
 
 * Intros

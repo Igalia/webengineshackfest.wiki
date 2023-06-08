@@ -1,5 +1,8 @@
 # Servo
 
+* Date: 7th Jun 2023
+* Issue: https://github.com/Igalia/webengineshackfest/issues/16
+
 ## Syncing stylo and webrender changes
 
 Emilio: ideally we can have something similar to how we sync WPT, with the caveat that we can’t drop anything like we do with tests

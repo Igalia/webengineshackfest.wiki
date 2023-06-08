@@ -1,9 +1,7 @@
-
 # WebKit and Linux graphics
 
-* June 6th, 2023
+* Date: June 6th, 2023
 * Issue: https://github.com/Igalia/webengineshackfest/issues/15
-* See also: https://notes.igalia.com/U_0jsic_ThaSPUZEs-JzeQ?edit
 
 Presentation content:
 
