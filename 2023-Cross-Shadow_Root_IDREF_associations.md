@@ -30,13 +30,6 @@ SLIDES: https://people.igalia.com/alice/shadow-idrefs/
 
 Alice: (describes slides) "What problem/s are we trying to solve?" these three problems have a lot of overlap.
 
-further cases: in the previous meeting, we identified three cases:
-```
-<x-input>: custom elements which essentially wrap a single native element and expose it's apis
-<x-datepicker>: custom elements  which compose multiple native elements and maybe need to ship ax data across shadowroot in many-to-many way
-<novel-element>: custom implementations of ui patterns yet to be developed or standardized
-```
-
 Alice: First problem examples - "Wrapping semantic elements" slides. Example of "has a" relationship trying to fix a "is a" relationship. The second example is my opinion that is should work, because it is common enough, maybe someone disagrees.
 
 Alice: Second problem example - "Serializing Element-type IDL attributes" slides.
