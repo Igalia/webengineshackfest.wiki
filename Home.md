@@ -1,6 +1,6 @@
 # Web Engines Hackfest 2024
 
-**URL**: http://www.webengineshackfest.org/
+**URL**: https://www.webengineshackfest.org/
 
 **Mastodon**: [@webhackfest@floss.social](https://floss.social/@webhackfest)
 
