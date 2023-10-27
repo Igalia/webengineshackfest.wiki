@@ -1,3 +1,1 @@
-# Web Engines Hackfest
-
-URL: http://www.webengineshackfest.org/
+https://www.webengineshackfest.org/
