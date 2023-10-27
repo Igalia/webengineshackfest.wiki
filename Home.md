@@ -16,7 +16,7 @@
 >
 > The Web Engines Hackfest 2024 will be fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
 
-# Scheduling
+## Scheduling
 
 TBD
 
