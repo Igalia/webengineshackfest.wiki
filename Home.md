@@ -21,7 +21,7 @@
 #### Web Engines Rendering in Linux: sharing ideas and solutions
 * Date & Time: Mon 3th, TBD
 * Place: TBD
-* People: @alexgcastro
+* People: alexg, cgarcia, nzimmermann, magomez
 
 * Description
 We want to bring together developers from various web engines to delve into the complexities of rendering architecture on Linux platforms. This collaborative discussion aims to shed light on the diverse approaches and technologies employed by different engines to achieve the best rendering performance. Maybe we can talk about other platforms but main goal is Linux and its nuances, such as: wayland integration, DRM rendering, buffer sharing, multiprocess communication and roles, etc.
