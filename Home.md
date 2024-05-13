@@ -38,7 +38,7 @@
 | *11:30-12:00* | *Break* | *Break* | |
 | **12:00-12:30** | [**Firefox Wayland post mortem** by *Martin Stransky*](https://webengineshackfest.org/#firefox-wayland) | |
 | **12:30-13:00** | [**The journey towards stabilizing Chromium’s Wayland support** by *Max Ihlenfeldt*](https://webengineshackfest.org/#chromium-wayland) | |
-| **13:00-13:30** | [**Nova JavaScript Engine - Exploring a Data-Oriented Engine Design** by *Aapo Alasuutar*](https://webengineshackfest.org/#nova) | |
+| **13:00-13:30** | [**Nova JavaScript Engine - Exploring a Data-Oriented Engine Design** by *Aapo Alasuutari*](https://webengineshackfest.org/#nova) | |
 | *13:30-15:30* | *Lunch* | *Lunch* |
 | **15:30-16:00** | [**Sustainable Futures: Funding the Web Ecosystem** by *Stephanie Stimac*](https://webengineshackfest.org/#funding) | |
 | **16:00-16:30** | [**History of WebGPU in Deno** by *Leo Kettmeir*](https://webengineshackfest.org/#deno) | |
