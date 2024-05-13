@@ -18,6 +18,40 @@
 
 ## Scheduling
 
+
+| Time CEST | Monday 3rd | Tuesday 4th | Wednesday 5th |
+| ------ | ------ | ------ | ------ |
+| **10:00-11:30** | **Kick-off introduction** <br> **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| *11:30-12:00* | *Break* | *Break* | *Break* |
+| **12:00-13:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
+| **15:00-16:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| **16:30-18:00** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+
+### Monday 3rd
+
+| Time CEST | Main Room (room 8) | Side Room (room 9) |
+| ------ | ------ | ------ |
+| **10:00-10:30** | *Welcome* | |
+| **10:30-11:00** | **Kick-off introduction** | |
+| **11:00-11:30** | [**The Future of Source Maps** by *Jonathan Kuperman*](https://webengineshackfest.org/#source-maps) | |
+| *11:30-12:00* | *Break* | *Break* | |
+| **12:00-12:30** | [**Firefox Wayland post mortem** by *Martin Stransky*](https://webengineshackfest.org/#firefox-wayland) | |
+| **12:30-13:00** | [**The journey towards stabilizing Chromium’s Wayland support** by *Max Ihlenfeldt*](https://webengineshackfest.org/#chromium-wayland) | |
+| **13:00-13:30** | [**Nova JavaScript Engine - Exploring a Data-Oriented Engine Design** by *Aapo Alasuutar*](https://webengineshackfest.org/#nova) | |
+| *13:30-15:30* | *Lunch* | *Lunch* |
+| **15:30-16:00** | [**Sustainable Futures: Funding the Web Ecosystem** by *Stephanie Stimac*](https://webengineshackfest.org/#funding) | |
+| **16:00-16:30** | [**History of WebGPU in Deno** by *Leo Kettmeir*](https://webengineshackfest.org/#deno) | |
+| **16:30-17:00** | [**Blitz: a truly modular, hackable web renderer** by *Nico Burns*](https://webengineshackfest.org/#blitz) | |
+| **17:00-17:30** | [**LBSE - Status of the Layer-Based SVG Engine** by *Nikolas Zimmermann*](https://webengineshackfest.org/#lbse) | |
+| **17:30-18:00** | | |
+
+### Tuesday 6th
+
+TBD
+
+### Wednesday 7th
+
 TBD
 
 ## Sponsors
