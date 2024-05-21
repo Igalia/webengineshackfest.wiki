@@ -56,3 +56,4 @@ TBD
 
 ## Sponsors
 
+[![Web Engines Hackfest 2024 Sponsors](https://webengineshackfest.org/img/sponsors.webp "Web Engines Hackfest 2024 Sponsors")](https://www.webengineshackfest.org/2024/#sponsors)
