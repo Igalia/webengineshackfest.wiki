@@ -2,7 +2,7 @@ A nice trick is looking places up on Google Map and then there are usually links
 
 ### Vegan options:
 
-* Senpan: Asian/Galician fusion. You can pick a wok base and add ingredients, and their is a verduras (vegetable) base. The waiter speaks English.
+* Senpan: Asian/Galician fusion. You can pick a wok base and add ingredients, and there is a verduras (vegetable) base. The waiter speaks English.
 * Kohlanta: all kinds of Asian food, they have vegan Nasi Goreng, vegan pad Thai and vegan dumplings.
 * Seul Soul: Korean food. Many dishes can be made vegan.
 * Thai Bangkok: Thai food. Many dishes can be made vegan. Very tasty.
