@@ -1,0 +1,25 @@
+A nice trick is looking places up on Google Map and then there are usually links to their website (where you might be able to see the menu from the drop down usually named "Carta"), or links to delivery websites (the menu available for delievery might be more limited than the menu on site). You can usually find out about the ingredients there or see if they label anything with "vegano/vegana" or "vegetariano/vegetariana".
+
+### Vegan options:
+
+* Senpan: Asian/Galician fusion. You can pick a wok base and add ingredients, and their is a verduras (vegetable) base. The waiter speaks English.
+* Kohlanta: all kinds of Asian food, they have vegan Nasi Goreng, vegan pad Thai and vegan dumplings.
+* Seul Soul: Korean food. Many dishes can be made vegan.
+* Thai Bangkok: Thai food. Many dishes can be made vegan. Very tasty.
+* Al Wahab: Lebanese food with many vegan options.
+
+### Vegetarian options (with dairy and eggs):
+
+* La Piadina Rimense (at Juana de Vega): They have frozen yogurt, smoothies, full salads, piadinas (Italian flatbread) and rolls with various fillings. There is a “Piadina veggie” section for vegetarian piadinas. The food comes out very quickly at the counter.
+* La Tagliatella (at Alfredo Vicenti): Italian food, so a lot of cheese-based dishes. You can pick from a wide range of pasta with a wide range of toppings, some of them vegetarian.
+* La Mafia se sienta a la mesa (at Praza Galicia): Italian food.
+
+## Good place for coffee near Riazor
+
+- Café Veracruz Boutique: good deserts and the coffee is also decent, a lot of seats.
+- Inzo Coffee Designer: good coffee with a lot of seats
+- WACO: good coffee, not a lot of seats
+- Siboney (at Ferrol): they supply the coffee to many local restaurants and have a wide range of coffees & methods to choose from. Not a lot of seats.
+- Astro Café (at San Andrés): decent coffee, no seats.
+- Santander Work Café: it's also a co-working space.
+- Bonilla A La Vista (at Juan Florez): it's a famous Churro place of A Coruña, with okay coffee and quite a few seats.
