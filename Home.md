@@ -46,13 +46,27 @@
 | **17:00-17:30** | [**LBSE - Status of the Layer-Based SVG Engine** by *Nikolas Zimmermann*](https://webengineshackfest.org/#lbse) | |
 | **17:30-18:00** | | |
 
-### Tuesday 6th
+### Tuesday 4th
 
-TBD
+| Time CEST | Main Room (room 8) | Side Room (room 9) |
+| ------ | ------ | ------ |
+| **10:00-11:30** | [**Web Engines Rendering in Linux: sharing ideas and solutions**](https://github.com/Igalia/webengineshackfest/issues/26) |  |
+| *11:30-12:00* |  *Break* | *Break* |
+| **12:00-13:30** | [**Standardization across layers: Experiences with HTML, JS and Unicode**](https://github.com/Igalia/webengineshackfest/issues/27) | [**Demoing the new WebKit Container SDK**](https://github.com/Igalia/webengineshackfest/issues/31) |
+| *13:30-15:00* |  *Lunch* | *Lunch* |
+| **15:00-16:30** | [**Trusted Types and The Sanitizer API**](https://github.com/Igalia/webengineshackfest/issues/32) | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/28) |
+| **16:30-18:00** | [**How to build a new feature for the web platform — and make it a success with developers 2024**](https://github.com/Igalia/webengineshackfest/issues/24) |[**Wolvic: a browser for WebXR applications**](https://github.com/Igalia/webengineshackfest/issues/35)  |
 
-### Wednesday 7th
+### Wednesday 5th
 
-TBD
+| Time CEST | Main Room (room 8) | Side Room (room 9) |
+| ------ | ------ | ------ |
+| **10:00-11:30** | [**WinterCG**](https://github.com/Igalia/webengineshackfest/issues/29) |  |
+| *11:30-12:00* |  *Break* | *Break* |
+| **12:00-13:30** | [**JavaScript standardization**](https://github.com/Igalia/webengineshackfest/issues/25) |  |
+| *13:30-15:00* |  *Lunch* | *Lunch* |
+| **15:00-16:30** | [**Testing OS-specific accessibility APIs in WPT - can it be done??**](https://github.com/Igalia/webengineshackfest/issues/30) | [**WPE-Android status update**](https://github.com/Igalia/webengineshackfest/issues/34) |
+| **16:30-18:00** | [**Compiling JavaScript ahead of time**](https://github.com/Igalia/webengineshackfest/issues/33) |  |
 
 ## Sponsors
 
