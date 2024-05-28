@@ -43,7 +43,7 @@
 | **15:30-16:00** | [**Sustainable Futures: Funding the Web Ecosystem** by *Stephanie Stimac*](https://webengineshackfest.org/#funding) | |
 | **16:00-16:30** | [**History of WebGPU in Deno** by *Leo Kettmeir*](https://webengineshackfest.org/#deno) | |
 | **16:30-17:00** | [**Blitz: a truly modular, hackable web renderer** by *Nico Burns*](https://webengineshackfest.org/#blitz) | |
-| **17:00-17:30** | [**LBSE - Status of the Layer-Based SVG Engine** by *Nikolas Zimmermann*](https://webengineshackfest.org/#lbse) | |
+| **17:00-17:30** | [**Status of the Layer-Based SVG Engine in WebKit** by *Nikolas Zimmermann*](https://webengineshackfest.org/#lbse) | |
 | **17:30-18:00** | | |
 
 ### Tuesday 4th
