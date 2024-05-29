@@ -23,3 +23,4 @@ A nice trick is looking places up on Google Map and then there are usually links
 - Astro Café (at San Andrés): decent coffee, no seats.
 - Santander Work Café: it's also a co-working space.
 - Bonilla A La Vista (at Juan Florez): it's a famous Churro place of A Coruña, with okay coffee and quite a few seats. It would be a bit weird  to use laptops there.
+- La Piadina Rimense (at Juana de Vega): as mentioned above you can also use laptops there. They have a lot of power outlets.
