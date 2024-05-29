@@ -12,7 +12,7 @@ A nice trick is looking places up on Google Map and then there are usually links
 * La Piadina Rimense (at Juana de Vega): They have frozen yogurt, smoothies, full salads, piadinas (Italian flatbread) and rolls with various fillings. There is a “Piadina veggie” section for vegetarian piadinas. The food comes out very quickly at the counter. They also have coffee and a lot of power outlets.
 * La Tagliatella (at Alfredo Vicenti): Italian food, so a lot of cheese-based dishes. You can pick from a wide range of pasta with a wide range of toppings, some of them vegetarian.
 * La Mafia se sienta a la mesa (at Praza Galicia): Italian food.
-* Seul Soul: Korean food. Many dishes can be made vegetarian.
+* Seul Soul: Korean food. Many dishes can be made vegetarian (it may be possible to ask them to remove the egg and make it vegan).
 
 ## Good place for coffee near Riazor
 
