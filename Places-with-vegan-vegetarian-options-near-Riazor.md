@@ -17,7 +17,7 @@ A nice trick is looking places up on Google Map and then there are usually links
 ## Good place for coffee near Riazor
 
 - Café Veracruz Boutique: good deserts and the coffee is also decent, a lot of seats. It's okay-ish to use laptops there.
-- Inzo Coffee Designer: good coffee with a lot of seats. They have a "30min max of laptop use" sign but aren't really enforcing it.
+- Inzo Coffee Designer: good coffee with a lot of seats. They have a "30min max of laptop use" sign but aren't really enforcing it. They have power outlets.
 - WACO: good coffee, not a lot of seats, not very suitable for using laptops.
 - Siboney (at Ferrol): they supply the coffee to many local restaurants and have a wide range of coffees & methods to choose from. Not a lot of seats.
 - Astro Café (at San Andrés): decent coffee, no seats.
