@@ -66,7 +66,7 @@
 | **12:00-13:30** | [**JavaScript standardization**](https://github.com/Igalia/webengineshackfest/issues/25) | [**WebKit and Skia**](https://github.com/Igalia/webengineshackfest/issues/36) |
 | *13:30-15:00* |  *Lunch* | *Lunch* |
 | **15:00-16:30** | [**Testing OS-specific accessibility APIs in WPT - can it be done??**](https://github.com/Igalia/webengineshackfest/issues/30) | [**WPE-Android status update**](https://github.com/Igalia/webengineshackfest/issues/34) |
-| **16:30-18:00** | [**Compiling JavaScript ahead of time**](https://github.com/Igalia/webengineshackfest/issues/33) |  |
+| **16:30-18:00** | [**Compiling JavaScript ahead of time**](https://github.com/Igalia/webengineshackfest/issues/33) | [**Reference Targets for Cross-Shadow Root IDREF associations**](https://github.com/Igalia/webengineshackfest/issues/38)  |
 
 ## Sponsors
 
