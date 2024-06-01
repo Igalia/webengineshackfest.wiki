@@ -5,7 +5,8 @@ A nice trick is looking places up on Google Map and then there are usually links
 * Senpan: Asian/Galician fusion. You can pick a wok base and add ingredients. There are verduras (vegetable) base and base of different carbs like rice. And there are many toppings or sauce options that are vegan. The waiter speaks English.
 * Kohlanta: all kinds of Asian food, they have vegan Nasi Goreng, vegan pad Thai and vegan dumplings.
 * Thai Bangkok: Thai food. Many dishes can be made vegan. Very tasty. Waiters speak English.
-* Al Wahab: Lebanese food with many vegan options.
+* Al Wahab: Lebanese food with many vegan options. The place is a bit small.
+* El Rincón de Alba: International food. They have a vegan menu and a non-vegan menu. The place is a bit small but they have outdoor seats.
 
 ### Vegetarian options (with dairy and eggs):
 
