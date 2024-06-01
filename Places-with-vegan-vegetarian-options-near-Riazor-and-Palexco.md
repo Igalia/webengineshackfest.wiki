@@ -7,6 +7,7 @@ A nice trick is looking places up on Google Map and then there are usually links
 * Thai Bangkok: Thai food. Many dishes can be made vegan. Very tasty. Waiters speak English.
 * Al Wahab: Lebanese food with many vegan options. The place is a bit small.
 * El Rincón de Alba: International food. They have a vegan menu and a non-vegan menu. The place is a bit small but they have outdoor seats.
+* Restaurante FU 福餐厅: Chinese food. They have a Platos Vegetarianos section in the menu that contain some typical vegan Chinese food.
 
 ### Vegetarian options (with dairy and eggs):
 
