@@ -1,4 +1,4 @@
-A nice trick is looking places up on Google Map and then there are usually links to their website (where you might be able to see the menu from the drop down usually named "Carta"), or links to delivery websites (the menu available for delievery might be more limited than the menu on site). You can usually find out about the ingredients there or see if they label anything with "vegano/vegana" or "vegetariano/vegetariana".
+A nice trick is looking places up on Google Map and then there are usually links to their website (where you might be able to see the menu from the drop down usually named "Carta"), or links to delivery websites (the menu available for delievery might be more limited than the menu on site). You can usually find out about the ingredients there or see if they label anything with "vegano/vegana" or "vegetariano/vegetariana" (this is more common for restaurants on Just Eat, where they can label items in the delivery menu as "vegano" or "vegetariano").
 
 ### Vegan options:
 
