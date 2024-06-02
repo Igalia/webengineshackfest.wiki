@@ -6,6 +6,8 @@
 
 **Twitter**: [@webhackfest](https://twitter.com/webhackfest)
 
+**YouTube**:[@webhackfest](https://youtube.com/@webhackfest?si=wq-ou8yRup98XumF)
+
 **Dates**: 3-5 June 2024
 
 **Matrix room**: [`webengineshackfest:matrix.org`](https://matrix.to/#/#webengineshackfest:matrix.org)
