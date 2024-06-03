@@ -34,7 +34,7 @@
 
 | Time CEST | Main Room (room 8) | Side Room (room 9) |
 | ------ | ------ | ------ |
-| **10:00-10:30** | *Welcome* | |
+| **10:00-10:30** | *Registration* | |
 | **10:30-11:00** | **Kick-off introduction** | |
 | **11:00-11:30** | [**The Future of Source Maps** by *Jonathan Kuperman*](https://webengineshackfest.org/#source-maps) | |
 | *11:30-12:00* | *Break* | *Break* | |
@@ -52,7 +52,7 @@
 
 | Time CEST | Main Room (room 8) | Side Room (room 9) |
 | ------ | ------ | ------ |
-| **10:00-11:30** | [**Web Engines Rendering in Linux: sharing ideas and solutions**](https://github.com/Igalia/webengineshackfest/issues/26) |  |
+| **10:00-11:30** | [**Web Engines Rendering in Linux: sharing ideas and solutions**](https://github.com/Igalia/webengineshackfest/issues/26) | [**Funding the Web Ecosystem**](https://github.com/Igalia/webengineshackfest/issues/40) |
 | *11:30-12:00* |  *Break* | *Break* |
 | **12:00-13:30** | [**Standardization across layers: Experiences with HTML, JS and Unicode**](https://github.com/Igalia/webengineshackfest/issues/27) | [**Demoing the new WebKit Container SDK**](https://github.com/Igalia/webengineshackfest/issues/31) |
 | *13:30-15:00* |  *Lunch* | *Lunch* |
