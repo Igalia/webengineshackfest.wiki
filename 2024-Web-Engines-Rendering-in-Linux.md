@@ -132,5 +132,5 @@ Antonio: does it change much the architecture in desktop, embedded? Does it comp
 Alex: APIs are the same but you are going to use them differently depending on your goals. DMABuf is a good example, it's complex but you have more flexibility to squeeze the hardware. IN case of WPE we want to have the complexity and we want to be able to decide how to allocate all the different buffers (media, webgl, tiles from rendering).
 
 
-Dape: will link a presentation (TODO: link!)
+Dape links a presentation about Chromium rendering architecture: https://www.youtube.com/watch?v=K2QHdgAKP-s
 
