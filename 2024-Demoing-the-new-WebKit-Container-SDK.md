@@ -1,7 +1,7 @@
 # WEH 2024 - Demoing the new WebKit Container SDK
 
 * GitHub issue: https://github.com/Igalia/webengineshackfest/issues/31
-* Slides: TODO(add link)
+* Slides: https://notes.igalia.com/p/DQI8U3r7q#/
 
 ## Notes
 
