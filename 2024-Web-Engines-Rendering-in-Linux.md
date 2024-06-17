@@ -6,7 +6,7 @@
 
 Alex García Castro (Igalia) introduces the session. We will have representatives of WebKit, Chromium, Gecko and Servo.
 
-Martin Stransky (Red Hat) presents for Firefox. TODO: link slides
+Martin Stransky (Red Hat) presents for Firefox. https://github.com/stransky/slides/tree/master/WebEngines2024/Dmabuf
 Some points:
 * DMABuf provides access to GPU memory, but some operations are slow--specially reading. Used it to share buffers between processes.
     * Creation: imported from VA-API, direct creation (tricky) or derived from EGLImage/EGL frame buffer (latter: only NVIDIA, not working correctly Intel/AMD)
@@ -79,7 +79,7 @@ Antonio Gomes (Igalia), talks about what Chromium does (no slides)
 * The visualzation process is a specific process?
     * Yes, it's called the GPU process. In the traditional path it would be the process that issues GL commands. In more modern stacks we generate display lists and higher level abstractions.
 * Do you have layers that are later composited?
-    * In the end, the layers idea is still there but the decision of what's a layer it's made in the very last stage. Sometimes you are going to end painting a huge alpha channel for background witha  few strings of text; in the very last stage we will only decide to paint the fonts on top. It's able to reorder things, squash them, etc. in the last moment.
+    * In the end, the layers idea is still there but the decision of what's a layer it's made in the very last stage. Sometimes you are going to end painting a huge alpha channel for background with a  few strings of text; in the very last stage we will only decide to paint the fonts on top. It's able to reorder things, squash them, etc. in the last moment.
     * tiles take memory but also bandwidth when being uploaded to the GPU instead of zero-copy.
     * Many reasons to make decisions in the very last moment.
 
@@ -115,7 +115,7 @@ Antonio Gomes (Igalia), talks about what Chromium does (no slides)
     * Martin: use GTK3 to render widgets but moved to native. Can you render in a Wayland compositor with no GTK? GTK uses Cairo and paints to a surface, Firefox customizes their own Cairo, we paint UI by GTK to Cairo surface and just put it to the screen, before we moved to painting in the renderer. We don't use GTK3 in EGL. There are other parts; GTK3 used for system integration (get info about the system) we don't use it like a typical GNOME application.
 
 Alex: so you actually use wayland for rendering and use GTK3 for other things?
-    * TODO: track response
+    * The answer we remember (alex) is that firefox uses GTK3 wayland integration, it uses the subsurfaces wayland to allow the rendering in the wayland surface that gtk provides.
 
 Nikolas: asking if there any larger changes incoming in other browsers? In WebKit we are doing quite traditional things, we render and share the buffer, we don't share display lists. We current look into understanding how others do and work towards a similar architecture with display lists, but is this the final design for other browsers?
     * Emilio: we are doing a bunch of changes in Gecko but not the general architecture is not going to change. We deal with display lists in gecko and we would like to offload more to webrenderer but the bigger picture is not changing.
