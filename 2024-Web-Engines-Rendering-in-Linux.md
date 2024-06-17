@@ -21,8 +21,7 @@ Questions:
     * Best way is to paint with the GPU and buffer contents always stay in the GPU. Rendering with CPU and then uploading the buffer contents is what's slower. 
 * alex: what do you use for buffer sharing between processes, how you pass frames around?
     * Passing the file descriptors and a few flags (modifiers, etc), the re-import as EGLImages.
-* We pass the display list to the GPU, we don't use buffers for most stuff (TODO: who said this?).
-
+* martin stransky about firefox: we pass the display list to the GPU, we don't use buffers for most stuff.
 * Carlos Garcia asks: does the GPU Process render directlyo the screen, using a display surface
   - There is the WebRender compositor, need to double-check; my understanding is that it paints directly on a GPU surface, but not sure about displaying.
   - We get display lists from the content process and painting happens in the parent one.
