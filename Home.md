@@ -4,8 +4,6 @@
 
 **Mastodon**: [@webhackfest@floss.social](https://floss.social/@webhackfest)
 
-**Twitter**: [@webhackfest](https://twitter.com/webhackfest)
-
 **YouTube**: [@webhackfest](https://youtube.com/@webhackfest?si=wq-ou8yRup98XumF)
 
 **Dates**: 2-4 June 2025
