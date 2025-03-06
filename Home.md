@@ -14,7 +14,7 @@
 
 > :warning: **REMOTE PARTICIPATION** :warning:
 >
-> The Web Engines Hackfest 2025 will be fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
+> The Web Engines Hackfest 2025 will be a fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
 
 ## Scheduling
 
