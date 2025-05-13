@@ -18,7 +18,14 @@
 
 ## Scheduling
 
-TBD
+| Time CEST | Monday 2nd | Tuesday 3rd | Wednesday 4th |
+| ------ | ------ | ------ | ------ |
+| **10:00-11:30** | **Kick-off introduction** <br> **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| *11:30-12:00* | *Break* | *Break* | *Break* |
+| **12:00-13:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
+| **15:00-16:30** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
+| **16:30-18:00** | **Talks** | **Breakout Sessions** | **Breakout Sessions** |
 
 ## Sponsors
 
