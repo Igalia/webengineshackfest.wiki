@@ -27,9 +27,9 @@
 | **15:00-16:30** | **Talks** / **Web Apps F2F** | **Breakout Sessions** | **Breakout Sessions** |
 | **16:30-18:00** | **Talks** / **Web Apps F2F** | **Breakout Sessions** | **Breakout Sessions** |
 
-### Monday 2nd
-
 ![Floor plan for Monday](https://github.com/user-attachments/assets/c1b844c6-a0f3-4263-86e9-dc690bd0c88a)
+
+### Monday 2nd
 
 | Time CEST | Arao Auditorium | HTML Room<br>(rooms 9 + 10) |
 | ------ | ------ | ------ |
@@ -49,9 +49,9 @@
 | **17:30-18:00** | [**Built-in AI APIs for the Web**](https://webengineshackfest.org/#ai) by *Thomas Steiner* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **18:00-20:00** | *Guided city tour* (bus visit to Tower of Hercules area and Mt. San Pedro park) |  |
 
-### Tuesday 3rd
-
 ![Floor plan for Tuesday and Wednesday](https://github.com/user-attachments/assets/fcccd24f-dcd0-4ee5-b1db-cc07ff3ff2fe)
+
+### Tuesday 3rd
 
 | Time CEST | HTML Room<br>(rooms 9 + 10) | JS Room<br>(rooms 4 + 5) | CSS Room<br>(rooms 1 + 2) |
 | ------ | ------ | ------ | ------ |
