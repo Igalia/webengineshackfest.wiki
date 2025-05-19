@@ -75,4 +75,6 @@
 
 ## Sponsors
 
-TBD
+[![Web Engines Hackfest 2025 Sponsors](https://github.com/user-attachments/assets/17f19a72-7bef-4aa0-afaf-75feba82c66e)](https://webengineshackfest.org/#sponsors)
+
+
