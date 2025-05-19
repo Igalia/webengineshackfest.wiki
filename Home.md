@@ -40,7 +40,7 @@
 | *11:30-12:00* | *Break* | *Break* | |
 | **12:00-12:30** | [**JSR: under the hood & native support in the ecosystem**](https://webengineshackfest.org/#jsr) by *Leo Kettmeir* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **12:30-13:00** | [**Bridging CommonJS and ESM in Node.js**](https://webengineshackfest.org/#nodejs) by *Joyee Cheung* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
-| **13:00-13:45** | [**Bringing Temporal via Rust: Exploring SpiderMonkey and V8**](https://webengineshackfest.org/#temporal) by *Jonas Haukenes*, *Mikhail Barash*, *Shane Carr* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
+| **13:00-13:45** | [**Cross-Engine Contributions at Scale: How newcomers accelerated Temporal and Upsert in SpiderMonkey, V8, and Boa**](https://webengineshackfest.org/#temporal) by *Jonas Haukenes*, *Mikhail Barash*, *Shane Carr* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | *13:45-15:30* | *Lunch* | *Lunch* |
 | **15:30-16:00** | [**Versioned Web Components**](https://webengineshackfest.org/#web-components) by *Christian Ulbrich* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **16:00-16:30** | [**Jumping Over the Garden Wall - WPE WebKit on Android**](https://webengineshackfest.org/#wpe-android) by *Adrián Pérez de Castro* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
