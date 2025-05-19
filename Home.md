@@ -4,6 +4,8 @@
 
 **Mastodon**: [@webhackfest@floss.social](https://floss.social/@webhackfest)
 
+**Bluesky**: [@webengineshackfest.org‬](https://bsky.app/profile/webengineshackfest.org)
+
 **YouTube**: [@webhackfest](https://youtube.com/@webhackfest?si=wq-ou8yRup98XumF)
 
 **Dates**: 2-4 June 2025
