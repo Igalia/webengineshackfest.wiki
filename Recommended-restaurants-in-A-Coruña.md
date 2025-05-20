@@ -41,6 +41,7 @@ and a nice set of vegan ones as well (even some dessert). Just ask the waiter/wa
 
 * [Valentín](https://www.tripadvisor.es/Restaurant_Review-g1768740-d7215332-Reviews-Valentin-Province_of_A_Coruna_Galicia.html) (0.5km): Trendy cafe with sandwiches, salads, spreads and a few other dishes. There are several vegan options in the menu.
 * [Inzo - Coffee designer](https://maps.app.goo.gl/LmLDJn8huAGRvY1x9) (0.5km): good coffee and brunch options, plenty of seats.
+* [Goloso Coffee Counters](0.5km): good coffee and pastry, no seats.
 * [Onda Cafe](https://maps.app.goo.gl/LDaYuSFjmCq8njzi7) (0.6km): Great brewed coffee, good option for brunches. There are some vegan options (cakes and toasts)
 * [Waco](https://maps.app.goo.gl/nZiaaHEtHYP7bmNY6) (0.7km): good coffee, cakes, some seats.
 * [Astro Café San Andres](https://maps.app.goo.gl/ppdmgCRQGtJ3tYA57) (0.75km): good coffee, no seats.
