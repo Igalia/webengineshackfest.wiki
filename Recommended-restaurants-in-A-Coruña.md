@@ -34,6 +34,7 @@ and a nice set of vegan ones as well (even some dessert). Just ask the waiter/wa
 * [KohLanta](https://www.tripadvisor.es/Restaurant_Review-g187507-d12512446-Reviews-KohLanta-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Asian street food restaurant which can prepare several of their dishes to vegan standards.
 * [Itoya Sushi](https://www.tripadvisor.es/Restaurant_Review-g187507-d17950089-Reviews-Itoya_Sushi-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.3km): Japanese restaurant
 * [Thai Bangkok Cuisine](https://www.tripadvisor.es/Restaurant_Review-g187507-d23615111-Reviews-THAI_BANGKOK_Cuisine-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.4km): Traditional Thai food, possibly the best in town. Plenty of options and vegan-friendly.
+* [Seul Soul](https://maps.app.goo.gl/at4ChRffhErXd6qh6) (1.4km): homemade style Korean food.
 * [Taj Mahal](https://www.tripadvisor.es/Restaurant_Review-g187507-d5776179-Reviews-Taj_Mahal-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Indian cuisine. They serve meat but have vegan options (confirm with the waiter/waitress). Near the promenade and close to the soccer stadium.
 * [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Indian food.
 
