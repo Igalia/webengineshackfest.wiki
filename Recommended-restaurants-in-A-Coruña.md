@@ -27,3 +27,4 @@
 * [La Sifoneria Gastrobar](https://www.tripadvisor.com/Restaurant_Review-g187507-d23952951-Reviews-La_Sifoneria_Gastrobar-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.35km): Modern galician food, good price and environment. Tiny restaurant so not recommend for big groups.
 * [Terra Mia Pizzería](https://www.tripadvisor.es/Restaurant_Review-g187507-d19605544-Reviews-Terra_Mia_Pizzeria_Contemporanea_Napoletana-La_Coruna_Province_of_A_Coruna_Galic.html) (1.3km): Great pizzas with vegan options.
 * [Itoya Sushi](https://www.tripadvisor.es/Restaurant_Review-g187507-d17950089-Reviews-Itoya_Sushi-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.3km): Japanese restaurant
+* [Onda Cafe](https://maps.app.goo.gl/LDaYuSFjmCq8njzi7) (0.6km): Great brewed coffee, good option for brunches. There are some vegan options (cakes and toasts)
