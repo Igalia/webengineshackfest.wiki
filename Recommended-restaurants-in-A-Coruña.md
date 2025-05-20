@@ -18,10 +18,12 @@ and a nice set of vegan ones as well (even some dessert). Just ask the waiter/wa
 * [El rincón de Alba](https://www.tripadvisor.com/Restaurant_Review-g187507-d13542539-Reviews-El_Rincon_de_Alba-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): Small tapas bar with many vegan options in the menu and a small terrace
 * [La Sifoneria Gastrobar](https://www.tripadvisor.com/Restaurant_Review-g187507-d23952951-Reviews-La_Sifoneria_Gastrobar-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.35km): Modern galician food, good price and environment. Tiny restaurant so not recommend for big groups.
 
-### Italian
+### European
 
 * [Terra Mia Pizzería](https://www.tripadvisor.es/Restaurant_Review-g187507-d19605544-Reviews-Terra_Mia_Pizzeria_Contemporanea_Napoletana-La_Coruna_Province_of_A_Coruna_Galic.html) (1.3km): Great pizzas with vegan options.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): Italian restaurant, vegan pizza avialable.
+* [Hellas Cocina Griega](https://maps.app.goo.gl/RK5AC84B8X7GsqFb9) (0.25km): Greek food with vegan options.
+
 
 ### Asian restaurants 
 
