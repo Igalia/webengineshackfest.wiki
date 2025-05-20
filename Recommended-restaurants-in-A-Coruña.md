@@ -43,6 +43,7 @@ and a nice set of vegan ones as well (even some dessert). Just ask the waiter/wa
 * [Inzo - Coffee designer](https://maps.app.goo.gl/LmLDJn8huAGRvY1x9) (0.5km): good coffee and brunch options, plenty of seats.
 * [Goloso Coffee Counters](0.5km): good coffee and pastry, no seats.
 * [Onda Cafe](https://maps.app.goo.gl/LDaYuSFjmCq8njzi7) (0.6km): Great brewed coffee, good option for brunches. There are some vegan options (cakes and toasts)
+* [Iriwa](https://maps.app.goo.gl/N8xEPuAKZAma9cbz5) (0.6km): bubble tea shop next to the entrance of a supermarket (Mercadona) and a food court. Seats available.
 * [Waco](https://maps.app.goo.gl/nZiaaHEtHYP7bmNY6) (0.7km): good coffee, cakes, some seats.
 * [Astro Café San Andres](https://maps.app.goo.gl/ppdmgCRQGtJ3tYA57) (0.75km): good coffee, no seats.
 * [Conuco coffee roasters](https://maps.app.goo.gl/LnmQsudQh96PhFoaA) (0.75km): good coffee and pastries, seats available.
