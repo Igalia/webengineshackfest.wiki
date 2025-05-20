@@ -49,7 +49,7 @@
 | **16:30-17:00** | *Break* | *Break* |
 | **17:00-17:30** | [**Automating Assistive Tech with Standards**](https://webengineshackfest.org/#assistive) by *Mike Pennisi*, *Chris Cuellar* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **17:30-18:00** | [**Built-in AI APIs for the Web**](https://webengineshackfest.org/#ai) by *Thomas Steiner* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
-| **18:00-20:00** | *Guided city tour* (bus visit to Tower of Hercules area and Mt. San Pedro park) |  |
+| **18:00-20:00** | [*Guided city tour* (bus visit to Tower of Hercules area and Mt. San Pedro park)](https://github.com/Igalia/webengineshackfest/issues/69) |  |
 
 ![Floor plan for Tuesday and Wednesday](https://github.com/user-attachments/assets/fcccd24f-dcd0-4ee5-b1db-cc07ff3ff2fe)
 
