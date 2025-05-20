@@ -11,7 +11,6 @@
 * [El de Alberto](https://www.tripadvisor.es/Restaurant_Review-g187507-d2187063-Reviews-El_De_Alberto-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.8km): Modern Galician food.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): Italian restaurant, vegan pizza avialable.
 * [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Indian food.
-* [Nakama Sushi Fusion](https://www.tripadvisor.es/Restaurant_Review-g187507-d15244623-Reviews-Nakama_Sushi_Fusion-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Japanese food.
 * [O Fieital](https://www.tripadvisor.es/Restaurant_Review-g187507-d4606650-Reviews-O_Fieital-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Galician food.
 * [O Lagar da Estrella](https://www.tripadvisor.es/Restaurant_Review-g187507-d8556465-Reviews-O_Lagar_da_Estrella-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.6km): Informal and tasty cuisine in the lively Rúa Estrella with indoor and outdoor terrace.
 * [Taberna da Galera](https://www.tripadvisor.es/Restaurant_Review-g187507-d8661553-Reviews-Taberna_da_Galera-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): Tavern located in the city center, focused on snacks and local cuisine.
@@ -25,5 +24,6 @@
 * [Thai Bangkok Cuisine](https://www.tripadvisor.es/Restaurant_Review-g187507-d23615111-Reviews-THAI_BANGKOK_Cuisine-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.4km): Traditional Thai food, possibly the best in town. Plenty of options and vegan-friendly.
 * [Fujiyama sushi](https://www.tripadvisor.es/Restaurant_Review-g187507-d12286160-Reviews-Fujiyama_Sushi_Bar_Asian_Cuisine-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.3km): Sushi restaurant with a large selection of sushi and other Asian dishes and a separate green menu with vegan options.
 * [Fu](https://www.tripadvisor.es/Restaurant_Review-g187507-d23537198-Reviews-Restaurante_FU-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.3km): Northern Chinese food, quite different from the usual "Spanish-Chinese" dishes found in most other restaurants. Vegan options available.
-* [La Sifoneria Gastrobar](https://www.tripadvisor.com/Restaurant_Review-g187507-d23952951-Reviews-La_Sifoneria_Gastrobar-La_Coruna_Province_of_A_Coruna_Galicia.html) (350m): Modern galician food, vgood price and environment. Tiny restaurant so not recommend for big groups.
+* [La Sifoneria Gastrobar](https://www.tripadvisor.com/Restaurant_Review-g187507-d23952951-Reviews-La_Sifoneria_Gastrobar-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.35km): Modern galician food, good price and environment. Tiny restaurant so not recommend for big groups.
 * [Terra Mia Pizzería](https://www.tripadvisor.es/Restaurant_Review-g187507-d19605544-Reviews-Terra_Mia_Pizzeria_Contemporanea_Napoletana-La_Coruna_Province_of_A_Coruna_Galic.html) (1.3km): Great pizzas with vegan options.
+* [Itoya Sushi](https://www.tripadvisor.es/Restaurant_Review-g187507-d17950089-Reviews-Itoya_Sushi-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.3km): Japanese restaurant
