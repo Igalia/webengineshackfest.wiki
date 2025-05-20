@@ -2,7 +2,8 @@
 
 *The distance specified is the distance from Palexco.*
 
-### Galician and Argentinian influence.
+### Galician and Argentinian influence
+
 * [A Nova Lanchiña](https://www.tripadvisor.com/Restaurant_Review-g187507-d3410301-Reviews-A_Nova_Lanchina-La_Coruna_Province_of_A_Coruna_Galicia.html) (2km): Galician cuisine (with the famous octopus *á feira*). They have a couple of vegetarian options.
 * [Breen's Tavern](https://www.tripadvisor.es/Restaurant_Review-g187507-d4995488-Reviews-The_Breen_s_Tavern-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): The tavern has a good offering of drinks (beer, wine, soft-drinks) and tapas.
 * [Cervecería Victoria](https://www.tripadvisor.es/Restaurant_Review-g187507-d8723176-Reviews-Victoria_Cerveceria-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Tapas bar with a good selection of vegetarian (and a few vegan options).
@@ -22,7 +23,7 @@ and a nice set of vegan ones as well (even some dessert). Just ask the waiter/wa
 * [Terra Mia Pizzería](https://www.tripadvisor.es/Restaurant_Review-g187507-d19605544-Reviews-Terra_Mia_Pizzeria_Contemporanea_Napoletana-La_Coruna_Province_of_A_Coruna_Galic.html) (1.3km): Great pizzas with vegan options.
 * [La Saporita](https://www.tripadvisor.es/Restaurant_Review-g187507-d6294222-Reviews-La_Saporita-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.5km): Italian restaurant, vegan pizza avialable.
 
-## Asian restaurants 
+### Asian restaurants 
 
 * [Fujiyama sushi](https://www.tripadvisor.es/Restaurant_Review-g187507-d12286160-Reviews-Fujiyama_Sushi_Bar_Asian_Cuisine-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.3km): Sushi restaurant with a large selection of sushi and other Asian dishes and a separate green menu with vegan options.
 * [Fu](https://www.tripadvisor.es/Restaurant_Review-g187507-d23537198-Reviews-Restaurante_FU-La_Coruna_Province_of_A_Coruna_Galicia.html) (0.3km): Northern Chinese food, quite different from the usual "Spanish-Chinese" dishes found in most other restaurants. Vegan options available.
@@ -34,7 +35,7 @@ and a nice set of vegan ones as well (even some dessert). Just ask the waiter/wa
 * [Taj Mahal](https://www.tripadvisor.es/Restaurant_Review-g187507-d5776179-Reviews-Taj_Mahal-La_Coruna_Province_of_A_Coruna_Galicia.html) (1.5km): Indian cuisine. They serve meat but have vegan options (confirm with the waiter/waitress). Near the promenade and close to the soccer stadium.
 * [Masala](https://www.tripadvisor.es/Restaurant_Review-g187507-d14204040-Reviews-Masala-La_Coruna_Province_of_A_Coruna_Galicia.html) (4km): Indian food.
 
-## Coffee & Brunch
+### Coffee & Brunch
 
 * [Valentín](https://www.tripadvisor.es/Restaurant_Review-g1768740-d7215332-Reviews-Valentin-Province_of_A_Coruna_Galicia.html) (0.5km): Trendy cafe with sandwiches, salads, spreads and a few other dishes. There are several vegan options in the menu.
 * [Inzo - Coffee designer](https://maps.app.goo.gl/LmLDJn8huAGRvY1x9) (0.5km): good coffee and brunch options, plenty of seats.
