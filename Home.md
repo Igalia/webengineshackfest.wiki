@@ -59,7 +59,7 @@
 | ------ | ------ | ------ | ------ |
 | **10:00-11:30** | [**Web Platform: What are we working on?**](https://github.com/Igalia/webengineshackfest/issues/53) | [**TC39 proposals and integration with the web platform**](https://github.com/Igalia/webengineshackfest/issues/65) | [**Hackathon: Browser integration of Fontations Rust font stack**](https://github.com/Igalia/webengineshackfest/issues/46) |
 | *11:30-12:00* | *Break* | *Break* | *Break* |
-| **12:00-13:30** | [**Browser Funding After Search Deals**](https://github.com/Igalia/webengineshackfest/issues/55) | [**AsyncContext: trimming down the web integration**](https://github.com/Igalia/webengineshackfest/issues/64) | [**Multimedia in WebKit**](https://github.com/Igalia/webengineshackfest/issues/58) |
+| **12:00-13:30** | [**Browser Funding After Search Deals**](https://github.com/Igalia/webengineshackfest/issues/55) | [**Cross-Origin Storage (COS)**](https://github.com/Igalia/webengineshackfest/issues/68) | [**Multimedia in WebKit**](https://github.com/Igalia/webengineshackfest/issues/58) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
 | **15:00-16:30** | [**Browser fingerprinting defense: review of the strategies used by different browsers**](https://github.com/Igalia/webengineshackfest/issues/51) | [**JavaScript subsets for custom embedding use-cases**](https://github.com/Igalia/webengineshackfest/issues/48) | [**tvOS as a new platform for Chromium**](https://github.com/Igalia/webengineshackfest/issues/60) |
 | **16:30-18:00** | [**HTML-in-Canvas: Proposal and Progress**](https://github.com/Igalia/webengineshackfest/issues/56) | [**Gosub & Yavashark: A New Browser & JS/TS Engine**](https://github.com/Igalia/webengineshackfest/issues/66) | [**Chromium Embedding: Experiences and challenges**](https://github.com/Igalia/webengineshackfest/issues/61) |
@@ -70,10 +70,10 @@
 | ------ | ------ | ------ | ------ |
 | **10:00-11:30** | [**Trusted Types**](https://github.com/Igalia/webengineshackfest/issues/67) | [**Data-oriented memory savings in JavaScript engines**](https://github.com/Igalia/webengineshackfest/issues/62) | [**Adding a new Chrome DevTools feature**](https://github.com/Igalia/webengineshackfest/issues/49) |
 | *11:30-12:00* | *Break* | *Break* | *Break* |
-| **12:00-13:30** | [**Involving students and researchers in web engine implementation**](https://github.com/Igalia/webengineshackfest/issues/47) | [**Signals**](https://github.com/Igalia/webengineshackfest/issues/63) | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/57) |
+| **12:00-13:30** | [**Involving students and researchers in web engine implementation**](https://github.com/Igalia/webengineshackfest/issues/47) | [**Cross-shadow root ARIA**](https://github.com/Igalia/webengineshackfest/issues/54) | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/57) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
-| **15:00-16:30** | [**Running WPT under CI: Problems and challenges, tips and tricks, and lessons learned**](https://github.com/Igalia/webengineshackfest/issues/43) | [**Cross-shadow root ARIA**](https://github.com/Igalia/webengineshackfest/issues/54) | [**Revisiting in-band text tracks in MediaSource Extensions**](https://github.com/Igalia/webengineshackfest/issues/59) |
-| **16:30-18:00** | [**Privacy Preserving HTML and SVG in Canvas**](https://github.com/Igalia/webengineshackfest/issues/50) | [**Cross-Origin Storage (COS)**](https://github.com/Igalia/webengineshackfest/issues/68) |  |
+| **15:00-16:30** | [**Running WPT under CI: Problems and challenges, tips and tricks, and lessons learned**](https://github.com/Igalia/webengineshackfest/issues/43) | [**Signals**](https://github.com/Igalia/webengineshackfest/issues/63) | [**Revisiting in-band text tracks in MediaSource Extensions**](https://github.com/Igalia/webengineshackfest/issues/59) |
+| **16:30-18:00** | [**Privacy Preserving HTML and SVG in Canvas**](https://github.com/Igalia/webengineshackfest/issues/50) | [**AsyncContext: trimming down the web integration**](https://github.com/Igalia/webengineshackfest/issues/64) |  |
 
 ## Sponsors
 
