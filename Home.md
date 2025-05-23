@@ -73,7 +73,7 @@
 | **12:00-13:30** | [**Involving students and researchers in web engine implementation**](https://github.com/Igalia/webengineshackfest/issues/47) | [**Privacy Preserving HTML and SVG in Canvas**](https://github.com/Igalia/webengineshackfest/issues/50) | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/57) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
 | **15:00-16:30** | [**Running WPT under CI: Problems and challenges, tips and tricks, and lessons learned**](https://github.com/Igalia/webengineshackfest/issues/43) | [**Signals**](https://github.com/Igalia/webengineshackfest/issues/63) | [**Revisiting in-band text tracks in MediaSource Extensions**](https://github.com/Igalia/webengineshackfest/issues/59) |
-| **16:30-18:00** | [**Cross-shadow root ARIA**](https://github.com/Igalia/webengineshackfest/issues/54) | [**AsyncContext: trimming down the web integration**](https://github.com/Igalia/webengineshackfest/issues/64) |  |
+| **16:30-18:00** | [**Cross-shadow root ARIA**](https://github.com/Igalia/webengineshackfest/issues/54) | [**AsyncContext: trimming down the web integration**](https://github.com/Igalia/webengineshackfest/issues/64) | [**Designing a New Web Engine — What Would You Do Differently?**](https://github.com/Igalia/webengineshackfest/issues/71) |
 
 ## Sponsors
 
