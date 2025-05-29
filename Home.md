@@ -14,9 +14,13 @@
 
 **IRC channel**: [`#webengineshackfest`](http://webchat.oftc.net/?channels=#webengineshackfest) on [OFTC](https://www.oftc.net/)
 
-> :warning: **REMOTE PARTICIPATION** :warning:
->
+> [!NOTE]
+> **REMOTE PARTICIPATION**
+> 
 > The Web Engines Hackfest 2025 will be a fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
+> 
+> * Monday 2nd: Talks live stream at https://www.youtube.com/live/De4n7vjEO1o
+> * Tuesday 3rd & Wednesday 4th: Links to conference calls in each breakout session issue
 
 ## Scheduling
 
@@ -32,6 +36,9 @@
 ![Floor plan for Monday](https://github.com/user-attachments/assets/c1b844c6-a0f3-4263-86e9-dc690bd0c88a)
 
 ### Monday 2nd
+
+> [!IMPORTANT]  
+> Talks live stream at https://www.youtube.com/live/De4n7vjEO1o
 
 | Time CEST | Arao Auditorium | HTML Room<br>(rooms 9 + 10) |
 | ------ | ------ | ------ |
