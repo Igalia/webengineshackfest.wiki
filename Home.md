@@ -24,14 +24,24 @@
 
 ## Scheduling
 
-| Time CEST | Monday 2nd | Tuesday 3rd | Wednesday 4th |
-| ------ | ------ | ------ | ------ |
-| **10:00-11:30** | **Kick-off introduction** <br> **Talks** / **Web Apps F2F** | **Breakout Sessions** | **Breakout Sessions** |
-| *11:30-12:00* | *Break* | *Break* | *Break* |
-| **12:00-13:30** | **Talks** / **Web Apps F2F** | **Breakout Sessions** | **Breakout Sessions** |
-| *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
-| **15:00-16:30** | **Talks** / **Web Apps F2F** | **Breakout Sessions** | **Breakout Sessions** |
-| **16:30-18:00** | **Talks** / **Web Apps F2F** | **Breakout Sessions** | **Breakout Sessions** |
+| Time CEST | Monday 2nd |
+| ------ | ------ |
+| **10:00-11:30** | **Kick-off introduction** <br> **Talks** / **Web Apps F2F** |
+| *11:30-12:00* | *Coffee break* |
+| **12:00-13:45** | **Talks** / **Web Apps F2F** |
+| *13:45-15:30* | *Lunch* |
+| **15:30-16:30** | **Talks** / **Web Apps F2F** |
+| *16:30-17:00* | *Coffee break* |
+| **17:00-18:00** | **Talks** / **Web Apps F2F** |
+
+| Time CEST | Tuesday 3rd | Wednesday 4th |
+| ------ | ------ | ------ |
+| **10:00-11:30** | **Breakout Sessions** | **Breakout Sessions** |
+| *11:30-12:00* | *Coffee break* | *Coffee break* |
+| **12:00-13:30** | **Breakout Sessions** | **Breakout Sessions** |
+| *13:30-15:00* | *Lunch* | *Lunch* |
+| **15:00-16:30** | **Breakout Sessions** | **Breakout Sessions** |
+| **16:30-18:00** | **Breakout Sessions** | **Breakout Sessions** |
 
 ![Floor plan for Monday](https://github.com/user-attachments/assets/c1b844c6-a0f3-4263-86e9-dc690bd0c88a)
 
