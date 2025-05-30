@@ -54,7 +54,7 @@
 | **15:30-16:00** | [**Versioned Web Components**](https://webengineshackfest.org/#web-components) by *Christian Ulbrich* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **16:00-16:30** | [**Jumping Over the Garden Wall - WPE WebKit on Android**](https://webengineshackfest.org/#wpe-android) by *Adrián Pérez de Castro* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **16:30-17:00** | *Break* | *Break* |
-| **17:00-17:30** | [**Automating Assistive Tech with Standards**](https://webengineshackfest.org/#assistive) by *Mike Pennisi*, *Chris Cuellar* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
+| **17:00-17:30** | [**Automating Assistive Tech with Standards**](https://webengineshackfest.org/#assistive) by *Mike Pennisi* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **17:30-18:00** | [**Built-in AI APIs for the Web**](https://webengineshackfest.org/#ai) by *Thomas Steiner* | [W3C Web Apps WG F2F](https://github.com/Igalia/webengineshackfest/issues/52) |
 | **18:00-20:00** | [*Guided city tour* (bus visit to Tower of Hercules area and Mt. San Pedro park)](https://github.com/Igalia/webengineshackfest/issues/69) |  |
 
