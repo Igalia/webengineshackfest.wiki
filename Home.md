@@ -14,6 +14,8 @@
 
 **IRC channel**: [`#webengineshackfest`](http://webchat.oftc.net/?channels=#webengineshackfest) on [OFTC](https://www.oftc.net/)
 
+**Wifi**: weh2025 / ojSumEthys
+
 > [!NOTE]
 > **REMOTE PARTICIPATION**
 > 
