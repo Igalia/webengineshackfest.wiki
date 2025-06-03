@@ -80,7 +80,7 @@
 | *11:30-12:00* | *Break* | *Break* | *Break* |
 | **12:00-13:30** | [**Browser Funding After Search Deals**](https://github.com/Igalia/webengineshackfest/issues/55) | [**Cross-Origin Storage (COS)**](https://github.com/Igalia/webengineshackfest/issues/68) | [**Multimedia in WebKit**](https://github.com/Igalia/webengineshackfest/issues/58) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
-| **15:00-16:30** | [**Browser fingerprinting defense: review of the strategies used by different browsers**](https://github.com/Igalia/webengineshackfest/issues/51) | [**JavaScript subsets for custom embedding use-cases**](https://github.com/Igalia/webengineshackfest/issues/48) | [**tvOS as a new platform for Chromium**](https://github.com/Igalia/webengineshackfest/issues/60) |
+| **15:00-16:30** | [**Browser Fingerprinting Protections in Tor+Mullvad Browser**](https://github.com/Igalia/webengineshackfest/issues/51) | [**JavaScript subsets for custom embedding use-cases**](https://github.com/Igalia/webengineshackfest/issues/48) | [**tvOS as a new platform for Chromium**](https://github.com/Igalia/webengineshackfest/issues/60) |
 | **16:30-18:00** | [**HTML-in-Canvas: Proposal and Progress**](https://github.com/Igalia/webengineshackfest/issues/56) | [**Gosub & Yavashark: A New Browser & JS/TS Engine**](https://github.com/Igalia/webengineshackfest/issues/66) | [**Chromium Embedding: Experiences and challenges**](https://github.com/Igalia/webengineshackfest/issues/61) |
 
 ### Wednesday 4th
