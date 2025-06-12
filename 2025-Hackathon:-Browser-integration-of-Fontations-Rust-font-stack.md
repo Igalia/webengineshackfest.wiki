@@ -51,7 +51,7 @@ Is it possible to integrate it with harfbuzz?
 - HarfBuzz has a set of font functions to read font data, based on a) HarfBuzz own impl b) FreeType-based ones c) now has Fontations font funcs. 
 
 
-Harfruzz: port of harfbuzz to Rust, which will use Fontations (https://github.com/harfbuzz/harfruzz)
+HarfRust (previously called HarfRuzz): port of HarfBuzz to Rust, which uses Fontations (https://github.com/harfbuzz/harfrust)
 
 What about fontconfig?
 Fontconfig is still there. Fontconfig reads which fonts are available and provide some information in the form of a database. It uses FreeType to do it, but the goal is to completely remove FreeType from Chrome, so there's code in upstream fontconfig to use Fontations (except that fontations doesn't support some of the formats freetype does, such as Type 1 forms).
