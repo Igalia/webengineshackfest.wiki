@@ -50,6 +50,33 @@
 | **15:00-16:30** | **Breakout Sessions** | **Breakout Sessions** |
 | **16:30-18:00** | **Breakout Sessions** | **Breakout Sessions** |
 
+### Monday 15th June
+
+| Time CEST | Arao Auditorium |
+|-----------|-----------------|
+| **09:30-10:00** | _Registration_ |
+| **10:00-10:30** | **Kick-off introduction** |
+| **10:30-11:00** | [**Accessible Testing in WPT: From Dream to Reality**](https://webengineshackfest.org/#wpt-accessibility) by _Valerie Young_ |
+| **11:00-11:30** | [**HarfBuzz at 20!**](https://webengineshackfest.org/#harfbuzz) by _Behdad Esfahbod_ |
+| _11:30-12:00_ | _Break_ |
+| **12:00-12:30** | [**A new streams API?**](https://webengineshackfest.org/#streams) by _James M Snell_ |
+| **12:30-13:00** | [**Decoupling Extensions from Chrome: The Journey to a Modular Extensions Layer**](https://webengineshackfest.org/#extensions) by _Miyoung Shin_ |
+| **13:00-13:45** | [**The EU Cyber Resilience Act: what is it, and how does it affect web browsers?**](https://webengineshackfest.org/#cra) by _Aki Rose Braun_, _Daniel Ari Ehrenberg Goldberg_ |
+| _13:45-15:30_ | _Lunch_ |
+| **15:30-16:00** | [**Introduction to the RustNN ecosystem**](https://webengineshackfest.org/#rustnn) by _Markus Tavenrath_ |
+| **16:00-16:30** | [**DOM Localization**](https://webengineshackfest.org/#dom-localization) by _Eemeli Aro_ |
+| _16:30-17:00_ | _Break_ |
+| **17:00-17:30** | [**How to ship a registry when nobody wants to run one**](https://webengineshackfest.org/#registry) by _Aki Rose Braun_, _Ethan Arrowood_ |
+| **17:30-18:00** | [**npmx: a fast, modern browser for the npm registry**](https://webengineshackfest.org/#npmx) by _Matias Leandro Capeletto_ |
+
+### Tuesday 16th June
+
+TBD
+
+### Wednesday 17th June
+
+TBD
+
 ## Sponsors
 
 TBD
