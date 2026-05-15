@@ -31,7 +31,24 @@
 
 ## Scheduling
 
-TBD
+| Time CEST | Monday 15th |
+| ------ | ------ |
+| **10:00-11:30** | **Kick-off introduction** <br> **Talks** |
+| *11:30-12:00* | *Coffee break* |
+| **12:00-13:45** | **Talks** |
+| *13:45-15:30* | *Lunch* |
+| **15:30-16:30** | **Talks** |
+| *16:30-17:00* | *Coffee break* |
+| **17:00-18:00** | **Talks** |
+
+| Time CEST | Tuesday 16th | Wednesday 15th |
+| ------ | ------ | ------ |
+| **10:00-11:30** | **Breakout Sessions** | **Breakout Sessions** |
+| *11:30-12:00* | *Coffee break* | *Coffee break* |
+| **12:00-13:30** | **Breakout Sessions** | **Breakout Sessions** |
+| *13:30-15:00* | *Lunch* | *Lunch* |
+| **15:00-16:30** | **Breakout Sessions** | **Breakout Sessions** |
+| **16:30-18:00** | **Breakout Sessions** | **Breakout Sessions** |
 
 ## Sponsors
 
