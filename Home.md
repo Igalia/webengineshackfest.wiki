@@ -41,7 +41,7 @@
 | *16:30-17:00* | *Coffee break* |
 | **17:00-18:00** | **Talks** |
 
-| Time CEST | Tuesday 16th | Wednesday 15th |
+| Time CEST | Tuesday 16th | Wednesday 17th |
 | ------ | ------ | ------ |
 | **10:00-11:30** | **Breakout Sessions** | **Breakout Sessions** |
 | *11:30-12:00* | *Coffee break* | *Coffee break* |
