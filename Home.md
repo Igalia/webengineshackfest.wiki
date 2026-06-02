@@ -71,8 +71,6 @@
 
 ### Tuesday 16th June
 
-## Tuesday 16th
-
 | Time CEST | HTML Room<br>(rooms 9 + 10) | CSS Room<br>(rooms 6 + 7) | JS Room<br>(rooms 4 + 5) |
 | ------ | ------ | ------ | ------ |
 | **10:00-11:30** | [**WPE Track**](https://github.com/Igalia/webengineshackfest/issues/81) | [**Cyber Resilience Act**](https://github.com/Igalia/webengineshackfest/issues/97) | [**JS-less localized absolute time formatting**](https://github.com/Igalia/webengineshackfest/issues/91) |
