@@ -67,7 +67,7 @@
 | **16:00-16:30** | [**DOM Localization**](https://webengineshackfest.org/#dom-localization) by _Eemeli Aro_ |
 | _16:30-17:00_ | _Break_ |
 | **17:00-17:30** | [**How to ship a registry when nobody wants to run one**](https://webengineshackfest.org/#registry) by _Aki Rose Braun_, _Ethan Arrowood_ |
-| **17:30-18:00** | [**npmx: a fast, modern browser for the npm registry**](https://webengineshackfest.org/#npmx) by _Matias Leandro Capeletto_ |
+| **17:30-18:00** | [**npmx: a fast, modern browser for the npm registry**](https://webengineshackfest.org/#npmx) by _Daniel Roe_, _Matias Leandro Capeletto (patak)_ |
 
 ### Tuesday 16th June
 
