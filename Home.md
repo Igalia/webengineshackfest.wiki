@@ -93,6 +93,6 @@
 
 ## Sponsors
 
-<img width="1666" height="1708" alt="Web Engines Hackfest 2026 sponsors: https://webengineshackfest.org/#sponsors" src="https://github.com/user-attachments/assets/97f21337-a31f-4f99-8ee4-d3fa3d73e81d" />
+<img alt="Web Engines Hackfest 2026 sponsors: https://webengineshackfest.org/#sponsors" src="https://github.com/user-attachments/assets/97f21337-a31f-4f99-8ee4-d3fa3d73e81d" />
 
 
