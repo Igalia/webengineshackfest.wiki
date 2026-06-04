@@ -88,8 +88,7 @@
 | *11:30-12:00* | *Break* | *Break* | *Break* |
 | **12:00-13:30** | [**Web Components Next Steps**](https://github.com/Igalia/webengineshackfest/issues/89) | [**FedCM: AI agent and federated signin (or another FedCM topic, if attendees prefer)**](https://github.com/Igalia/webengineshackfest/issues/92) | [**Beyond testing and type checking JavaScript: Can we be bothered?**](https://github.com/Igalia/webengineshackfest/issues/77) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
-| **15:00-16:30** | [**WHATNOT: Meeting for the WHATWG**](https://github.com/Igalia/webengineshackfest/issues/80) | [**Hacking WebView features for Servo**](https://github.com/Igalia/webengineshackfest/issues/73) | [**Private Browsers: Ask Us Anything, Then Help Us!
-**](https://github.com/Igalia/webengineshackfest/issues/100) |
+| **15:00-16:30** | [**WHATNOT: Meeting for the WHATWG**](https://github.com/Igalia/webengineshackfest/issues/80) | [**Hacking WebView features for Servo**](https://github.com/Igalia/webengineshackfest/issues/73) | [**Private Browsers: Ask Us Anything, Then Help Us!**](https://github.com/Igalia/webengineshackfest/issues/100) |
 | **16:30-18:00** | [**Navigation 101**](https://github.com/Igalia/webengineshackfest/issues/99) | [**Web Cryptography API**](https://github.com/Igalia/webengineshackfest/issues/87) | [**MathML Core**](https://github.com/Igalia/webengineshackfest/issues/79) |
 
 ## Sponsors
