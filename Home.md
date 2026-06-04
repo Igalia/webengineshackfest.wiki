@@ -77,8 +77,8 @@
 | *11:30-12:00* | *Break* | *Break* | *Break* |
 | **12:00-13:30** | [**WPE Track**](https://github.com/Igalia/webengineshackfest/issues/81) | [**AI ate web food! Putting a browser on a (memory) diet**](https://github.com/Igalia/webengineshackfest/issues/82) | [**Cross-Origin Storage (COS)**](https://github.com/Igalia/webengineshackfest/issues/85) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
-| **15:00-16:30** | [**Memory Safety in WebKit**](https://github.com/Igalia/webengineshackfest/issues/90) | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/96) | [**WinterTC**](https://github.com/Igalia/webengineshackfest/issues/88) |
-| **16:30-18:00** | [**HTML-in-Canvas for WebKit**](https://github.com/Igalia/webengineshackfest/issues/76) | [**Building Servo DevTools**](https://github.com/Igalia/webengineshackfest/issues/84) | [**AsyncContext: where are we now?**](https://github.com/Igalia/webengineshackfest/issues/78) |
+| **15:00-16:30** | [**Memory Safety in WebKit**](https://github.com/Igalia/webengineshackfest/issues/90) | [**Building Servo DevTools**](https://github.com/Igalia/webengineshackfest/issues/84) | [**WinterTC**](https://github.com/Igalia/webengineshackfest/issues/88) |
+| **16:30-18:00** | [**HTML-in-Canvas for WebKit**](https://github.com/Igalia/webengineshackfest/issues/76) | [**Servo**](https://github.com/Igalia/webengineshackfest/issues/96) | [**AsyncContext: where are we now?**](https://github.com/Igalia/webengineshackfest/issues/78) |
 
 ### Wednesday 17th June
 
@@ -88,8 +88,8 @@
 | *11:30-12:00* | *Break* | *Break* | *Break* |
 | **12:00-13:30** | [**Web Components Next Steps**](https://github.com/Igalia/webengineshackfest/issues/89) | [**FedCM: AI agent and federated signin (or another FedCM topic, if attendees prefer)**](https://github.com/Igalia/webengineshackfest/issues/92) | [**Beyond testing and type checking JavaScript: Can we be bothered?**](https://github.com/Igalia/webengineshackfest/issues/77) |
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
-| **15:00-16:30** | [**WHATNOT: Meeting for the WHATWG**](https://github.com/Igalia/webengineshackfest/issues/80) | [**Hacking WebView features for Servo**](https://github.com/Igalia/webengineshackfest/issues/73) | [**MathML Core**](https://github.com/Igalia/webengineshackfest/issues/79) |
-| **16:30-18:00** | [**Navigation 101**](https://github.com/Igalia/webengineshackfest/issues/99) | [**Web Cryptography API**](https://github.com/Igalia/webengineshackfest/issues/87) | |
+| **15:00-16:30** | [**WHATNOT: Meeting for the WHATWG**](https://github.com/Igalia/webengineshackfest/issues/80) | [**Hacking WebView features for Servo**](https://github.com/Igalia/webengineshackfest/issues/73) |  |
+| **16:30-18:00** | [**Navigation 101**](https://github.com/Igalia/webengineshackfest/issues/99) | [**Web Cryptography API**](https://github.com/Igalia/webengineshackfest/issues/87) | [**MathML Core**](https://github.com/Igalia/webengineshackfest/issues/79) |
 
 ## Sponsors
 
