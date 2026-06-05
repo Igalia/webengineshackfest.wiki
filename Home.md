@@ -50,9 +50,9 @@
 | **15:00-16:30** | **Breakout Sessions** | **Breakout Sessions** |
 | **16:30-18:00** | **Breakout Sessions** | **Breakout Sessions** |
 
-### Monday 15th June
-
 ![Floor plan for Monday](https://github.com/user-attachments/assets/cd2c1a6f-825b-45b3-b4ff-307526cf724e)
+
+### Monday 15th June
 
 | Time CEST | Arao Auditorium |
 |-----------|-----------------|
@@ -71,9 +71,9 @@
 | **17:00-17:30** | [**How to ship a registry when nobody wants to run one**](https://webengineshackfest.org/#registry) by _Aki Rose Braun_, _Ethan Arrowood_ |
 | **17:30-18:00** | [**npmx: a fast, modern browser for the npm registry**](https://webengineshackfest.org/#npmx) by _Daniel Roe_, _Matias Leandro Capeletto (patak)_ |
 
-### Tuesday 16th June
-
 ![Floor plan for Tuesday and Wednesday](https://github.com/user-attachments/assets/fffb35d6-4645-4222-b2f5-28ad8f0796c8)
+
+### Tuesday 16th June
 
 | Time CEST | HTML Room<br>(rooms 9 + 10) | CSS Room<br>(rooms 6 + 7) | JS Room<br>(rooms 4 + 5) |
 | ------ | ------ | ------ | ------ |
