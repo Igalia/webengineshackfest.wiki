@@ -52,6 +52,8 @@
 
 ### Monday 15th June
 
+![Floor plan for Monday](https://github.com/user-attachments/assets/cd2c1a6f-825b-45b3-b4ff-307526cf724e)
+
 | Time CEST | Arao Auditorium |
 |-----------|-----------------|
 | **09:30-10:00** | _Registration_ |
@@ -70,6 +72,8 @@
 | **17:30-18:00** | [**npmx: a fast, modern browser for the npm registry**](https://webengineshackfest.org/#npmx) by _Daniel Roe_, _Matias Leandro Capeletto (patak)_ |
 
 ### Tuesday 16th June
+
+![Floor plan for Tuesday and Wednesday](https://github.com/user-attachments/assets/fffb35d6-4645-4222-b2f5-28ad8f0796c8)
 
 | Time CEST | HTML Room<br>(rooms 9 + 10) | CSS Room<br>(rooms 6 + 7) | JS Room<br>(rooms 4 + 5) |
 | ------ | ------ | ------ | ------ |
