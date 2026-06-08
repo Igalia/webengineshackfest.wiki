@@ -21,14 +21,6 @@
 > 
 > The Web Engines Hackfest 2026 will be a fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
 
-## Forms
-
-* Registration: https://forms.gle/7gSwfFebFW7sX6Px6
-* CFPs:
-  * Talks: https://forms.gle/pNz4FqxziBTsh48W9
-  * Lightning Talks: https://forms.gle/w9UcLminXTwSHCFC7
-  * Breakout Sessions: https://github.com/Igalia/webengineshackfest/issues/new?template=breakout_session.yaml
-
 ## Scheduling
 
 | Time CEST | Monday 15th |
