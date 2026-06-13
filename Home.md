@@ -20,6 +20,9 @@
 > **REMOTE PARTICIPATION**
 > 
 > The Web Engines Hackfest 2026 will be a fully hybrid event. Remote participation will be possible for both talks and breakout sessions.
+> 
+> * Monday 15th: Talks live stream at https://youtube.com/live/EFp-A7T4c0U
+> * Tuesday 16th & Wednesday 17th: Links to conference calls in each breakout session issue
 
 ## Scheduling
 
@@ -45,6 +48,9 @@
 ![Floor plan for Monday](https://github.com/user-attachments/assets/cd2c1a6f-825b-45b3-b4ff-307526cf724e)
 
 ### Monday 15th June
+
+> [!IMPORTANT]  
+> Talks live stream at https://youtube.com/live/EFp-A7T4c0U
 
 | Time CEST | Arao Auditorium |
 |-----------|-----------------|
