@@ -92,6 +92,7 @@
 | *13:30-15:00* | *Lunch* | *Lunch* | *Lunch* |
 | **15:00-16:30** | [**WHATNOT: Meeting for the WHATWG**](https://github.com/Igalia/webengineshackfest/issues/80) | [**Hacking WebView features for Servo**](https://github.com/Igalia/webengineshackfest/issues/73) | [**Private Browsers: Ask Us Anything, Then Help Us!**](https://github.com/Igalia/webengineshackfest/issues/100) |
 | **16:30-18:00** | [**Navigation 101**](https://github.com/Igalia/webengineshackfest/issues/99) | [**Web Cryptography API**](https://github.com/Igalia/webengineshackfest/issues/87) | [**MathML Core**](https://github.com/Igalia/webengineshackfest/issues/79) |
+| **18:00-19:00** | CSSWG meeting | **Unavailable** | Available for working / discussions |
 
 ## Sponsors
 
