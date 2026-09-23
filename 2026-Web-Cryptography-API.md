@@ -6,14 +6,14 @@
 ## Modern algorithms
 
 * Daniel intro: 
-  - All the algorithms in the draft are recommended by NIST or the IETF CFRG (crytography research group).
+  - All the algorithms in the draft are recommended by NIST or the IETF CFRG (cryptography research group).
   - ChaCha20-Poly1305 one of the most requested ones.
   - SHA3 also useful to combine ML-KEM + X25519, but Chrome has shown some concerns on exposing an API for this (they want to expose the combination directly instead).
 * Anna: Why we include algs in the draft not considered to be implemented yet? Suggests to have 2 separate drafts, with one left for nice-to-have algs
 * Daniel: Some of these algorithms would be integrated eventually into the Web Crypto spec
 * Anna: What's the criteria to make them become an accepted standard?
-* Daniel: The criteria wold be "being widley supported"
-* Anna: Only targetting main browser vendors
+* Daniel: The criteria wold be "being widely supported"
+* Anna: Only targeting main browser vendors
 * James: there are other criteria that we can apply, creating a registry of algorithms showing their implementation status.
 * Daniel: I'll create an issue to discuss about an "adoption guidance" 
 * James: SHAKE256 would be fine, cSHAKE is the one with concerns about
@@ -26,16 +26,16 @@
 * Anne: Some of the concerns are related to how an algorithm work in the different HW, not only in the Apple specific archs
 * James: If we can not guarantee a minimum level of performance, we may create a new problem allowing those algs. 
 * Daniel: PBKDF2 is very bad, Argon2 may still be better even at low memory usage
-* Anna: Should we deprecatate SHA1
+* Anna: Should we deprecate SHA1
 * Daniel: I think most of the browsers are showing warnings already
 * Daniel: There is an old IETF draft where it's described which algorithms should be used for the different use cases
 * Anna: The spec should mention it, not just via warnings
-* Anne: Removing algs is possible, but we need to ensure compatibility; there are other specs where using legacy features is discouraged, but still present in the spec due to back compatibilty
-* Anna: Very concerned about the spec still keeping deprecated / unsecure algorithms
+* Anne: Removing algs is possible, but we need to ensure compatibility; there are other specs where using legacy features is discouraged, but still present in the spec due to back compatibility
+* Anna: Very concerned about the spec still keeping deprecated / insecure algorithms
 * Anna: Fine with moving them to its own section and warning in the spec about "use at your own risk"
 * Daniel: We could potentially have a separate API for non-cryptographic (usages of) hash algorithms, and still allow SHA-1 there
 
-## Synchronouse API
+## Synchronous API
 
 * Daniel: Async API causes overhead (create the promises, ...), might want a sync one
 * James: Our implementation is fully sync, despite the API being async
@@ -54,7 +54,7 @@
 ## Streaming API
 
 * Daniel: There is a PR that uses the latest syntax for Async iterables for the digest operation
-* James: We would be willing to implement it for digets, not so positive at the other operations (specially sing)
+* James: We would be willing to implement it for digests, not so positive at the other operations (specially sing)
 * Luca: Not sure whether the WebIDL changes have been replicated in all the engines
 * Andreu: Not sure about Chrome
 * Luca: Is Webkit interested? 
@@ -63,7 +63,7 @@
 * Luca: to avoid having to store the whole buffer
 * Luca: and streaming hashing is like a basic feature for a cryptography API
 * Anne: there is no a standard position request yet, that would help.
-* Anna: we are not going to implement it inmediately
+* Anna: we are not going to implement it immediately
 * Javi: If it's just a lack of resources, would the engines be willing to review and merge patches from external contributors?
 * Anna: Yes, probably
 * Anne: Yes, probably
@@ -89,9 +89,9 @@
 
 ## Priorities
 
-* Daniel: Streaming API would be probably a good candidate, especially if the Async Iterators is widely supported by the egnines.
+* Daniel: Streaming API would be probably a good candidate, especially if the Async Iterators is widely supported by the engines.
 * Daniel: The spec doesn´t strictly specify that the hashing is done incrementally.
 * Luca: Should measure how the implementation behaves with large files (eg, memory limits)
-* Daniel: Should we require incremental hasghing?
+* Daniel: Should we require incremental hashing?
 * James: as long as it's is not observable, we don't care
 * Daniel: For hashing it could be better to do it in the main thread
